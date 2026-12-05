@@ -24,6 +24,11 @@
     "covered": "2026-10-13",
     "stars": 36720
   },
+  "Jakeschincariol/founder-skill": {
+    "bucket": "startup",
+    "covered": "2026-12-05",
+    "stars": 5973
+  },
   "Jakeschincariol/replica-skill": {
     "bucket": "startup",
     "covered": "2026-11-07",
@@ -138,6 +143,11 @@
     "bucket": "solutions",
     "covered": "2026-11-14",
     "stars": 4923
+  },
+  "paperclipai/paperclip": {
+    "bucket": "ai",
+    "covered": "2026-12-05",
+    "stars": 119592
   },
   "pbakaus/impeccable": {
     "bucket": "software",
