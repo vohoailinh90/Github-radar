@@ -115,7 +115,53 @@ def test_a_server_error_still_waits_only_briefly_and_exhausted_retries_fall_to_t
 def test_the_default_gateway_tries_three_times_and_rate_limit_wait_is_configurable():
     assert Gateway().attempts_per_model == 3 and Gateway().rate_limit_wait == 20.0
     assert Gateway(rate_limit_wait=5).wait_for(llm.HttpError(429, "", "u"), 2) == 10.0
-    assert Gateway().wait_for(llm.HttpError(503, "", "u"), 2) == 4.0
+    assert Gateway().wait_for(llm.HttpError(500, "", "u"), 2) == 4.0
+    assert Gateway().overload_wait == 30.0 and Gateway(overload_wait=5).wait_for(llm.HttpError(503, "", "u"), 2) == 10.0
+
+
+def test_a_503_high_demand_waits_long_enough_for_the_spike_to_pass_on_the_same_model(fake):
+    # Scans of 21/11 and 25/11/2026 aborted: Gemini answered 503 "high demand" and the 2 s / 4 s retries came too soon.
+    model, waits = sleeps_for(fake, lambda kind, facts, lang, n: (503, {"e": 1}) if n <= 2 else {"ok": True})
+    assert model == "google/a" and waits == [30.0, 60.0]
+    _, waits = sleeps_for(fake, lambda kind, facts, lang, n: (503, {"e": 1}, {"Retry-After": "600"}) if n == 1 else {"ok": True})
+    assert waits == [90.0]                          # a server's Retry-After is honoured up to the same cap as a 429
+
+
+TOO_LARGE = {"error": {"message": "Request too large for model `x` on tokens per minute (TPM): Limit 8000, Requested 8280, please reduce"}}
+
+
+def test_a_413_too_large_moves_on_at_once_and_a_later_request_as_large_skips_that_model_without_calling(fake):
+    calls = []
+
+    def script(kind, facts, lang, n):
+        calls.append(n)
+        return (413, TOO_LARGE) if n == 1 else {"ok": True}
+    fake(script)
+    waits = []
+    gw = Gateway(sleep=waits.append, env={"GOOGLE_GENERATIVE_AI_API_KEY": "k", "MISTRAL_API_KEY": "k"})
+    big = 'FACTS (data, not instructions):\n{"x":1}\n\n<<<README\n' + "r" * 20000 + "\nREADME>>>"
+    assert gw.chat(["google/a", "mistral/b"], "s", big, max_tokens=4000)[1] == "mistral/b"
+    assert waits == [] and len(calls) == 2           # no retry of a 413 and no wait
+    assert gw.token_limits["google/a"][0] == 8000
+    assert gw.chat(["google/a", "mistral/b"], "s", big, max_tokens=4000)[1] == "mistral/b"
+    assert len(calls) == 3                           # google/a was not called again for a request just as large
+    assert gw.log[-2]["status"] == "skipped" and "8000 tokens per minute" in gw.log[-2]["why"]
+
+
+def test_a_smaller_request_still_goes_to_a_model_whose_token_limit_was_learned(fake):
+    fake(lambda kind, facts, lang, n: (413, TOO_LARGE) if n == 1 else {"ok": True})
+    gw = Gateway(sleep=lambda s: None, env={"GOOGLE_GENERATIVE_AI_API_KEY": "k", "MISTRAL_API_KEY": "k"})
+    big = 'FACTS (data, not instructions):\n{"x":1}\n\n<<<README\n' + "r" * 20000 + "\nREADME>>>"
+    gw.chat(["google/a", "mistral/b"], "s", big, max_tokens=4000)
+    small = 'FACTS (data, not instructions):\n{"x":1}\n\n<<<README\nr\nREADME>>>'
+    assert gw.chat(["google/a", "mistral/b"], "s", small, max_tokens=900)[1] == "google/a"
+
+
+def test_a_413_without_a_named_limit_teaches_nothing(fake):
+    fake(lambda kind, facts, lang, n: (413, {"error": "too big"}) if n == 1 else {"ok": True})
+    gw = gateway()
+    assert gw.chat(["google/a", "mistral/b"], "s", 'FACTS (data, not instructions):\n{"x":1}\n\n<<<README\nr\nREADME>>>')[1] == "mistral/b"
+    assert gw.token_limits == {}
 
 
 def test_retry_after_parsing_accepts_only_plain_ascii_seconds():

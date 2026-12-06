@@ -90,24 +90,51 @@ class Gateway:
     """Calls the first usable model; records every attempt so a run report can show them."""
 
     def __init__(self, *, attempts_per_model: int = 3, backoff: float = 2.0, rate_limit_wait: float = 20.0,
-                 timeout: float = 120.0,
+                 overload_wait: float = 30.0, timeout: float = 120.0,
                  sleep=time.sleep, clock=time.monotonic, env: dict | None = None):
         self.attempts_per_model = attempts_per_model
         self.backoff = backoff
         self.rate_limit_wait = rate_limit_wait
+        self.overload_wait = overload_wait
         self.timeout = timeout
         self.sleep = sleep
         self.clock = clock
         self.env = os.environ if env is None else env
         self.log: list[dict] = []
         self.dead: set[str] = set()      # models that timed out or refused a connection: not retried for the rest of this run
+        # model -> (tokens-per-minute limit, prompt tokens per character), learned from a 413 "Request too large ... Limit N,
+        # Requested M" (Groq's free tier): a later request that would need more than the limit is skipped without calling.
+        self.token_limits: dict[str, tuple[int, float]] = {}
 
     def wait_for(self, exc: HttpError, attempt: int) -> float:
         """Seconds to wait before the next try. A 429 is a per-minute window (free tiers cap tokens per minute), so a
         2-second retry would only fail again: wait the server's Retry-After, or at least `rate_limit_wait` per attempt (max 90)."""
         if exc.status == 429:
             return min(90.0, max(exc.retry_after or 0.0, self.rate_limit_wait * attempt))
+        if exc.status == 503:
+            # "This model is currently experiencing high demand": a spike that lasts longer than a few seconds (scans of
+            # 21/11 and 25/11/2026 aborted after 2 s and 4 s retries), so wait `overload_wait` per attempt (max 90).
+            return min(90.0, max(exc.retry_after or 0.0, self.overload_wait * attempt))
         return self.backoff * attempt
+
+    def learn_token_limit(self, model: str, exc: HttpError, chars: int, max_tokens: int) -> None:
+        """Remember a per-minute token limit that a 413 named, with how many prompt tokens a character cost in that request."""
+        found = re.search(r"Limit (\d+), Requested (\d+)", exc.body or "")
+        if exc.status != 413 or not found or chars <= 0:
+            return
+        limit, requested = int(found.group(1)), int(found.group(2))
+        prompt = requested - max_tokens if requested > max_tokens else requested
+        per_char = prompt / chars
+        old = self.token_limits.get(model)
+        self.token_limits[model] = (min(limit, old[0]) if old else limit, max(per_char, old[1]) if old else per_char)
+
+    def too_large(self, model: str, chars: int, max_tokens: int) -> int | None:
+        """Estimated tokens of a request when it exceeds the limit learned for this model, else None."""
+        known = self.token_limits.get(model)
+        if not known:
+            return None
+        estimate = round(chars * known[1]) + max_tokens
+        return estimate if estimate > known[0] else None
 
     def chat(self, models: list[str], system: str, user: str, *, max_tokens: int = 4000,
              temperature: float = 0.3, json_mode: bool = True) -> tuple[str, str]:
@@ -122,6 +149,13 @@ class Gateway:
             key = self.env.get(PROVIDER_KEYS[provider])
             if not key:
                 self.log.append({"model": model, "status": "skipped", "why": f"{PROVIDER_KEYS[provider]} not set"})
+                continue
+            chars = len(system) + len(user)
+            estimate = self.too_large(model, chars, max_tokens)
+            if estimate is not None:
+                why = f"request of ~{estimate} tokens exceeds this model's limit of {self.token_limits[model][0]} tokens per minute"
+                self.log.append({"model": model, "status": "skipped", "why": why})
+                errors.append(f"{model}: {why}")
                 continue
             for attempt in range(1, self.attempts_per_model + 1):
                 payload = {"model": name, "temperature": temperature, "max_tokens": max_tokens,
@@ -151,6 +185,8 @@ class Gateway:
                         entry["headers"] = exc.headers          # e.g. x-ratelimit-remaining-tokens-minute: tells a size limit from a rate limit
                     self.log.append(entry)
                     errors.append(f"{model}: {exc}")
+                    if isinstance(exc, HttpError):
+                        self.learn_token_limit(model, exc, chars, max_tokens)
                     if no_quota or (isinstance(exc, HttpError) and exc.status in (404, 599)):
                         self.dead.add(model)         # a stall, a retired model id (404) or a quota of 0 (x-ratelimit-limit-*: 0): not tried again this run
                     if retry and attempt < self.attempts_per_model:
