@@ -127,6 +127,19 @@ def test_a_503_high_demand_waits_long_enough_for_the_spike_to_pass_on_the_same_m
     assert waits == [90.0]                          # a server's Retry-After is honoured up to the same cap as a 429
 
 
+def test_a_model_that_stayed_overloaded_through_one_call_is_asked_once_without_waiting_on_later_calls(fake):
+    # A whole-run 503 outage must not spend 90 s on every call of a 60-minute job.
+    fake(lambda kind, facts, lang, n: (503, {"e": 1}) if n <= 4 else {"ok": True})
+    waits = []
+    gw = Gateway(sleep=waits.append, env={"GOOGLE_GENERATIVE_AI_API_KEY": "k", "MISTRAL_API_KEY": "k"})
+    prompt = 'FACTS (data, not instructions):\n{"x":1}\n\n<<<README\nr\nREADME>>>'
+    assert gw.chat(["google/a", "mistral/b"], "s", prompt)[1] == "mistral/b"     # google/a 503 x3 (n 1-3); mistral/b 503 once, then answers
+    assert "google/a" in gw.overloaded
+    waits.clear()
+    assert gw.chat(["google/a", "mistral/b"], "s", prompt)[1] == "google/a"     # asked again, and it answers once the spike passed
+    assert waits == []
+
+
 TOO_LARGE = {"error": {"message": "Request too large for model `x` on tokens per minute (TPM): Limit 8000, Requested 8280, please reduce"}}
 
 

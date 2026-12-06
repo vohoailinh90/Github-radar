@@ -105,6 +105,9 @@ class Gateway:
         # model -> (tokens-per-minute limit, prompt tokens per character), learned from a 413 "Request too large ... Limit N,
         # Requested M" (Groq's free tier): a later request that would need more than the limit is skipped without calling.
         self.token_limits: dict[str, tuple[int, float]] = {}
+        # models that answered 503 on every attempt of one call: still asked later (a spike passes), but once and without
+        # waiting, so a whole-run outage costs one 30 s + 60 s wait per model, not per call (the job has 60 minutes).
+        self.overloaded: set[str] = set()
 
     def wait_for(self, exc: HttpError, attempt: int) -> float:
         """Seconds to wait before the next try. A 429 is a per-minute window (free tiers cap tokens per minute), so a
@@ -157,7 +160,8 @@ class Gateway:
                 self.log.append({"model": model, "status": "skipped", "why": why})
                 errors.append(f"{model}: {why}")
                 continue
-            for attempt in range(1, self.attempts_per_model + 1):
+            attempts = 1 if model in self.overloaded else self.attempts_per_model
+            for attempt in range(1, attempts + 1):
                 payload = {"model": name, "temperature": temperature, "max_tokens": max_tokens,
                            "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
                 if json_mode and provider != "nvidia":
@@ -189,9 +193,11 @@ class Gateway:
                         self.learn_token_limit(model, exc, chars, max_tokens)
                     if no_quota or (isinstance(exc, HttpError) and exc.status in (404, 599)):
                         self.dead.add(model)         # a stall, a retired model id (404) or a quota of 0 (x-ratelimit-limit-*: 0): not tried again this run
-                    if retry and attempt < self.attempts_per_model:
+                    if retry and attempt < attempts:
                         self.sleep(self.wait_for(exc, attempt))
                         continue
+                    if isinstance(exc, HttpError) and exc.status == 503 and attempt == self.attempts_per_model:
+                        self.overloaded.add(model)
                     break
                 entry = {"model": model, "status": "ok", "attempt": attempt, "seconds": round(self.clock() - started, 1)}
                 served = served_model(body)
