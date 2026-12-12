@@ -1,4 +1,9 @@
 {
+  "CzzzzzzJ/mdldm-maitian": {
+    "bucket": "solutions",
+    "covered": "2026-12-12",
+    "stars": 2946
+  },
   "D4Vinci/Scrapling": {
     "bucket": "solutions",
     "covered": "2026-10-13",
@@ -94,6 +99,11 @@
     "covered": "2026-11-14",
     "stars": 50534
   },
+  "jeecgboot/JeecgBoot": {
+    "bucket": "solutions",
+    "covered": "2026-12-12",
+    "stars": 48780
+  },
   "jianchang512/pyvideotrans": {
     "bucket": "ai",
     "covered": "2026-10-16",
@@ -138,6 +148,11 @@
     "bucket": "solutions",
     "covered": "2026-11-14",
     "stars": 4923
+  },
+  "paperclipai/paperclip": {
+    "bucket": "ai",
+    "covered": "2026-12-12",
+    "stars": 121172
   },
   "pbakaus/impeccable": {
     "bucket": "software",
