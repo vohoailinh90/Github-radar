@@ -1,0 +1,76 @@
+id: 01-mdldm-maitian
+status: draft
+format: portrait
+series: Radar GitHub · 2026-12-16
+link: 01-mdldm-maitian
+slides:
+- layout: cover
+  emoji: 🧩
+  eyebrow: Radar GitHub · Giải pháp
+  title: '麦田 (Maitian): Trợ lý tự động đăng bài đa nền tảng và quản lý dữ liệu'
+  subtitle: Maitian là bảng điều khiển tự động hóa truyền thông xã hội do AI điều khiển, giúp bạn quản
+    lý đăng bài, theo dõi lưu lượng và kiểm tra dữ liệu.
+- layout: stat
+  eyebrow: Số liệu theo ngày quét
+  value: '3.095'
+  label: sao trên GitHub
+  caption: MIT · C
+- layout: quote
+  text: Những người làm sáng tạo nội dung một mình thường mất rất nhiều thời gian để sao chép tiêu đề,
+    mô tả và video lên nhiều nền tảng khác nhau.
+  author: Vấn đề nó giải quyết
+- layout: flow
+  variant: after
+  title: Nó chạy thế nào
+  steps:
+  - text: 'Soạn thảo: AI agent hỗ trợ viết nội dung và sinh gói dữ liệu xuất bản cho từng nền tảng.'
+  - text: 'Lên lịch: Đưa các bài viết vào kế hoạch phân phối chung để kiểm soát thời gian đăng.'
+  - text: 'Tự động điền: Hệ thống tự động mở trang tải lên trên trình duyệt và điền thông tin sẵn có.'
+  - text: 'Thu thập dữ liệu: Hệ thống tự động quét lượt xem, tương tác và số lượng người theo dõi mỗi
+      ngày.'
+- layout: features
+  title: Các mảnh ghép
+  items:
+  - emoji: 🧩
+    title: Maitian Hub
+    text: Trung tâm điều phối, lên lịch và quản lý tác vụ
+  - emoji: ⚙️
+    title: Chrome Extension
+    text: Hỗ trợ tự động hóa thao tác trên trang tải lên các nền tảng
+  - emoji: 🔌
+    title: Database
+    text: Lưu trữ cấu hình, lịch sử và dữ liệu phân tích cục bộ
+- layout: checklist
+  title: Học được gì
+  tone: ok
+  items:
+  - Cách tự động hóa quy trình đăng bài lên mạng xã hội bằng công cụ mã nguồn mở
+  - Phương pháp xây dựng hệ thống thu thập dữ liệu phân tích nội dung tự động
+  - Tổ chức quy trình làm việc cá nhân tích hợp trợ lý AI
+- layout: pains
+  title: Lưu ý
+  tone: accent
+  items:
+  - emoji: ⚠️
+    text: Yêu cầu máy tính hoạt động thường xuyên để chạy tiến trình nền
+  - emoji: ⚠️
+    text: Một số nền tảng nội địa yêu cầu người dùng tự click nút đăng cuối cùng
+  - emoji: ⚠️
+    text: Phụ thuộc vào giao diện trang web của các nền tảng mạng xã hội
+- layout: cta
+  emoji: 📌
+  title: Lưu lại để học dần
+  text: Mỗi tuần hai lần có một repo mới.
+  show_link: false
+platforms:
+  facebook:
+    caption: 'Quản lý và đăng video lên hàng loạt mạng xã hội chỉ với một câu lệnh!
+
+
+      Nội dung do AI tóm tắt từ README và cấu trúc repo; hãy đọc repo gốc trước khi dùng.'
+    first_comment: 'Repo gốc: {link}'
+    hashtags:
+    - Maitian
+    - Automation
+    - CreatorTools
+    - OpenSource
