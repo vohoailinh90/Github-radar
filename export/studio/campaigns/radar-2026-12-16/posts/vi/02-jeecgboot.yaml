@@ -1,0 +1,76 @@
+id: 02-jeecgboot
+status: draft
+format: portrait
+series: Radar GitHub · 2026-12-16
+link: 02-jeecgboot
+slides:
+- layout: cover
+  emoji: 🧩
+  eyebrow: Radar GitHub · Giải pháp
+  title: 'JeecgBoot: Nền tảng Low-Code AI miễn phí và mã nguồn mở'
+  subtitle: JeecgBoot là nền tảng AI low-code miễn phí, mã nguồn mở, tích hợp sẵn quyền hạn, luồng công
+    việc, báo cáo và kho tri thức AI.
+- layout: stat
+  eyebrow: Số liệu theo ngày quét
+  value: '48.799'
+  label: sao trên GitHub
+  caption: Apache-2.0 · Java
+- layout: quote
+  text: Các lập trình viên và doanh nghiệp thường lãng phí thời gian khi phải xây dựng lại từ đầu các
+    tính năng cơ bản như phân quyền, quản lý người dùng và đa thuê bao cho mỗi dự án mới.
+  author: Vấn đề nó giải quyết
+- layout: flow
+  variant: after
+  title: Nó chạy thế nào
+  steps:
+  - text: 'Nền tảng chung: Cung cấp sẵn hệ thống quản lý người dùng, phân quyền, đa thuê bao và các tính
+      năng doanh nghiệp cốt lõi.'
+  - text: 'AI sinh nghiệp vụ: AI chỉ tập trung tạo phần nghiệp vụ khác biệt thông qua các Skills cấu hình
+      sẵn.'
+  - text: 'Mở rộng nguồn: Hệ thống cho phép điều chỉnh mã nguồn Java và Vue tùy ý sau khi sinh ra.'
+- layout: features
+  title: Các mảnh ghép
+  items:
+  - emoji: 🧩
+    title: AI 应用平台
+    text: Nền tảng ứng dụng AI tích hợp quản lý mô hình, trợ lý chat và quy trình
+  - emoji: ⚙️
+    title: Online在线开发
+    text: Môi trường phát triển low-code trực tuyến cho biểu mẫu và báo cáo
+  - emoji: 🔌
+    title: 系统管理
+    text: Quản lý hệ thống, phân quyền chi tiết và đa thuê bao
+- layout: checklist
+  title: Học được gì
+  tone: ok
+  items:
+  - Nền tảng low-code kết hợp AI giúp giảm thiểu việc viết các mã CRUD lặp đi lặp lại.
+  - Kiến trúc sẵn sàng cho doanh nghiệp với phân quyền chi tiết, đa thuê bao và quản lý quy trình.
+  - Tách biệt rõ ràng giữa các phần chung có sẵn và phần nghiệp vụ riêng do AI sinh ra.
+- layout: pains
+  title: Lưu ý
+  tone: accent
+  items:
+  - emoji: ⚠️
+    text: Yêu cầu quen thuộc với môi trường Java và Docker.
+  - emoji: ⚠️
+    text: Phù hợp với các hệ thống quản trị doanh nghiệp (OA, ERP, CRM) hơn là các ứng dụng web thuần
+      túy cho người dùng cuối.
+- layout: cta
+  emoji: 📌
+  title: Lưu lại để học dần
+  text: Mỗi tuần hai lần có một repo mới.
+  show_link: false
+platforms:
+  facebook:
+    caption: 'Xây dựng hệ thống doanh nghiệp cực nhanh với nền tảng AI Low-Code mã nguồn mở JeecgBoot.
+
+
+      Nội dung do AI tóm tắt từ README và cấu trúc repo; hãy đọc repo gốc trước khi dùng.'
+    first_comment: 'Repo gốc: {link}'
+    hashtags:
+    - JeecgBoot
+    - LowCode
+    - AI
+    - Java
+    - OpenSource
