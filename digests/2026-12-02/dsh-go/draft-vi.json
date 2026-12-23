@@ -1,0 +1,255 @@
+{
+  "draft": {
+    "analogy": "Giống như việc bạn thu nhỏ cả một chiếc máy tính mạnh mẽ để bỏ vào túi áo, mang theo trợ lý AI đi bất cứ đâu.",
+    "caveats": [
+      "Ứng dụng yêu cầu thiết bị Android 8.0 trở lên và khoảng 1 GB không gian trống cho môi trường cục bộ",
+      "DSH Go là dự án mã nguồn mở cộng đồng, không phải sản phẩm chính thức từ DeepSeek",
+      "Việc sử dụng các công cụ tự động hoặc điều khiển hệ thống có thể tiềm ẩn rủi ro về dữ liệu và bảo mật nếu không cẩn thận"
+    ],
+    "facebook": {
+      "caption": "Biến điện thoại Android thành trung tâm điều khiển DeepSeek Harness với DSH Go!",
+      "hashtags": [
+        "#DeepSeek",
+        "#Android",
+        "#Flutter",
+        "#AI",
+        "#OpenSource"
+      ]
+    },
+    "glossary": [
+      {
+        "meaning": "Hệ thống mã nguồn mở làm nền tảng cho các công cụ tương tác AI và lập trình.",
+        "term": "DeepSeek Harness"
+      },
+      {
+        "meaning": "Định dạng tệp cài đặt được sử dụng bởi hệ điều hành Android.",
+        "term": "APK"
+      },
+      {
+        "meaning": "Công cụ giả lập môi trường Linux cho phép chạy ứng dụng mà không cần quyền Root.",
+        "term": "PRoot"
+      }
+    ],
+    "guide": {
+      "next": [
+        "Cấu hình nhà cung cấp mô hình và kết nối máy tính",
+        "Khám phá tính năng điều khiển điện thoại và quản lý plugin"
+      ],
+      "outcome": "Cài đặt thành công ứng dụng DSH Go trên Android hoặc tự biên dịch từ mã nguồn, sẵn sàng trò chuyện và chạy môi trường Linux.",
+      "requirements": [
+        {
+          "detail": "Yêu cầu hệ điều hành cho thiết bị Android",
+          "evidence": "README",
+          "item": "Android 8.0 (API 26) trở lên",
+          "link_ref": null
+        },
+        {
+          "detail": "Dành cho việc chuẩn bị môi trường chạy cục bộ trên điện thoại",
+          "evidence": "README",
+          "item": "Không gian lưu trữ trống khoảng 1 GB",
+          "link_ref": null
+        },
+        {
+          "detail": "Dành cho nhà phát triển muốn xây dựng từ mã nguồn",
+          "evidence": "README",
+          "item": "Hệ điều hành Linux x86_64",
+          "link_ref": null
+        }
+      ],
+      "steps": [
+        {
+          "commands": [
+            "git clone https://github.com/ccch1mneyyy/dsh-go.git",
+            "cd dsh-go"
+          ],
+          "do": [
+            "Mở terminal trên máy tính Linux x86_64",
+            "Chạy lệnh nhân bản kho lưu trữ",
+            "Di chuyển vào thư mục dự án vừa tải"
+          ],
+          "evidence": "README",
+          "expect": "Thư mục dự án dsh-go xuất hiện trên máy tính với đầy đủ mã nguồn.",
+          "if_fails": "",
+          "link_ref": null,
+          "snippet_ref": null,
+          "title": "Tải mã nguồn",
+          "why": "Lấy toàn bộ mã nguồn của dự án từ GitHub về máy tính để bắt đầu quá trình biên dịch."
+        },
+        {
+          "commands": [
+            "bash tooling/setup-toolchain.sh",
+            "source tooling/env.sh"
+          ],
+          "do": [
+            "Chạy script thiết lập công cụ",
+            "Nạp biến môi trường vào phiên làm việc"
+          ],
+          "evidence": "README",
+          "expect": "Công cụ được cài đặt và cấu hình thành công trong thư mục làm việc.",
+          "if_fails": "",
+          "link_ref": null,
+          "snippet_ref": null,
+          "title": "Thiết lập công cụ",
+          "why": "Cài đặt các gói công cụ, JDK, Flutter và Android SDK/NDK cần thiết cho việc biên dịch."
+        },
+        {
+          "commands": [
+            "bash runtime/build-runtime.sh arm64-v8a"
+          ],
+          "do": [
+            "Chạy script build runtime cho kiến trúc arm64-v8a"
+          ],
+          "evidence": "README",
+          "expect": "Runtime hoàn tất quá trình biên dịch cho kiến trúc arm64.",
+          "if_fails": "",
+          "link_ref": null,
+          "snippet_ref": null,
+          "title": "Xây dựng runtime cho kiến trúc ARM64",
+          "why": "Tạo môi trường Linux runtime cho các dòng điện thoại phổ biến."
+        },
+        {
+          "commands": [
+            "DSH_BETA_TOKEN_FILE= bash tooling/build-apk.sh -f arm64 --keep-daemon"
+          ],
+          "do": [
+            "Chạy script xây dựng APK cho kiến trúc arm64"
+          ],
+          "evidence": "README",
+          "expect": "Tệp APK được tạo ra tại app/build/app/outputs/flutter-apk/app-arm64-release.apk.",
+          "if_fails": "",
+          "link_ref": null,
+          "snippet_ref": null,
+          "title": "Biên dịch tệp APK",
+          "why": "Đóng gói ứng dụng thành tệp cài đặt APK dành cho Android."
+        }
+      ],
+      "troubleshooting": [],
+      "verify": "Kiểm tra tệp APK đầu ra tại đường dẫn app/build/app/outputs/flutter-apk/app-arm64-release.apk hoặc cài đặt tệp APK tải từ trang phát hành lên điện thoại Android."
+    },
+    "hook": "Đem DeepSeek Harness bỏ túi: chạy trực tiếp trên điện thoại hoặc điều khiển máy tính từ xa.",
+    "how_it_works": {
+      "components": [
+        {
+          "evidence": "README",
+          "icon": "cpu",
+          "name": "DSH Engine",
+          "role": "Chạy môi trường Linux và xử lý tác vụ cốt lõi trên điện thoại."
+        },
+        {
+          "evidence": "README",
+          "icon": "smartphone",
+          "name": "Flutter Interface",
+          "role": "Cung cấp giao diện người dùng trên Android và các nền tảng khác."
+        },
+        {
+          "evidence": "README",
+          "icon": "plug",
+          "name": "DSH Remote",
+          "role": "Hỗ trợ kết nối và điều khiển máy tính hoặc máy chủ từ xa."
+        }
+      ],
+      "flow": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "steps": [
+        {
+          "evidence": "README",
+          "text": "Khởi động ứng dụng trên Android và chọn chạy môi trường Linux cục bộ hoặc kết nối máy tính từ xa.",
+          "title": "Khởi động"
+        },
+        {
+          "evidence": "README",
+          "text": "Giao diện nhận lệnh từ người dùng và chuyển tiếp tới engine DeepSeek Harness chạy trong ứng dụng hoặc máy chủ.",
+          "title": "Xử lý yêu cầu"
+        },
+        {
+          "evidence": "README",
+          "text": "Engine thực thi các tác vụ, hiển thị kết quả qua giao diện chat bản địa hoặc qua trang web tích hợp.",
+          "title": "Thực thi"
+        }
+      ]
+    },
+    "learn": [
+      "Cách xây dựng ứng dụng di động tích hợp môi trường Linux không cần Root",
+      "Kỹ thuật biên dịch ứng dụng Flutter kết hợp runtime tùy chỉnh cho Android",
+      "Phương pháp kết nối điều khiển máy tính từ xa từ thiết bị di động"
+    ],
+    "one_liner": "Ứng dụng Android chạy DeepSeek Harness bản di động, tích hợp môi trường Linux cục bộ và khả năng điều khiển máy tính từ xa.",
+    "problem": "Người dùng muốn sử dụng DeepSeek Harness ngay trên thiết bị di động mà không phải phụ thuộc hoàn toàn vào máy tính bàn. Việc thiếu một ứng dụng di động chính thức khiến việc theo dõi tác vụ và tương tác khi di chuyển trở nên khó khăn.",
+    "title": "Dsh-Go: Chạy DeepSeek Harness trên điện thoại",
+    "who_for": [
+      "Người dùng Android muốn sử dụng DeepSeek Harness trực tiếp trên điện thoại",
+      "Lập trình viên muốn tự biên dịch ứng dụng từ mã nguồn Dart/Flutter",
+      "Người dùng cần điều khiển máy tính hoặc máy chủ từ xa thông qua thiết bị di động"
+    ]
+  },
+  "facts": {
+    "bucket": "ai",
+    "forks": 1756,
+    "full_name": "ccch1mneyyy/dsh-Go",
+    "language": "Dart",
+    "license": "AGPL-3.0",
+    "links": [
+      [
+        "go.dshtui.com",
+        "https://go.dshtui.com/download"
+      ],
+      [
+        "github.com",
+        "https://github.com/ccch1mneyyy/dsh-go/stargazers"
+      ],
+      [
+        "github.com",
+        "https://github.com/ccch1mneyyy/dsh-go/releases/latest"
+      ],
+      [
+        "forum.dshtui.com",
+        "https://forum.dshtui.com"
+      ],
+      [
+        "qm.qq.com",
+        "https://qm.qq.com/q/OEy2RqZnqY"
+      ],
+      [
+        "trendshift.io",
+        "https://trendshift.io/repositories/319451"
+      ],
+      [
+        "淡定吃糖",
+        "https://github.com/wp3171216237"
+      ],
+      [
+        "DeepSeek Harness",
+        "https://github.com/deepseek-ai/deepseek-harness"
+      ],
+      [
+        "DSHarness Remote",
+        "https://github.com/liguobao/ds-harness-remote"
+      ],
+      [
+        "github.com",
+        "https://github.com/ccch1mneyyy/dsh-go.git"
+      ],
+      [
+        "DSH-TUI",
+        "https://dshtui.com/"
+      ],
+      [
+        "GitHub",
+        "https://github.com/ccch1mneyyy/dsh-TUI"
+      ]
+    ],
+    "scanned": "2026-12-02",
+    "stars": 36928,
+    "url": "https://github.com/ccch1mneyyy/dsh-Go"
+  },
+  "lang": "vi",
+  "position": 1
+}

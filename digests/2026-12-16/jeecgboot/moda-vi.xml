@@ -1,0 +1,50 @@
+<!-- radar: Moda canvas 1200x1466; create it that size, then apply this markup -->
+<content font-family="Be Vietnam Pro">
+<background fill="#FFF6E5"/>
+<rectangle x="0" y="0" width="1200" height="343" fill="#0B1B3A"/>
+<rectangle x="0" y="343" width="1200" height="10" fill="#FF6B4A"/>
+<rectangle x="60" y="52" width="147" height="40" fill="#FFC83D" corner-radius="full"/>
+<text x="60" y="58" width="147" height="28" font-size="20" font-weight="700" color="#0B1B3A" text-align="center" line-height="1.4">Giải pháp</text>
+<text x="60" y="112" width="1080" height="135" font-size="54" font-weight="800" color="#FFFFFF" text-align="left" line-height="1.25">JeecgBoot: Nền tảng Low-Code AI miễn phí và mã nguồn mở</text>
+<text x="60" y="269" width="1080" height="34" font-size="24" font-weight="400" color="#BFD0F0" text-align="left" line-height="1.4">Dùng một câu nói để AI tự động dựng toàn bộ hệ thống phần mềm.</text>
+<text x="60" y="417" width="1080" height="48" font-size="34" font-weight="800" color="#0B1B3A" text-align="left" line-height="1.4">Các mảnh ghép</text>
+<rectangle x="60" y="483" width="280" height="145" fill="#CFF5EE" stroke="#0B1B3A" stroke-width="3" corner-radius="24"/>
+<text x="80" y="505" width="240" height="28" font-size="22" font-weight="800" color="#1F2A44" text-align="left" line-height="1.25">AI 应用平台</text>
+<text x="80" y="543" width="240" height="63" font-size="15" font-weight="400" color="#1F2A44" text-align="left" line-height="1.4">Nền tảng ứng dụng AI tích hợp quản lý mô hình, trợ lý chat và quy trình</text>
+<rectangle x="460" y="483" width="280" height="145" fill="#FFD9CF" stroke="#0B1B3A" stroke-width="3" corner-radius="24"/>
+<text x="480" y="505" width="240" height="28" font-size="22" font-weight="800" color="#1F2A44" text-align="left" line-height="1.25">Online在线开发</text>
+<text x="480" y="543" width="240" height="63" font-size="15" font-weight="400" color="#1F2A44" text-align="left" line-height="1.4">Môi trường phát triển low-code trực tuyến cho biểu mẫu và báo cáo</text>
+<rectangle x="860" y="483" width="280" height="145" fill="#FFF0B8" stroke="#0B1B3A" stroke-width="3" corner-radius="24"/>
+<text x="880" y="505" width="240" height="28" font-size="22" font-weight="800" color="#1F2A44" text-align="left" line-height="1.25">系统管理</text>
+<text x="880" y="543" width="240" height="63" font-size="15" font-weight="400" color="#1F2A44" text-align="left" line-height="1.4">Quản lý hệ thống, phân quyền chi tiết và đa thuê bao</text>
+<line x1="340" y1="555.5" x2="460" y2="555.5" stroke="#FF6B4A" stroke-width="5" arrow-end="triangle" pointer-length="14" pointer-width="14"/>
+<line x1="740" y1="555.5" x2="860" y2="555.5" stroke="#FF6B4A" stroke-width="5" arrow-end="triangle" pointer-length="14" pointer-width="14"/>
+<text x="60" y="710" width="1080" height="48" font-size="34" font-weight="800" color="#0B1B3A" text-align="left" line-height="1.4">Nó chạy như thế nào</text>
+<rectangle x="60" y="776" width="520" height="148" fill="#CFF5EE" stroke="#0B1B3A" stroke-width="3" corner-radius="24"/>
+<rectangle x="82" y="798" width="56" height="56" corner-radius="full" fill="#0B1B3A" text="1" font-size="28" font-weight="800" color="#FFFFFF"/>
+<text x="154" y="798" width="404" height="28" font-size="22" font-weight="800" color="#1F2A44" text-align="left" line-height="1.25">Nền tảng chung</text>
+<text x="154" y="834" width="404" height="68" font-size="16" font-weight="400" color="#1F2A44" text-align="left" line-height="1.4">Cung cấp sẵn hệ thống quản lý người dùng, phân quyền, đa thuê bao và các tính năng doanh nghiệp cốt lõi.</text>
+<line x1="584" y1="850" x2="616" y2="850" stroke="#FF6B4A" stroke-width="5" arrow-end="triangle" pointer-length="14" pointer-width="14"/>
+<rectangle x="620" y="776" width="520" height="148" fill="#FFD9CF" stroke="#0B1B3A" stroke-width="3" corner-radius="24"/>
+<rectangle x="642" y="798" width="56" height="56" corner-radius="full" fill="#0B1B3A" text="2" font-size="28" font-weight="800" color="#FFFFFF"/>
+<text x="714" y="798" width="404" height="28" font-size="22" font-weight="800" color="#1F2A44" text-align="left" line-height="1.25">AI sinh nghiệp vụ</text>
+<text x="714" y="834" width="404" height="45" font-size="16" font-weight="400" color="#1F2A44" text-align="left" line-height="1.4">AI chỉ tập trung tạo phần nghiệp vụ khác biệt thông qua các Skills cấu hình sẵn.</text>
+<rectangle x="60" y="948" width="520" height="125" fill="#FFF0B8" stroke="#0B1B3A" stroke-width="3" corner-radius="24"/>
+<rectangle x="82" y="970" width="56" height="56" corner-radius="full" fill="#0B1B3A" text="3" font-size="28" font-weight="800" color="#FFFFFF"/>
+<text x="154" y="970" width="404" height="28" font-size="22" font-weight="800" color="#1F2A44" text-align="left" line-height="1.25">Mở rộng nguồn</text>
+<text x="154" y="1006" width="404" height="45" font-size="16" font-weight="400" color="#1F2A44" text-align="left" line-height="1.4">Hệ thống cho phép điều chỉnh mã nguồn Java và Vue tùy ý sau khi sinh ra.</text>
+<text x="60" y="1155" width="1080" height="48" font-size="34" font-weight="800" color="#0B1B3A" text-align="left" line-height="1.4">Học được gì từ thiết kế này</text>
+<rectangle x="60" y="1221" width="340" height="130" fill="#0B1B3A" corner-radius="20"/>
+<line x1="90.8" y1="1261.8" x2="97.6" y2="1269" stroke="#FFC83D" stroke-width="5"/>
+<line x1="97.6" y1="1269" x2="110" y2="1253.8" stroke="#FFC83D" stroke-width="5"/>
+<text x="136" y="1241" width="244" height="90" font-size="16" font-weight="400" color="#FFFFFF" text-align="left" line-height="1.4">Nền tảng low-code kết hợp AI giúp giảm thiểu việc viết các mã CRUD lặp đi lặp lại.</text>
+<rectangle x="430" y="1221" width="340" height="130" fill="#0B1B3A" corner-radius="20"/>
+<line x1="460.8" y1="1261.8" x2="467.6" y2="1269" stroke="#FFC83D" stroke-width="5"/>
+<line x1="467.6" y1="1269" x2="480" y2="1253.8" stroke="#FFC83D" stroke-width="5"/>
+<text x="506" y="1241" width="244" height="90" font-size="16" font-weight="400" color="#FFFFFF" text-align="left" line-height="1.4">Kiến trúc sẵn sàng cho doanh nghiệp với phân quyền chi tiết, đa thuê bao và quản lý quy trình.</text>
+<rectangle x="800" y="1221" width="340" height="130" fill="#0B1B3A" corner-radius="20"/>
+<line x1="830.8" y1="1261.8" x2="837.6" y2="1269" stroke="#FFC83D" stroke-width="5"/>
+<line x1="837.6" y1="1269" x2="850" y2="1253.8" stroke="#FFC83D" stroke-width="5"/>
+<text x="876" y="1241" width="244" height="90" font-size="16" font-weight="400" color="#FFFFFF" text-align="left" line-height="1.4">Tách biệt rõ ràng giữa các phần chung có sẵn và phần nghiệp vụ riêng do AI sinh ra.</text>
+<text x="60" y="1403" width="1080" height="23" font-size="16" font-weight="400" color="#5B6478" text-align="left" line-height="1.4">Nguồn dữ kiện: jeecgboot/JeecgBoot · Giấy phép: Apache-2.0 · 48.799 sao · Quét ngày 2026-12-16</text>
+</content>
