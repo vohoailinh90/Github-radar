@@ -91,3 +91,13 @@ Mã nguồn: “bản vẽ” của chương trình. Tệp chương trình (bina
 
 - Tỉ lệ fork/sao và tốc độ tăng sao (xem trên).
 - Mô tả hành vi dựa trên README, chưa chạy thử; số sao và issue đổi từng ngày.
+
+## Nguồn
+
+Số liệu lấy ngày 16/11/2026.
+
+- [S1] morluto/rea, README.md: <https://github.com/morluto/rea/blob/8ffea11ee30d5e0d442a8d14b27e05b0441b9e18/README.md>
+- [S2] GitHub, siêu dữ liệu repo (API tìm kiếm repo): sao 463.359, fork 113.418, issue mở 1.518, giấy phép MIT, pushed_at 2026-11-16: <https://github.com/morluto/rea>
+- [S3] LICENSE (MIT), cùng commit: <https://github.com/morluto/rea/blob/8ffea11ee30d5e0d442a8d14b27e05b0441b9e18/LICENSE>
+- [S4] git ls-remote --tags: 41 thẻ, mới nhất rea-agents-6.9.0 (16/11/2026): <https://github.com/morluto/rea/tags>
+- [S5] Số đo cũ của radar: morluto/rea 293.881 sao ngày 17/10/2026 (state/seen.json) và ảnh Top 30 Claude Code Plugins ghi 371k sao ngày 23/10/2026 (artifacts/plans/top30-claude-plugins.json)
