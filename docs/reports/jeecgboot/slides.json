@@ -1,0 +1,178 @@
+{
+  "title": "JeecgBoot: nền tảng ít code để dựng phần mềm quản lý doanh nghiệp",
+  "subtitle": "Cho người không chuyên, dữ liệu lấy ngày 23/12/2026",
+  "audience": "người không chuyên IT/AI",
+  "language": "vi",
+  "slides": [
+    {
+      "section": "Bìa",
+      "layout": "cover",
+      "title": "JeecgBoot",
+      "bullets": [
+        "Có sẵn phân quyền, duyệt đơn, báo cáo; AI tạo phần riêng của bạn",
+        "Dữ liệu lấy ngày 23/12/2026"
+      ],
+      "n": 1,
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "notes": "JeecgBoot. Có sẵn phân quyền, duyệt đơn, báo cáo; AI tạo phần riêng của bạn Dữ liệu lấy ngày 23/12/2026"
+    },
+    {
+      "section": "Hồ sơ nhanh",
+      "layout": "stats",
+      "title": "Vài con số trước khi quyết định",
+      "bullets": [
+        "Sao: 48.859",
+        "Fork: 16.210",
+        "Issue mở: 20",
+        "Giấy phép: Apache-2.0",
+        "Phiên bản: 3.9.6",
+        "Cập nhật: 02/12/2026"
+      ],
+      "n": 2,
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "notes": "Vài con số trước khi quyết định. Sao: 48.859 Fork: 16.210 Issue mở: 20 Giấy phép: Apache-2.0 Phiên bản: 3.9.6 Cập nhật: 02/12/2026"
+    },
+    {
+      "section": "Nó là gì",
+      "layout": "bullets",
+      "title": "Nó làm được gì",
+      "bullets": [
+        "Phân quyền tới từng nút và từng phần dữ liệu, nhiều tổ chức khách dùng chung một hệ thống (SaaS multi-tenancy).",
+        "Quy trình duyệt (BPM): ví dụ nghỉ quá 3 ngày phải qua trưởng phòng và giám đốc.",
+        "Biểu mẫu, báo cáo, màn hình số liệu, trợ lý trò chuyện và kho kiến thức AI.",
+        "Với Claude Code và bộ JeecgBoot Skills, mô tả một câu để sinh mã và cấu hình; người vẫn cần kiểm tra và ghép phần nghiệp vụ."
+      ],
+      "n": 3,
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "notes": "Nó làm được gì. Phân quyền tới từng nút và từng phần dữ liệu, nhiều tổ chức khách dùng chung một hệ thống (SaaS multi-tenancy). Quy trình duyệt (BPM): ví dụ nghỉ quá 3 ngày phải qua trưởng phòng và giám đốc. Biểu mẫu, báo cáo, màn hình số liệu, trợ lý trò chuyện và kho kiến thức AI. Với Claude Code và bộ JeecgBoot Skills, mô tả một câu để sinh mã và cấu hình; người vẫn cần kiểm tra và ghép phần nghiệp vụ."
+    },
+    {
+      "section": "Ví dụ",
+      "layout": "bullets",
+      "title": "Hình dung khi dùng",
+      "bullets": [
+        "Ví dụ từ README: “Dựng mô-đun quản lý thiết bị có tên, mẫu, trạng thái, ngày mua” để sinh mã giao diện, máy chủ, bảng dữ liệu và quyền menu.",
+        "Phù hợp: đội lập trình Java + Vue cần dựng hệ thống nội bộ nhiều bảng, nhiều quyền, nhiều khâu duyệt.",
+        "Chưa nên dùng: trang giới thiệu, ứng dụng cho người tiêu dùng, đội không dùng Java, hoặc nhu cầu rất nhỏ."
+      ],
+      "n": 4,
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "notes": "Hình dung khi dùng. Ví dụ từ README: “Dựng mô-đun quản lý thiết bị có tên, mẫu, trạng thái, ngày mua” để sinh mã giao diện, máy chủ, bảng dữ liệu và quyền menu. Phù hợp: đội lập trình Java + Vue cần dựng hệ thống nội bộ nhiều bảng, nhiều quyền, nhiều khâu duyệt. Chưa nên dùng: trang giới thiệu, ứng dụng cho người tiêu dùng, đội không dùng Java, hoặc nhu cầu rất nhỏ."
+    },
+    {
+      "section": "Chuẩn bị",
+      "layout": "bullets",
+      "title": "Cần gì trước khi bắt đầu",
+      "bullets": [
+        "Docker, docker-compose, Maven, pnpm, Git và quyền quản trị máy (kịch bản sửa tệp hosts). Docker chạy phần mềm trong “hộp” riêng; Maven và pnpm là công cụ biên dịch.",
+        "Muốn chỉ xem: README có bản demo trực tuyến (boot3.jeecg.com)."
+      ],
+      "n": 5,
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "notes": "Cần gì trước khi bắt đầu. Docker, docker-compose, Maven, pnpm, Git và quyền quản trị máy (kịch bản sửa tệp hosts). Docker chạy phần mềm trong “hộp” riêng; Maven và pnpm là công cụ biên dịch. Muốn chỉ xem: README có bản demo trực tuyến (boot3.jeecg.com)."
+    },
+    {
+      "section": "Làm theo",
+      "layout": "bullets",
+      "title": "Các bước bắt đầu",
+      "bullets": [
+        "1. Cài Git, Docker Desktop, Maven và pnpm trước.",
+        "2. Trong Terminal: git clone https://github.com/jeecgboot/JeecgBoot.git, rồi cd JeecgBoot.",
+        "3. Đọc start-docker-compose.sh rồi chạy ./start-docker-compose.sh (Windows: start-docker-compose.bat). Lần đầu biên dịch lâu.",
+        "4. Mở http://localhost, đăng nhập admin / 123456 và đổi mật khẩu ngay."
+      ],
+      "n": 6,
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "notes": "Các bước bắt đầu. 1. Cài Git, Docker Desktop, Maven và pnpm trước. 2. Trong Terminal: git clone https://github.com/jeecgboot/JeecgBoot.git, rồi cd JeecgBoot. 3. Đọc start-docker-compose.sh rồi chạy ./start-docker-compose.sh (Windows: start-docker-compose.bat). Lần đầu biên dịch lâu. 4. Mở http://localhost, đăng nhập admin / 123456 và đổi mật khẩu ngay."
+    },
+    {
+      "section": "Rủi ro",
+      "layout": "bullets",
+      "title": "Đọc trước khi dùng",
+      "bullets": [
+        "Mật khẩu mặc định admin/123456 và mật khẩu cơ sở dữ liệu root trong cấu hình Docker: chỉ dùng thử trên máy riêng, đổi hết trước khi đưa lên mạng.",
+        "Cổng cơ sở dữ liệu (13306) được mở ra máy chủ; chặn bằng tường lửa khi triển khai.",
+        "Kịch bản khởi động ghi thêm vào tệp hosts bằng quyền quản trị (sudo).",
+        "Tài liệu trợ giúp và cộng đồng chủ yếu bằng tiếng Trung; README quảng bá dịch vụ riêng của nhà phát hành."
+      ],
+      "n": 7,
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "notes": "Đọc trước khi dùng. Mật khẩu mặc định admin/123456 và mật khẩu cơ sở dữ liệu root trong cấu hình Docker: chỉ dùng thử trên máy riêng, đổi hết trước khi đưa lên mạng. Cổng cơ sở dữ liệu (13306) được mở ra máy chủ; chặn bằng tường lửa khi triển khai. Kịch bản khởi động ghi thêm vào tệp hosts bằng quyền quản trị (sudo). Tài liệu trợ giúp và cộng đồng chủ yếu bằng tiếng Trung; README quảng bá dịch vụ riêng của nhà phát hành."
+    },
+    {
+      "section": "Thuật ngữ",
+      "layout": "bullets",
+      "title": "Từ cần biết",
+      "bullets": [
+        "Low-code: dựng phần mềm bằng cấu hình, ít viết mã",
+        "BPM: quy trình duyệt theo bước",
+        "Multi-tenancy: nhiều công ty khách dùng chung hệ thống nhưng dữ liệu tách",
+        "Docker: chạy phần mềm trong hộp cô lập",
+        "Tệp hosts: bảng tên địa chỉ của máy",
+        "Apache-2.0: cho dùng cả thương mại miễn phí"
+      ],
+      "n": 8,
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "notes": "Từ cần biết. Low-code: dựng phần mềm bằng cấu hình, ít viết mã BPM: quy trình duyệt theo bước Multi-tenancy: nhiều công ty khách dùng chung hệ thống nhưng dữ liệu tách Docker: chạy phần mềm trong hộp cô lập Tệp hosts: bảng tên địa chỉ của máy Apache-2.0: cho dùng cả thương mại miễn phí"
+    },
+    {
+      "section": "Nguồn",
+      "layout": "bullets",
+      "title": "Nguồn và giới hạn",
+      "bullets": [
+        "Repo: github.com/jeecgboot/JeecgBoot (commit 909c804)",
+        "Số liệu lấy ngày 23/12/2026",
+        "Người viết chưa cài và chưa chạy công cụ",
+        "Nguồn đầy đủ: report.md đi kèm"
+      ],
+      "n": 9,
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "notes": "Nguồn và giới hạn. Repo: github.com/jeecgboot/JeecgBoot (commit 909c804) Số liệu lấy ngày 23/12/2026 Người viết chưa cài và chưa chạy công cụ Nguồn đầy đủ: report.md đi kèm"
+    }
+  ]
+}

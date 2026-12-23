@@ -1,0 +1,169 @@
+{
+  "title": "Paperclip: quản lý một đội trợ lý AI như quản lý công ty",
+  "subtitle": "Cho người không chuyên, dữ liệu lấy ngày 23/12/2026",
+  "audience": "người không chuyên IT/AI",
+  "language": "vi",
+  "slides": [
+    {
+      "section": "Bìa",
+      "layout": "cover",
+      "title": "Paperclip",
+      "bullets": [
+        "Giao mục tiêu, lập sơ đồ tổ chức, đặt ngân sách cho nhiều trợ lý AI",
+        "Dữ liệu lấy ngày 23/12/2026"
+      ],
+      "n": 1,
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "notes": "Paperclip. Giao mục tiêu, lập sơ đồ tổ chức, đặt ngân sách cho nhiều trợ lý AI Dữ liệu lấy ngày 23/12/2026"
+    },
+    {
+      "section": "Hồ sơ nhanh",
+      "layout": "stats",
+      "title": "Vài con số trước khi quyết định",
+      "bullets": [
+        "Sao: 123.895",
+        "Fork: 20.687",
+        "Issue mở: 7.017",
+        "Giấy phép: MIT",
+        "Cập nhật: 23/12/2026",
+        "Bản mới nhất: v2026.1221.0"
+      ],
+      "n": 2,
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "notes": "Vài con số trước khi quyết định. Sao: 123.895 Fork: 20.687 Issue mở: 7.017 Giấy phép: MIT Cập nhật: 23/12/2026 Bản mới nhất: v2026.1221.0"
+    },
+    {
+      "section": "Nó là gì",
+      "layout": "bullets",
+      "title": "Nó làm được gì",
+      "bullets": [
+        "Bạn đặt mục tiêu, “tuyển” trợ lý vào các vai (CEO, kỹ sư, marketing), duyệt chiến lược rồi theo dõi trên bảng điều khiển.",
+        "Trợ lý thức dậy theo “nhịp tim” (heartbeat): được giao việc, có tin nhắn mới, hoặc đến giờ hẹn.",
+        "Ngân sách theo công ty, trợ lý, dự án; cảnh báo ngưỡng và tạm dừng khi chạm giới hạn. Việc đang chạy có thể làm trễ lệnh dừng.",
+        "Khâu duyệt: phê duyệt, tạm dừng, đổi người hoặc dừng việc khi cần; mọi thay đổi có nhật ký."
+      ],
+      "n": 3,
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "notes": "Nó làm được gì. Bạn đặt mục tiêu, “tuyển” trợ lý vào các vai (CEO, kỹ sư, marketing), duyệt chiến lược rồi theo dõi trên bảng điều khiển. Trợ lý thức dậy theo “nhịp tim” (heartbeat): được giao việc, có tin nhắn mới, hoặc đến giờ hẹn. Ngân sách theo công ty, trợ lý, dự án; cảnh báo ngưỡng và tạm dừng khi chạm giới hạn. Việc đang chạy có thể làm trễ lệnh dừng. Khâu duyệt: phê duyệt, tạm dừng, đổi người hoặc dừng việc khi cần; mọi thay đổi có nhật ký."
+    },
+    {
+      "section": "Ví dụ",
+      "layout": "bullets",
+      "title": "Hình dung khi dùng",
+      "bullets": [
+        "Ví dụ minh họa: một trợ lý soạn báo cáo tuần theo lịch, trợ lý khác kiểm tra, bạn chỉ duyệt bản cuối.",
+        "Phù hợp: người làm một mình hoặc nhóm nhỏ đã dùng nhiều trợ lý AI cho việc lặp lại.",
+        "Chưa nên dùng: chưa dùng trợ lý AI nào; chỉ cần một trợ lý trò chuyện; không chấp nhận rủi ro chi phí tự động."
+      ],
+      "n": 4,
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "notes": "Hình dung khi dùng. Ví dụ minh họa: một trợ lý soạn báo cáo tuần theo lịch, trợ lý khác kiểm tra, bạn chỉ duyệt bản cuối. Phù hợp: người làm một mình hoặc nhóm nhỏ đã dùng nhiều trợ lý AI cho việc lặp lại. Chưa nên dùng: chưa dùng trợ lý AI nào; chỉ cần một trợ lý trò chuyện; không chấp nhận rủi ro chi phí tự động."
+    },
+    {
+      "section": "Chuẩn bị",
+      "layout": "bullets",
+      "title": "Cần gì trước khi bắt đầu",
+      "bullets": [
+        "Node.js 24.11 trở lên, và ít nhất một trợ lý AI (kèm tài khoản hoặc khóa API của nó).",
+        "Mặc định chỉ truy cập từ chính máy đó (loopback). Muốn dùng trong mạng nội bộ: thêm --bind lan hoặc --bind tailnet để bật chế độ có đăng nhập."
+      ],
+      "n": 5,
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "notes": "Cần gì trước khi bắt đầu. Node.js 24.11 trở lên, và ít nhất một trợ lý AI (kèm tài khoản hoặc khóa API của nó). Mặc định chỉ truy cập từ chính máy đó (loopback). Muốn dùng trong mạng nội bộ: thêm --bind lan hoặc --bind tailnet để bật chế độ có đăng nhập."
+    },
+    {
+      "section": "Làm theo",
+      "layout": "bullets",
+      "title": "Các bước bắt đầu",
+      "bullets": [
+        "1. Cài Node.js 24.11 trở lên (nodejs.org).",
+        "2. Mở Terminal, chạy npx paperclipai@latest onboard --yes.",
+        "3. Mở trang web trên máy (mặc định http://localhost:3100), tạo trợ lý đầu tiên theo hướng dẫn 5 phút.",
+        "4. Đặt ngân sách nhỏ trước khi giao việc đầu tiên, và xem nhật ký chạy."
+      ],
+      "n": 6,
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "notes": "Các bước bắt đầu. 1. Cài Node.js 24.11 trở lên (nodejs.org). 2. Mở Terminal, chạy npx paperclipai@latest onboard --yes. 3. Mở trang web trên máy (mặc định http://localhost:3100), tạo trợ lý đầu tiên theo hướng dẫn 5 phút. 4. Đặt ngân sách nhỏ trước khi giao việc đầu tiên, và xem nhật ký chạy."
+    },
+    {
+      "section": "Rủi ro",
+      "layout": "bullets",
+      "title": "Đọc trước khi dùng",
+      "bullets": [
+        "Chi phí: phần mềm miễn phí nhưng trợ lý AI tính tiền theo lượng dùng; chạy tự động 24/7 có thể tốn nhiều.",
+        "Thu thập số liệu sử dụng ẩn danh bật mặc định; tắt bằng telemetry.enabled: false trong tệp cấu hình.",
+        "Quyền của trợ lý: kết nối GitHub, Notion…, nên đặt thao tác là hỏi trước (Ask first).",
+        "Dự án thay đổi rất nhanh: 7.017 issue mở; một số tính năng ghi là thử nghiệm."
+      ],
+      "n": 7,
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "notes": "Đọc trước khi dùng. Chi phí: phần mềm miễn phí nhưng trợ lý AI tính tiền theo lượng dùng; chạy tự động 24/7 có thể tốn nhiều. Thu thập số liệu sử dụng ẩn danh bật mặc định; tắt bằng telemetry.enabled: false trong tệp cấu hình. Quyền của trợ lý: kết nối GitHub, Notion…, nên đặt thao tác là hỏi trước (Ask first). Dự án thay đổi rất nhanh: 7.017 issue mở; một số tính năng ghi là thử nghiệm."
+    },
+    {
+      "section": "Thuật ngữ",
+      "layout": "bullets",
+      "title": "Từ cần biết",
+      "bullets": [
+        "Agent (trợ lý AI): chương trình AI tự làm việc",
+        "Heartbeat: tín hiệu đánh thức trợ lý theo đợt",
+        "Khóa API: mã để dùng dịch vụ AI và bị tính phí",
+        "npx: lệnh đi kèm Node.js, tải và chạy chương trình",
+        "localhost: địa chỉ chỉ máy bạn mở được",
+        "Telemetry: gửi số liệu sử dụng về nhà phát triển"
+      ],
+      "n": 8,
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "notes": "Từ cần biết. Agent (trợ lý AI): chương trình AI tự làm việc Heartbeat: tín hiệu đánh thức trợ lý theo đợt Khóa API: mã để dùng dịch vụ AI và bị tính phí npx: lệnh đi kèm Node.js, tải và chạy chương trình localhost: địa chỉ chỉ máy bạn mở được Telemetry: gửi số liệu sử dụng về nhà phát triển"
+    },
+    {
+      "section": "Nguồn",
+      "layout": "bullets",
+      "title": "Nguồn và giới hạn",
+      "bullets": [
+        "Repo: github.com/paperclipai/paperclip (commit c0ad562)",
+        "Số liệu lấy ngày 23/12/2026",
+        "Người viết chưa cài và chưa chạy công cụ",
+        "Nguồn đầy đủ: report.md đi kèm"
+      ],
+      "n": 9,
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "notes": "Nguồn và giới hạn. Repo: github.com/paperclipai/paperclip (commit c0ad562) Số liệu lấy ngày 23/12/2026 Người viết chưa cài và chưa chạy công cụ Nguồn đầy đủ: report.md đi kèm"
+    }
+  ]
+}

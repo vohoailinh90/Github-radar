@@ -1,0 +1,33 @@
+{
+  "snapshot_date": "2026-12-23",
+  "sources": [
+    {
+      "id": "S1",
+      "name": "jeecgboot/JeecgBoot, README.en-US.md",
+      "url": "https://github.com/jeecgboot/JeecgBoot/blob/909c80430912d03b9ebd090b64919a3e187cf183/README.en-US.md",
+      "pinned_url": "https://github.com/jeecgboot/JeecgBoot/blob/909c80430912d03b9ebd090b64919a3e187cf183/README.en-US.md",
+      "commit": "909c80430912d03b9ebd090b64919a3e187cf183"
+    },
+    {
+      "id": "S2",
+      "name": "jeecgboot/JeecgBoot, GitHub, siêu dữ liệu repo: sao 48.859, fork 16.210, issue mở 20, giấy phép Apache-2.0, pushed_at 2026-12-02",
+      "url": "https://github.com/jeecgboot/JeecgBoot",
+      "pinned_url": null,
+      "commit": null
+    },
+    {
+      "id": "S3",
+      "name": "jeecgboot/JeecgBoot, start-docker-compose.sh",
+      "url": "https://github.com/jeecgboot/JeecgBoot/blob/909c80430912d03b9ebd090b64919a3e187cf183/start-docker-compose.sh",
+      "pinned_url": "https://github.com/jeecgboot/JeecgBoot/blob/909c80430912d03b9ebd090b64919a3e187cf183/start-docker-compose.sh",
+      "commit": "909c80430912d03b9ebd090b64919a3e187cf183"
+    },
+    {
+      "id": "S4",
+      "name": "jeecgboot/JeecgBoot, docker-compose.yml",
+      "url": "https://github.com/jeecgboot/JeecgBoot/blob/909c80430912d03b9ebd090b64919a3e187cf183/docker-compose.yml",
+      "pinned_url": "https://github.com/jeecgboot/JeecgBoot/blob/909c80430912d03b9ebd090b64919a3e187cf183/docker-compose.yml",
+      "commit": "909c80430912d03b9ebd090b64919a3e187cf183"
+    }
+  ]
+}

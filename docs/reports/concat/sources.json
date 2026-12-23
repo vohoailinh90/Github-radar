@@ -1,0 +1,33 @@
+{
+  "snapshot_date": "2026-12-23",
+  "sources": [
+    {
+      "id": "S1",
+      "name": "jub0t/Concat, README.md",
+      "url": "https://github.com/jub0t/Concat/blob/3188d86cea61b551e4a6043eef225fefa99876a9/README.md",
+      "pinned_url": "https://github.com/jub0t/Concat/blob/3188d86cea61b551e4a6043eef225fefa99876a9/README.md",
+      "commit": "3188d86cea61b551e4a6043eef225fefa99876a9"
+    },
+    {
+      "id": "S2",
+      "name": "jub0t/Concat, GitHub, siêu dữ liệu repo: sao 29.348, fork 3.571, issue mở 423, pushed_at 2026-12-23",
+      "url": "https://github.com/jub0t/Concat",
+      "pinned_url": null,
+      "commit": null
+    },
+    {
+      "id": "S3",
+      "name": "jub0t/Concat, LICENSING.md",
+      "url": "https://github.com/jub0t/Concat/blob/3188d86cea61b551e4a6043eef225fefa99876a9/LICENSING.md",
+      "pinned_url": "https://github.com/jub0t/Concat/blob/3188d86cea61b551e4a6043eef225fefa99876a9/LICENSING.md",
+      "commit": "3188d86cea61b551e4a6043eef225fefa99876a9"
+    },
+    {
+      "id": "S4",
+      "name": "jub0t/Concat, git ls-remote --tags: 45 thẻ, mới nhất v0.2.14",
+      "url": "https://github.com/jub0t/Concat/tags",
+      "pinned_url": null,
+      "commit": null
+    }
+  ]
+}

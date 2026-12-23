@@ -1,0 +1,14 @@
+{
+  "canvas": "https://moda.app/canvas/d86ae8af-7e54-4bf2-ad85-a8af50ffd0a9?source=agent",
+  "canvas_id": "cvs_6RDBMAYZJM9FSAV1D8NX8FZM59",
+  "pages": 9,
+  "built": "2026-12-23",
+  "brand_kit": null,
+  "source": {
+    "repo": "https://github.com/Jakeschincariol/founder-skill",
+    "commit": "fd9385b",
+    "data_date": "2026-12-23"
+  },
+  "status": "canvas built; PPTX not yet downloaded",
+  "slides_json_sha256": "9c6fc3ecc9c19c32db65a1058710c696f5ff5706bd7d36d94d11f56aba046519"
+}

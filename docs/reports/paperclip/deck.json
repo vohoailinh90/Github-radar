@@ -1,0 +1,14 @@
+{
+  "canvas": "https://moda.app/canvas/392ede01-4d1b-4839-9c43-8655d806ce16?source=agent",
+  "canvas_id": "cvs_1S5VF02K8V90WSRGW6AQC0DKGP",
+  "pages": 9,
+  "built": "2026-12-23",
+  "brand_kit": null,
+  "source": {
+    "repo": "https://github.com/paperclipai/paperclip",
+    "commit": "c0ad562",
+    "data_date": "2026-12-23"
+  },
+  "status": "canvas built; PPTX not yet downloaded",
+  "slides_json_sha256": "1a237c716556f6db14c1a3348df3576225fe650e67a6570c07e04bea520ede32"
+}

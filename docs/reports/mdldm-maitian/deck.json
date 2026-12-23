@@ -1,0 +1,14 @@
+{
+  "canvas": "https://moda.app/canvas/b43c8dd9-337e-441b-bfde-df9350a71a98?source=agent",
+  "canvas_id": "cvs_5M7J6XJCVY8GDVZQPZJD8AE6MR",
+  "pages": 9,
+  "built": "2026-12-23",
+  "brand_kit": null,
+  "source": {
+    "repo": "https://github.com/CzzzzzzJ/mdldm-maitian",
+    "commit": "1912eb1",
+    "data_date": "2026-12-23"
+  },
+  "status": "canvas built; PPTX not yet downloaded",
+  "slides_json_sha256": "6dc34fd01aea558b144b42402a4796843d7fe90ab53e2a99c3a4191dac3fa76d"
+}

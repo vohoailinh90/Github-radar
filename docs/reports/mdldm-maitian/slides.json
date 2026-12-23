@@ -1,0 +1,171 @@
+{
+  "title": "Mạch Điền (麦田): một video, điền sẵn lên nhiều nền tảng",
+  "subtitle": "Cho người không chuyên, dữ liệu lấy ngày 23/12/2026",
+  "audience": "người không chuyên IT/AI",
+  "language": "vi",
+  "slides": [
+    {
+      "section": "Bìa",
+      "layout": "cover",
+      "title": "Mạch Điền (麦田)",
+      "bullets": [
+        "Trợ lý AI điền sẵn bài đăng, bạn bấm đăng; số liệu tự về một chỗ",
+        "Dữ liệu lấy ngày 23/12/2026"
+      ],
+      "n": 1,
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "notes": "Mạch Điền (麦田). Trợ lý AI điền sẵn bài đăng, bạn bấm đăng; số liệu tự về một chỗ Dữ liệu lấy ngày 23/12/2026"
+    },
+    {
+      "section": "Hồ sơ nhanh",
+      "layout": "stats",
+      "title": "Vài con số trước khi quyết định",
+      "bullets": [
+        "Sao: 3.311",
+        "Fork: 758",
+        "Issue mở: 6",
+        "Giấy phép: MIT",
+        "Cập nhật: 22/12/2026",
+        "Bản mới nhất: v0.5.0"
+      ],
+      "n": 2,
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "notes": "Vài con số trước khi quyết định. Sao: 3.311 Fork: 758 Issue mở: 6 Giấy phép: MIT Cập nhật: 22/12/2026 Bản mới nhất: v0.5.0"
+    },
+    {
+      "section": "Nó là gì",
+      "layout": "bullets",
+      "title": "Nó làm được gì",
+      "bullets": [
+        "Bạn bảo trợ lý AI “整理发布” (sắp xếp đăng bài): nó xem video, viết chữ cho từng nền tảng và tạo tệp kế hoạch.",
+        "Một tiện ích Chrome (麦田发布助手) điền tiêu đề, ảnh bìa, lịch đăng vào trang tải lên, dùng trình duyệt bạn đã đăng nhập sẵn.",
+        "YouTube, X, Instagram: tự gửi sau khi đối chiếu. Bốn nền tảng Trung Quốc (Bilibili, Douyin, Xiaohongshu, Video Account của WeChat) chỉ điền, bạn tự bấm đăng.",
+        "Mỗi ngày thu lượt xem, tương tác, người theo dõi; có bảng theo dõi trên web và thông báo qua Feishu."
+      ],
+      "n": 3,
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "notes": "Nó làm được gì. Bạn bảo trợ lý AI “整理发布” (sắp xếp đăng bài): nó xem video, viết chữ cho từng nền tảng và tạo tệp kế hoạch. Một tiện ích Chrome (麦田发布助手) điền tiêu đề, ảnh bìa, lịch đăng vào trang tải lên, dùng trình duyệt bạn đã đăng nhập sẵn. YouTube, X, Instagram: tự gửi sau khi đối chiếu. Bốn nền tảng Trung Quốc (Bilibili, Douyin, Xiaohongshu, Video Account của WeChat) chỉ điền, bạn tự bấm đăng. Mỗi ngày thu lượt xem, tương tác, người theo dõi; có bảng theo dõi trên web và thông báo qua Feishu."
+    },
+    {
+      "section": "Ví dụ",
+      "layout": "bullets",
+      "title": "Hình dung khi dùng",
+      "bullets": [
+        "Ví dụ minh họa: mỗi tuần một video, trước đây mở sáu trang để dán chữ, nay chỉ kiểm tra rồi bấm đăng.",
+        "Phù hợp: người làm video đăng nhiều nền tảng, nhất là thị trường Trung Quốc, có người hỗ trợ kỹ thuật.",
+        "Chưa nên dùng: chỉ đăng một hai kênh; không muốn dùng dòng lệnh; không đọc được tiếng Trung."
+      ],
+      "n": 4,
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "notes": "Hình dung khi dùng. Ví dụ minh họa: mỗi tuần một video, trước đây mở sáu trang để dán chữ, nay chỉ kiểm tra rồi bấm đăng. Phù hợp: người làm video đăng nhiều nền tảng, nhất là thị trường Trung Quốc, có người hỗ trợ kỹ thuật. Chưa nên dùng: chỉ đăng một hai kênh; không muốn dùng dòng lệnh; không đọc được tiếng Trung."
+    },
+    {
+      "section": "Chuẩn bị",
+      "layout": "bullets",
+      "title": "Cần gì trước khi bắt đầu",
+      "bullets": [
+        "Máy Mac hoặc Windows 10/11 bật thường xuyên, Node.js 22.5 trở lên, Google Chrome, Git; muốn AI viết chữ thì thêm một trợ lý như Claude Code hoặc Codex, có thể tốn phí riêng.",
+        "README còn có lệnh cài một dòng tải và chạy kịch bản từ mạng; hãy đọc kịch bản trước khi chạy."
+      ],
+      "n": 5,
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "notes": "Cần gì trước khi bắt đầu. Máy Mac hoặc Windows 10/11 bật thường xuyên, Node.js 22.5 trở lên, Google Chrome, Git; muốn AI viết chữ thì thêm một trợ lý như Claude Code hoặc Codex, có thể tốn phí riêng. README còn có lệnh cài một dòng tải và chạy kịch bản từ mạng; hãy đọc kịch bản trước khi chạy."
+    },
+    {
+      "section": "Làm theo",
+      "layout": "bullets",
+      "title": "Các bước bắt đầu",
+      "bullets": [
+        "1. Cài Node.js (nodejs.org), Git và Chrome.",
+        "2. Trong Terminal chạy git clone https://github.com/CzzzzzzJ/mdldm-maitian.git, rồi cd mdldm-maitian.",
+        "3. Xem thử bằng dữ liệu giả: node src/demo.mjs, mở http://localhost:8788/?key=demo.",
+        "4. Khi quyết định dùng thật: node src/init.mjs (trình cài đặt), thêm tiện ích và đăng nhập trong Chrome riêng, rồi node src/hub.mjs doctor để kiểm tra."
+      ],
+      "n": 6,
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "notes": "Các bước bắt đầu. 1. Cài Node.js (nodejs.org), Git và Chrome. 2. Trong Terminal chạy git clone https://github.com/CzzzzzzJ/mdldm-maitian.git, rồi cd mdldm-maitian. 3. Xem thử bằng dữ liệu giả: node src/demo.mjs, mở http://localhost:8788/?key=demo. 4. Khi quyết định dùng thật: node src/init.mjs (trình cài đặt), thêm tiện ích và đăng nhập trong Chrome riêng, rồi node src/hub.mjs doctor để kiểm tra."
+    },
+    {
+      "section": "Rủi ro",
+      "layout": "bullets",
+      "title": "Đọc trước khi dùng",
+      "bullets": [
+        "Rủi ro tài khoản: tự động điền trên nền tảng có thể bị hạn chế. README cố giảm rủi ro (không lưu mật khẩu; riêng bốn nền tảng Trung Quốc bạn bấm đăng), nhưng không bảo đảm.",
+        "Phiên đăng nhập nằm trên máy (thư mục chrome-profile/); ai vào được máy có thể dùng tài khoản.",
+        "Tiện ích Chrome tự cập nhật từ cửa hàng và công cụ dùng chính mã của tiện ích đó; bạn phải tin người phát hành.",
+        "Mở ra mạng ngoài (tunnel) cần đặt mật khẩu hoặc xác thực.",
+        "Trang cuối trình cài có liên kết quảng bá của tác giả; tắt bằng \"learnLinks\": false."
+      ],
+      "n": 7,
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "notes": "Đọc trước khi dùng. Rủi ro tài khoản: tự động điền trên nền tảng có thể bị hạn chế. README cố giảm rủi ro (không lưu mật khẩu; riêng bốn nền tảng Trung Quốc bạn bấm đăng), nhưng không bảo đảm. Phiên đăng nhập nằm trên máy (thư mục chrome-profile/); ai vào được máy có thể dùng tài khoản. Tiện ích Chrome tự cập nhật từ cửa hàng và công cụ dùng chính mã của tiện ích đó; bạn phải tin người phát hành. Mở ra mạng ngoài (tunnel) cần đặt mật khẩu hoặc xác thực. Trang cuối trình cài có liên kết quảng bá của tác giả; tắt bằng \"learnLinks\": false."
+    },
+    {
+      "section": "Thuật ngữ",
+      "layout": "bullets",
+      "title": "Từ cần biết",
+      "bullets": [
+        "Terminal: cửa sổ gõ lệnh",
+        "Git clone: tải toàn bộ mã về máy",
+        "Node.js: môi trường chạy chương trình JavaScript",
+        "Skill: tập hướng dẫn cho trợ lý AI",
+        "Tiện ích: phần mở rộng của trình duyệt",
+        "Feishu: ứng dụng nhắn tin công việc",
+        "Tunnel: đường nối để truy cập máy từ ngoài"
+      ],
+      "n": 8,
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "notes": "Từ cần biết. Terminal: cửa sổ gõ lệnh Git clone: tải toàn bộ mã về máy Node.js: môi trường chạy chương trình JavaScript Skill: tập hướng dẫn cho trợ lý AI Tiện ích: phần mở rộng của trình duyệt Feishu: ứng dụng nhắn tin công việc Tunnel: đường nối để truy cập máy từ ngoài"
+    },
+    {
+      "section": "Nguồn",
+      "layout": "bullets",
+      "title": "Nguồn và giới hạn",
+      "bullets": [
+        "Repo: github.com/CzzzzzzJ/mdldm-maitian (commit 1912eb1)",
+        "Số liệu lấy ngày 23/12/2026",
+        "Người viết chưa cài và chưa chạy công cụ",
+        "Nguồn đầy đủ: report.md đi kèm"
+      ],
+      "n": 9,
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "notes": "Nguồn và giới hạn. Repo: github.com/CzzzzzzJ/mdldm-maitian (commit 1912eb1) Số liệu lấy ngày 23/12/2026 Người viết chưa cài và chưa chạy công cụ Nguồn đầy đủ: report.md đi kèm"
+    }
+  ]
+}

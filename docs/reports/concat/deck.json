@@ -1,0 +1,14 @@
+{
+  "canvas": "https://moda.app/canvas/07c71e3c-f959-49de-b80c-b4f40c540bd8?source=agent",
+  "canvas_id": "cvs_07RWF3SYAS97FBG35MYG6582YR",
+  "pages": 9,
+  "built": "2026-12-23",
+  "brand_kit": null,
+  "source": {
+    "repo": "https://github.com/jub0t/Concat",
+    "commit": "3188d86",
+    "data_date": "2026-12-23"
+  },
+  "status": "canvas built; PPTX not yet downloaded",
+  "slides_json_sha256": "5f3bd30b2e046c896a11b302f7736e36f57e26a0c496841bf5db377dce0e7a50"
+}

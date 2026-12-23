@@ -1,0 +1,14 @@
+{
+  "canvas": "https://moda.app/canvas/cb13e16e-dae7-46dd-98c2-97fc5154e5b8?source=agent",
+  "canvas_id": "cvs_6B2FGPXPQ78VESHGMQZH8N9SDR",
+  "pages": 9,
+  "built": "2026-12-23",
+  "brand_kit": null,
+  "source": {
+    "repo": "https://github.com/jeecgboot/JeecgBoot",
+    "commit": "909c804",
+    "data_date": "2026-12-23"
+  },
+  "status": "canvas built; PPTX not yet downloaded",
+  "slides_json_sha256": "7a9f0a230fa777913b6114ac5576f8f8502b19cca322bd2a0de38b9463032f0a"
+}
