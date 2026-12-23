@@ -86,3 +86,12 @@ Skill (kỹ năng): gói chỉ dẫn cài thêm cho AI. Hệ thống thiết k�
 
 - Các con số 192, 80, 74, 22, 120 do README nêu.
 - Mô tả hành vi dựa trên README, chưa chạy thử; số sao và issue đổi từng ngày.
+
+## Nguồn
+
+Số liệu lấy ngày 16/11/2026.
+
+- [S1] nextlevelbuilder/ui-ux-pro-max-skill, README.md: <https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/e59ff376a41f7ca47b7541ad5c116495cbade3ee/README.md>
+- [S2] GitHub, siêu dữ liệu repo (API tìm kiếm repo): sao 150.260, fork 15.885, issue mở 83, giấy phép MIT, pushed_at 2026-11-16: <https://github.com/nextlevelbuilder/ui-ux-pro-max-skill>
+- [S3] LICENSE (MIT), cùng commit: <https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/e59ff376a41f7ca47b7541ad5c116495cbade3ee/LICENSE>
+- [S4] git ls-remote --tags: 49 thẻ, mới nhất v2.15.0 (16/11/2026): <https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tags>
