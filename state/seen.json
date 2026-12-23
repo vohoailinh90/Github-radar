@@ -69,6 +69,11 @@
     "covered": "2026-10-14",
     "stars": 38852
   },
+  "ccch1mneyyy/dsh-Go": {
+    "bucket": "ai",
+    "covered": "2026-12-02",
+    "stars": 36928
+  },
   "crisng95/flowkit": {
     "bucket": "ai",
     "covered": "2026-10-16",
@@ -108,6 +113,11 @@
     "bucket": "solutions",
     "covered": "2026-10-17",
     "stars": 21331
+  },
+  "jub0t/Concat": {
+    "bucket": "software",
+    "covered": "2026-11-21",
+    "stars": 19285
   },
   "kestra-io/kestra": {
     "bucket": "solutions",
