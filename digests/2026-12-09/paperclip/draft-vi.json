@@ -1,0 +1,300 @@
+{
+  "draft": {
+    "analogy": "Giống như việc bạn điều hành một công ty ảo, nơi các nhân viên AI có cấp bậc, ngân sách và công việc được giao rõ ràng.",
+    "caveats": [
+      "Dự án đang trong giai đoạn phát triển nhanh",
+      "Yêu cầu khóa API từ các nhà cung cấp AI như Anthropic hoặc OpenAI"
+    ],
+    "facebook": {
+      "caption": "Quản lý đội ngũ AI agents như một doanh nghiệp thực thụ với Paperclip!",
+      "hashtags": [
+        "#Paperclip",
+        "#AIAgents",
+        "#OpenSource",
+        "#Automation"
+      ]
+    },
+    "glossary": [
+      {
+        "meaning": "Tác nhân AI tự trị thực hiện các công việc được giao.",
+        "term": "Agent"
+      },
+      {
+        "meaning": "Nhịp đánh thức agent để kiểm tra công việc mới.",
+        "term": "Heartbeat"
+      }
+    ],
+    "guide": {
+      "next": [
+        "Khám phá sơ đồ tổ chức và thêm các agents mới",
+        "Thiết lập ngân sách và quy trình phê duyệt",
+        "Kết nối các dịch vụ bên ngoài"
+      ],
+      "outcome": "Khởi chạy thành công giao diện Paperclip tại máy cục bộ để quản lý các tác nhân AI và tác vụ.",
+      "requirements": [
+        {
+          "detail": "Cần thiết để chạy các lệnh npx và gói ứng dụng.",
+          "evidence": "README",
+          "item": "Node.js 24.11+",
+          "link_ref": null
+        },
+        {
+          "detail": "Trình quản lý gói cho mã nguồn thủ công.",
+          "evidence": "README",
+          "item": "pnpm 9.15+",
+          "link_ref": null
+        }
+      ],
+      "steps": [
+        {
+          "commands": [
+            "npx paperclipai@latest onboard --yes"
+          ],
+          "do": [
+            "Mở terminal trên máy tính của bạn.",
+            "Chạy lệnh cài đặt và khởi chạy tự động."
+          ],
+          "evidence": "README",
+          "expect": "Quá trình onboard thiết lập cấu hình thành công trên hệ thống.",
+          "if_fails": "Nếu gặp lỗi E404 do registry riêng, hãy chạy lệnh với registry công khai.",
+          "link_ref": null,
+          "snippet_ref": null,
+          "title": "Cài đặt và khởi chạy nhanh",
+          "why": "Khởi động ứng dụng Paperclip trực tiếp từ npm mà không cần cấu hình thủ công phức tạp."
+        },
+        {
+          "commands": [
+            "ANTHROPIC_API_KEY=... npx paperclipai test-drive"
+          ],
+          "do": [
+            "Mở terminal.",
+            "Cung cấp khóa API Anthropic và chạy lệnh test-drive."
+          ],
+          "evidence": "README",
+          "expect": "Trình duyệt tự động mở sau khi thiết lập thành công.",
+          "if_fails": "",
+          "link_ref": null,
+          "snippet_ref": null,
+          "title": "Khởi chạy phiên bản thử nghiệm độc lập",
+          "why": "Sử dụng chế độ test-drive để kiểm tra nhanh với CEO agent được tích hợp sẵn."
+        },
+        {
+          "commands": [
+            "git clone https://github.com/paperclipai/paperclip.git",
+            "cd paperclip",
+            "pnpm install",
+            "pnpm dev"
+          ],
+          "do": [
+            "Sao chép kho lưu trữ Git.",
+            "Cài đặt các gói phụ thuộc và chạy chế độ phát triển."
+          ],
+          "evidence": "README",
+          "expect": "Ứng dụng khởi động giao diện và API tại localhost:3100 với cơ sở dữ liệu nhúng.",
+          "if_fails": "",
+          "link_ref": null,
+          "snippet_ref": null,
+          "title": "Cài đặt thủ công từ mã nguồn",
+          "why": "Tải mã nguồn và chạy trực tiếp để phát triển hoặc tùy chỉnh sâu hơn."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "evidence": "README",
+          "fix": "Sử dụng cờ --registry để ép buộc dùng registry công khai của npm.",
+          "problem": "Lỗi E404 cho gói paperclipai khi sử dụng registry npm riêng"
+        }
+      ],
+      "verify": "Truy cập vào cổng 3100 trên trình duyệt để xem giao diện quản lý của Paperclip."
+    },
+    "hook": "Nền tảng nguồn mở hàng đầu để tổ chức và vận hành các AI agents như một doanh nghiệp thực thụ.",
+    "how_it_works": {
+      "components": [
+        {
+          "evidence": "README",
+          "icon": "server",
+          "name": "Paperclip Server",
+          "role": "Quản lý API, giao diện người dùng và cơ sở dữ liệu nhúng."
+        },
+        {
+          "evidence": "README",
+          "icon": "bot",
+          "name": "AI Agents",
+          "role": "Thực thi các tác vụ được giao dựa trên ngữ cảnh và mục tiêu."
+        },
+        {
+          "evidence": "README",
+          "icon": "cpu",
+          "name": "Runner",
+          "role": "Thực thi mã và các tác vụ của agent một cách an toàn."
+        }
+      ],
+      "flow": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "steps": [
+        {
+          "evidence": "README",
+          "text": "Mỗi agent có vai trò, chức danh và người quản lý riêng trong một cấu trúc công ty thống nhất.",
+          "title": "Sơ đồ tổ chức"
+        },
+        {
+          "evidence": "README",
+          "text": "Agents thức dậy khi có công việc được giao, tin nhắn tiếp theo hoặc theo lịch trình đã cấu hình.",
+          "title": "Nhịp tim (Heartbeats)"
+        },
+        {
+          "evidence": "README",
+          "text": "Theo dõi chi tiêu, nhận cảnh báo ngưỡng và tạm dừng công việc khi đạt giới hạn ngân sách.",
+          "title": "Kiểm soát chi phí"
+        }
+      ]
+    },
+    "learn": [
+      "Cách phối hợp nhiều AI agents theo cấu trúc doanh nghiệp",
+      "Quản lý ngân sách và giới hạn chi phí cho các tác vụ tự động",
+      "Cơ chế kiểm soát và phê duyệt các hoạt động của agent"
+    ],
+    "one_liner": "Paperclip là ứng dụng nguồn mở giúp bạn quản lý các tác nhân AI tại nơi làm việc với sơ đồ tổ chức, ngân sách và quản trị.",
+    "problem": "Việc phối hợp nhiều AI agents thủ công gặp khó khăn trong việc phân công công việc, kiểm soát chi phí và duy trì bối cảnh. Thiếu cấu trúc doanh nghiệp khiến việc tự động hóa công việc chung trở nên rời rạc.",
+    "title": "Quản lý AI Agents tại nơi làm việc với Paperclip",
+    "who_for": [
+      "Nhà phát triển muốn quản lý nhiều AI agents",
+      "Quản lý dự án muốn tự động hóa quy trình công việc",
+      "Người đam mê công nghệ AI muốn thử nghiệm tác nhân tự trị"
+    ]
+  },
+  "facts": {
+    "bucket": "ai",
+    "forks": 20149,
+    "full_name": "paperclipai/paperclip",
+    "language": "TypeScript",
+    "license": "MIT",
+    "links": [
+      [
+        "guided quickstart",
+        "https://docs.paperclip.ing/guides/getting-started/five-minute-path/"
+      ],
+      [
+        "installation guide",
+        "https://docs.paperclip.ing/reference/cli/installation/"
+      ],
+      [
+        "test-drive guide",
+        "https://docs.paperclip.ing/reference/cli/test-drive/"
+      ],
+      [
+        "registry.npmjs.org",
+        "https://registry.npmjs.org"
+      ],
+      [
+        "github.com",
+        "https://github.com/paperclipai/paperclip.git"
+      ],
+      [
+        "localhost:3100",
+        "http://localhost:3100"
+      ],
+      [
+        "over 2,700 pull requests",
+        "https://github.com/paperclipai/paperclip/pulls?q=is%3Apr+is%3Amerged"
+      ],
+      [
+        "deployment modes",
+        "https://docs.paperclip.ing/reference/deploy/deployment-modes/"
+      ],
+      [
+        "Docker guide",
+        "https://docs.paperclip.ing/reference/deploy/docker/"
+      ],
+      [
+        "budgets",
+        "https://docs.paperclip.ing/guides/day-to-day/costs/"
+      ],
+      [
+        "review and approval stages",
+        "https://docs.paperclip.ing/guides/day-to-day/approvals/"
+      ],
+      [
+        "Connect services",
+        "https://docs.paperclip.ing/connectors/"
+      ],
+      [
+        "who can use a connection and which agents can access it",
+        "https://docs.paperclip.ing/connectors/access-model/"
+      ],
+      [
+        "shared skills",
+        "https://docs.paperclip.ing/guides/org/skills/"
+      ],
+      [
+        "recurring work",
+        "https://docs.paperclip.ing/guides/projects-workflow/routines/"
+      ],
+      [
+        "files and documents agents produce",
+        "https://docs.paperclip.ing/guides/day-to-day/artifacts/"
+      ],
+      [
+        "teams",
+        "https://docs.paperclip.ing/guides/org/team-catalog/"
+      ],
+      [
+        "Docs",
+        "https://docs.paperclip.ing"
+      ],
+      [
+        "GitHub",
+        "https://github.com/paperclipai/paperclip"
+      ],
+      [
+        "Discord",
+        "https://discord.gg/paperclipai"
+      ],
+      [
+        "Twitter",
+        "https://x.com/papercliping"
+      ],
+      [
+        "Website",
+        "https://paperclip.ing"
+      ],
+      [
+        "github.com",
+        "https://github.com/paperclipai/paperclip/blob/master/LICENSE"
+      ],
+      [
+        "github.com",
+        "https://github.com/paperclipai/paperclip/stargazers"
+      ],
+      [
+        "superagent.sh",
+        "https://superagent.sh"
+      ],
+      [
+        "www.superagent.sh",
+        "https://www.superagent.sh/api/badge/paperclipai/paperclip/shield.svg?theme=dark&accent=teal&variant=scanned"
+      ],
+      [
+        "github.com",
+        "https://github.com/user-attachments/assets/773bdfb2-6d1e-4e30-8c5f-3487d5b70c8f"
+      ],
+      [
+        "Sign up for the Paperclip Cloud waitlist →",
+        "https://paperclip.ing/waitlist/"
+      ]
+    ],
+    "scanned": "2026-12-09",
+    "stars": 120632,
+    "url": "https://github.com/paperclipai/paperclip"
+  },
+  "lang": "vi",
+  "position": 2
+}
