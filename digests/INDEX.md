@@ -1,5 +1,6 @@
 # Digests
 
+- [2026-12-05](2026-12-05/README.md) — founder-skill, paperclip
 - [2026-12-02](2026-12-02/README.md) — dsh-go
 - [2026-11-28](2026-11-28/README.md) — dsh-go, paperclip
 - [2026-11-21](2026-11-21/README.md) — concat
