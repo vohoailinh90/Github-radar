@@ -1,0 +1,352 @@
+{
+  "draft": {
+    "analogy": "Thay vì xây nhà từ móng gạch thô, JeecgBoot dựng sẵn kết cấu khung dầm chịu lực và đường điện nước chuẩn, AI chỉ việc lắp ráp thêm nội thất theo yêu cầu của bạn.",
+    "caveats": [
+      "Không phù hợp cho các sản phẩm C-End đơn thuần, landing page marketing hoặc công cụ trang đơn cực nhẹ.",
+      "Yêu cầu cài đặt môi trường ban đầu gồm Docker, Maven, pnpm phiên bản 10+ và Node 20+.",
+      "Được xây dựng chuyên biệt trên ngăn xếp Java và Vue3, không tối ưu cho các đội ngũ phát triển ngôn ngữ khác."
+    ],
+    "facebook": {
+      "caption": "JeecgBoot - Nền tảng Low-Code AI mã nguồn mở cho các hệ thống quản trị doanh nghiệp phức tạp!\nTích hợp sẵn phân quyền RBAC, đa người thuê và quy trình BPM.\nAI hỗ trợ sinh mã nguồn tự động qua ngôn ngữ tự nhiên.\nSẵn sàng triển khai nhanh chóng với Docker Compose.",
+      "hashtags": [
+        "JeecgBoot",
+        "LowCode",
+        "Java",
+        "Vue3",
+        "OpenSource"
+      ]
+    },
+    "glossary": [
+      {
+        "meaning": "Phương pháp phát triển phần mềm giúp giảm thiểu viết mã tay nhờ công cụ trực quan và tạo mã tự động.",
+        "term": "Low-Code"
+      },
+      {
+        "meaning": "Quản lý quy trình nghiệp vụ và chuẩn ký hiệu biểu diễn quy trình công việc trực quan.",
+        "term": "BPM / BPMN"
+      },
+      {
+        "meaning": "Kỹ thuật kết hợp truy xuất dữ liệu từ tài liệu tri thức với mô hình ngôn ngữ lớn để trả lời chính xác.",
+        "term": "RAG"
+      },
+      {
+        "meaning": "Kiến trúc đa khách thuê, cho phép phục vụ nhiều tổ chức trên một phiên bản phần mềm nhưng dữ liệu được cô lập.",
+        "term": "Multi-tenant"
+      }
+    ],
+    "guide": {
+      "next": [
+        "Cài đặt Jeecg Skills để dùng AI tạo mã nguồn và luồng BPM tự động",
+        "Khám phá trung tâm AI để kết nối mô hình LLM và tạo cơ sở tri thức RAG"
+      ],
+      "outcome": "Khởi chạy thành công JeecgBoot ở chế độ đơn thể trên máy cục bộ với đầy đủ frontend và backend sẵn sàng đăng nhập.",
+      "requirements": [
+        {
+          "detail": "Môi trường chạy container cho các dịch vụ",
+          "evidence": "README",
+          "item": "Docker",
+          "link_ref": null
+        },
+        {
+          "detail": "Công cụ điều phối chạy nhiều container cùng lúc",
+          "evidence": "README",
+          "item": "docker-compose",
+          "link_ref": null
+        },
+        {
+          "detail": "Công cụ quản lý và build dự án Java",
+          "evidence": "README",
+          "item": "Maven",
+          "link_ref": null
+        },
+        {
+          "detail": "Yêu cầu phiên bản 10+",
+          "evidence": "README",
+          "item": "pnpm",
+          "link_ref": null
+        },
+        {
+          "detail": "Yêu cầu phiên bản Node 20+ (20.19+ hoặc 22.12+)",
+          "evidence": "README",
+          "item": "Node.js",
+          "link_ref": null
+        }
+      ],
+      "steps": [
+        {
+          "commands": [
+            "git clone https://github.com/jeecgboot/JeecgBoot.git"
+          ],
+          "do": [
+            "Mở terminal trên máy và thực hiện lệnh sao chép mã nguồn."
+          ],
+          "evidence": "README",
+          "expect": "",
+          "if_fails": "",
+          "link_ref": null,
+          "snippet_ref": null,
+          "title": "Tải mã nguồn dự án",
+          "why": "Lấy toàn bộ mã nguồn JeecgBoot từ kho lưu trữ GitHub về máy."
+        },
+        {
+          "commands": [
+            "cd JeecgBoot"
+          ],
+          "do": [
+            "Nhập lệnh chuyển thư mục trong terminal."
+          ],
+          "evidence": "README",
+          "expect": "",
+          "if_fails": "",
+          "link_ref": null,
+          "snippet_ref": null,
+          "title": "Chuyển vào thư mục dự án",
+          "why": "Định vị vị trí làm việc tới thư mục chứa các tệp khởi chạy hệ thống."
+        },
+        {
+          "commands": [
+            "./start-docker-compose.sh"
+          ],
+          "do": [
+            "Chạy tệp script khởi động trong terminal. Nếu dùng Windows, hãy chạy start-docker-compose.bat."
+          ],
+          "evidence": "README",
+          "expect": "",
+          "if_fails": "",
+          "link_ref": null,
+          "snippet_ref": null,
+          "title": "Khởi động hệ thống với Docker Compose",
+          "why": "Tự động thiết lập và chạy hệ thống ở chế độ đơn thể."
+        },
+        {
+          "commands": [],
+          "do": [
+            "Mở trình duyệt web và nhập địa chỉ frontend.",
+            "Đăng nhập hệ thống bằng tài khoản mặc định."
+          ],
+          "evidence": "README",
+          "expect": "Hệ thống hiển thị trang đăng nhập và truy cập thành công bằng tài khoản admin / 123456.",
+          "if_fails": "",
+          "link_ref": 1,
+          "snippet_ref": null,
+          "title": "Truy cập hệ thống trên trình duyệt",
+          "why": "Kiểm tra hệ thống hoạt động và truy cập vào trang quản trị."
+        }
+      ],
+      "troubleshooting": [],
+      "verify": "Kiểm tra giao diện web tại cổng mặc định của máy chủ và xác nhận backend API hoạt động tại cổng 8080 qua tài liệu API doc.html."
+    },
+    "hook": "Tự động hóa hệ thống quản trị với AI và nền tảng Low-Code doanh nghiệp mã nguồn mở.",
+    "how_it_works": {
+      "components": [
+        {
+          "evidence": "README",
+          "icon": "server",
+          "name": "jeecg-boot",
+          "role": "Backend Spring Boot 4 xử lý nghiệp vụ, bảo mật, dữ liệu MyBatis-Plus và hỗ trợ vi dịch vụ"
+        },
+        {
+          "evidence": "README",
+          "icon": "monitor",
+          "name": "jeecgboot-vue3",
+          "role": "Frontend xây dựng trên Vue3, TypeScript, Vite và Ant Design Vue hỗ trợ kiểm soát quyền chi tiết"
+        },
+        {
+          "evidence": "README",
+          "icon": "code",
+          "name": "Online Low-Code & Codegen",
+          "role": "Bộ công cụ thiết kế biểu mẫu online, sinh mã nguồn CRUD và dựng báo cáo trực quan"
+        },
+        {
+          "evidence": "README",
+          "icon": "brain",
+          "name": "AI Application Platform",
+          "role": "Mô-đun quản lý AI, điều phối quy trình prompt, trợ lý chat và cơ sở tri thức RAG"
+        }
+      ],
+      "flow": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "steps": [
+        {
+          "evidence": "README",
+          "text": "Nền tảng tích hợp sẵn mô hình RBAC, phân quyền nút bấm/dữ liệu/trường, đa người thuê, phê duyệt quy trình và báo cáo in ấn.",
+          "title": "Cung cấp hạ tầng doanh nghiệp sẵn có"
+        },
+        {
+          "evidence": "README",
+          "text": "Công cụ Online Form cho phép cấu hình CRUD không cần viết mã hoặc sinh mã nguồn chuẩn Java và Vue3 để phát triển tiếp.",
+          "title": "Sinh mã và điều khiển bằng metadata"
+        },
+        {
+          "evidence": "README",
+          "text": "Nhận lệnh từ các trợ lý AI để tự động tạo bảng cơ sở dữ liệu, dựng quy trình Flowable BPMN và thiết kế màn hình báo cáo.",
+          "title": "Kết hợp AI Skills qua ngôn ngữ tự nhiên"
+        },
+        {
+          "evidence": "README",
+          "text": "Cung cấp không gian quản lý mô hình (ChatGPT, DeepSeek, Ollama), điều phối AI Flow, kết nối cơ sở tri thức RAG và plugin MCP.",
+          "title": "Tích hợp trạm ứng dụng AI toàn diện"
+        }
+      ]
+    },
+    "learn": [
+      "Cách giảm thiểu chi phí token của AI bằng cách dựng sẵn khung nền tảng cho các tính năng dùng chung.",
+      "Mô hình phối hợp giữa cấu hình Zero-Code trên giao diện và tự động sinh mã nguồn khi cần mở rộng.",
+      "Cách tổ chức phân quyền hạt mịn đến từng nút bấm, trường biểu mẫu và hàng dữ liệu trong hệ thống lớn."
+    ],
+    "one_liner": "Nền tảng AI Low-Code nguồn mở cung cấp sẵn phân quyền, đa người thuê, quy trình duyệt BPM, báo cáo và trạm AI cho ứng dụng doanh nghiệp.",
+    "problem": "Xây dựng hệ thống quản trị như OA, ERP, CRM thường tốn 80% công sức vào các tính năng lặp lại như phân quyền, phê duyệt và báo cáo. Dù dùng AI tạo CRUD từ đầu, việc bảo đảm an toàn dữ liệu và mở rộng mã nguồn dài hạn vẫn rất khó khăn.",
+    "title": "JeecgBoot: Nền tảng AI Low-Code nguồn mở cho doanh nghiệp",
+    "who_for": [
+      "Nhóm phát triển dự án doanh nghiệp (OA, ERP, CRM, MES) sử dụng hệ sinh thái Java và Vue3.",
+      "Doanh nghiệp cần hệ thống có sẵn kiến trúc đa người thuê (multi-tenant) và phân quyền dữ liệu chi tiết.",
+      "Lập trình viên muốn tận dụng AI để sinh mã nhưng vẫn cần toàn quyền kiểm soát và mở rộng mã nguồn."
+    ]
+  },
+  "facts": {
+    "bucket": "solutions",
+    "forks": 16220,
+    "full_name": "jeecgboot/JeecgBoot",
+    "language": "Java",
+    "license": "Apache-2.0",
+    "links": [
+      [
+        "github.com",
+        "https://github.com/jeecgboot/JeecgBoot.git"
+      ],
+      [
+        "localhost",
+        "http://localhost"
+      ],
+      [
+        "开发环境搭建",
+        "https://help.jeecg.com/java/setup/tools"
+      ],
+      [
+        "IDEA启动前后端单体模式",
+        "https://help.jeecg.com/java/setup/idea/startup"
+      ],
+      [
+        "Docker一键启动单体模式",
+        "https://help.jeecg.com/java/docker/quick"
+      ],
+      [
+        "IDEA启动前后端微服务方式",
+        "https://help.jeecg.com/java/springcloud/switchcloud/monomer"
+      ],
+      [
+        "Docker一键启动微服务方式",
+        "https://help.jeecg.com/java/docker/quickcloud"
+      ],
+      [
+        "www.bilibili.com",
+        "https://www.bilibili.com/video/BV1zmd7YFE4w"
+      ],
+      [
+        "github.com",
+        "https://github.com/jeecgboot/JeecgBoot/blob/master/LICENSE"
+      ],
+      [
+        "jeecg.com",
+        "https://jeecg.com"
+      ],
+      [
+        "github.com",
+        "https://github.com/jeecgboot/JeecgBoot"
+      ],
+      [
+        "jeecg.com",
+        "https://jeecg.com/skills"
+      ],
+      [
+        "信创配置文档",
+        "https://help.jeecg.com/java/tongweb-deploy/"
+      ],
+      [
+        "help.jeecg.com",
+        "https://help.jeecg.com/java/ai/skills/skill-install**"
+      ],
+      [
+        "github.com",
+        "https://github.com/jeecgboot/skills"
+      ],
+      [
+        "自然语言编程实战",
+        "https://www.bilibili.com/video/BV1KKwTzJEbX/"
+      ],
+      [
+        "localhost:8080",
+        "http://localhost:8080/jeecg-boot"
+      ],
+      [
+        "localhost:8080",
+        "http://localhost:8080/jeecg-boot/doc.html"
+      ],
+      [
+        "APP 开发框架，一套代码多端适配，支持 APP、小程序、H5、鸿蒙",
+        "https://github.com/jeecgboot/JeecgUniapp"
+      ],
+      [
+        "jeecg-boot 对应的底层封装 starter",
+        "https://github.com/jeecgboot/jeecg-boot-starter"
+      ],
+      [
+        "文档",
+        "https://help.jeecg.com/ui/2dev/mini"
+      ],
+      [
+        "平台演示",
+        "https://boot3.jeecg.com"
+      ],
+      [
+        "APP演示",
+        "https://jeecg.com/appIndex"
+      ],
+      [
+        "http://www.jeecg.com",
+        "http://www.jeecg.com"
+      ],
+      [
+        "快速入门",
+        "http://www.jeecg.com/doc/quickstart"
+      ],
+      [
+        "开发文档",
+        "https://help.jeecg.com"
+      ],
+      [
+        "AI应用手册",
+        "https://help.jeecg.com/aigc"
+      ],
+      [
+        "视频教程",
+        "http://jeecg.com/doc/video"
+      ],
+      [
+        "反馈问题",
+        "https://github.com/jeecgboot/JeecgBoot/issues/new?template=bug_report.md"
+      ],
+      [
+        "低代码体验一分钟",
+        "https://jeecg.blog.csdn.net/article/details/106079007"
+      ]
+    ],
+    "scanned": "2026-12-12",
+    "stars": 48780,
+    "url": "https://github.com/jeecgboot/JeecgBoot"
+  },
+  "lang": "vi",
+  "position": 2
+}

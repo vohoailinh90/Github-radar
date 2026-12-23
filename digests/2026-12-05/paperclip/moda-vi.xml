@@ -1,0 +1,70 @@
+<!-- radar: Moda canvas 1200x2004; create it that size, then apply this markup -->
+<content font-family="Be Vietnam Pro">
+<background fill="#FFF6E5"/>
+<rectangle x="0" y="0" width="1200" height="377" fill="#0B1B3A"/>
+<rectangle x="0" y="377" width="1200" height="10" fill="#FF6B4A"/>
+<rectangle x="60" y="52" width="75" height="40" fill="#FFC83D" corner-radius="full"/>
+<text x="60" y="58" width="75" height="28" font-size="20" font-weight="700" color="#0B1B3A" text-align="center" line-height="1.4">AI</text>
+<text x="60" y="112" width="1080" height="135" font-size="54" font-weight="800" color="#FFFFFF" text-align="left" line-height="1.25">Paperclip: Quản lý và điều phối AI Agent trong công việc</text>
+<text x="60" y="269" width="1080" height="68" font-size="24" font-weight="400" color="#BFD0F0" text-align="left" line-height="1.4">Biến các AI agent thành một công ty thực thụ với sơ đồ tổ chức, ngân sách và phân quyền rõ ràng.</text>
+<text x="60" y="451" width="1080" height="48" font-size="34" font-weight="800" color="#0B1B3A" text-align="left" line-height="1.4">Các mảnh ghép</text>
+<rectangle x="60" y="517" width="480" height="124" fill="#CFF5EE" stroke="#0B1B3A" stroke-width="3" corner-radius="24"/>
+<text x="80" y="539" width="440" height="28" font-size="22" font-weight="800" color="#1F2A44" text-align="left" line-height="1.25">Paperclip UI &amp; API</text>
+<text x="80" y="577" width="440" height="42" font-size="15" font-weight="400" color="#1F2A44" text-align="left" line-height="1.4">Cung cấp giao diện web và cổng API quản lý điều phối chạy tại cổng 3100</text>
+<rectangle x="660" y="517" width="480" height="124" fill="#FFD9CF" stroke="#0B1B3A" stroke-width="3" corner-radius="24"/>
+<text x="680" y="539" width="440" height="28" font-size="22" font-weight="800" color="#1F2A44" text-align="left" line-height="1.25">Embedded PostgreSQL</text>
+<text x="680" y="577" width="440" height="42" font-size="15" font-weight="400" color="#1F2A44" text-align="left" line-height="1.4">Cơ sở dữ liệu nhúng tự động lưu trữ tác vụ, ngữ cảnh, tài liệu và cấu hình</text>
+<rectangle x="60" y="715" width="480" height="124" fill="#FFF0B8" stroke="#0B1B3A" stroke-width="3" corner-radius="24"/>
+<text x="80" y="737" width="440" height="28" font-size="22" font-weight="800" color="#1F2A44" text-align="left" line-height="1.25">Paperclip Runner</text>
+<text x="80" y="775" width="440" height="42" font-size="15" font-weight="400" color="#1F2A44" text-align="left" line-height="1.4">Thành phần native bằng Rust thực thi các tác vụ và điều phối môi trường chạy của agent</text>
+<rectangle x="660" y="715" width="480" height="124" fill="#DDE8FF" stroke="#0B1B3A" stroke-width="3" corner-radius="24"/>
+<text x="680" y="737" width="440" height="28" font-size="22" font-weight="800" color="#1F2A44" text-align="left" line-height="1.25">Connectors &amp; MCP Gateway</text>
+<text x="680" y="775" width="440" height="42" font-size="15" font-weight="400" color="#1F2A44" text-align="left" line-height="1.4">Kết nối và kiểm soát quyền truy cập tới các dịch vụ như GitHub, Notion, Railway hoặc MCP</text>
+<line x1="540" y1="579" x2="660" y2="579" stroke="#FF6B4A" stroke-width="5" arrow-end="triangle" pointer-length="14" pointer-width="14"/>
+<line x1="300" y1="641" x2="300" y2="715" stroke="#FF6B4A" stroke-width="5" arrow-end="triangle" pointer-length="14" pointer-width="14"/>
+<line x1="540" y1="777" x2="660" y2="777" stroke="#FF6B4A" stroke-width="5" arrow-end="triangle" pointer-length="14" pointer-width="14"/>
+<line x1="900" y1="641" x2="900" y2="678" stroke="#FF6B4A" stroke-width="5"/>
+<line x1="900" y1="678" x2="300" y2="678" stroke="#FF6B4A" stroke-width="5"/>
+<line x1="300" y1="678" x2="300" y2="715" stroke="#FF6B4A" stroke-width="5" arrow-end="triangle" pointer-length="14" pointer-width="14"/>
+<text x="60" y="921" width="1080" height="48" font-size="34" font-weight="800" color="#0B1B3A" text-align="left" line-height="1.4">Nó chạy như thế nào</text>
+<rectangle x="60" y="987" width="520" height="148" fill="#CFF5EE" stroke="#0B1B3A" stroke-width="3" corner-radius="24"/>
+<rectangle x="82" y="1009" width="56" height="56" corner-radius="full" fill="#0B1B3A" text="1" font-size="28" font-weight="800" color="#FFFFFF"/>
+<text x="154" y="1009" width="404" height="28" font-size="22" font-weight="800" color="#1F2A44" text-align="left" line-height="1.25">Tổ chức sơ đồ nhân sự</text>
+<text x="154" y="1045" width="404" height="68" font-size="16" font-weight="400" color="#1F2A44" text-align="left" line-height="1.4">Thiết lập cơ cấu phòng ban, sơ đồ báo cáo (Org Chart), vai trò và nhiệm vụ cho từng agent hoặc con người trong tổ chức.</text>
+<line x1="584" y1="1061" x2="616" y2="1061" stroke="#FF6B4A" stroke-width="5" arrow-end="triangle" pointer-length="14" pointer-width="14"/>
+<rectangle x="620" y="987" width="520" height="148" fill="#FFD9CF" stroke="#0B1B3A" stroke-width="3" corner-radius="24"/>
+<rectangle x="642" y="1009" width="56" height="56" corner-radius="full" fill="#0B1B3A" text="2" font-size="28" font-weight="800" color="#FFFFFF"/>
+<text x="714" y="1009" width="404" height="28" font-size="22" font-weight="800" color="#1F2A44" text-align="left" line-height="1.25">Phân chia và khóa tác vụ</text>
+<text x="714" y="1045" width="404" height="68" font-size="16" font-weight="400" color="#1F2A44" text-align="left" line-height="1.4">Áp dụng cơ chế Atomic task checkout với một người nhận việc duy nhất và khóa thực thi để ngăn các lượt chạy tranh chấp.</text>
+<rectangle x="60" y="1159" width="520" height="148" fill="#FFF0B8" stroke="#0B1B3A" stroke-width="3" corner-radius="24"/>
+<rectangle x="82" y="1181" width="56" height="56" corner-radius="full" fill="#0B1B3A" text="3" font-size="28" font-weight="800" color="#FFFFFF"/>
+<text x="154" y="1181" width="404" height="28" font-size="22" font-weight="800" color="#1F2A44" text-align="left" line-height="1.25">Kích hoạt bằng Heartbeats</text>
+<text x="154" y="1217" width="404" height="68" font-size="16" font-weight="400" color="#1F2A44" text-align="left" line-height="1.4">Agent được đánh thức khi có công việc mới, tin nhắn phản hồi, hoặc theo lịch trình Heartbeat và thói quen định kỳ (Routines).</text>
+<line x1="584" y1="1233" x2="616" y2="1233" stroke="#FF6B4A" stroke-width="5" arrow-end="triangle" pointer-length="14" pointer-width="14"/>
+<rectangle x="620" y="1159" width="520" height="148" fill="#DDE8FF" stroke="#0B1B3A" stroke-width="3" corner-radius="24"/>
+<rectangle x="642" y="1181" width="56" height="56" corner-radius="full" fill="#0B1B3A" text="4" font-size="28" font-weight="800" color="#FFFFFF"/>
+<text x="714" y="1181" width="404" height="28" font-size="22" font-weight="800" color="#1F2A44" text-align="left" line-height="1.25">Quản lý ngân sách và phê duyệt</text>
+<text x="714" y="1217" width="404" height="68" font-size="16" font-weight="400" color="#1F2A44" text-align="left" line-height="1.4">Theo dõi chi tiêu theo công ty, agent hoặc dự án, kích hoạt cảnh báo ngưỡng chi phí và tạm dừng tác vụ khi vượt hạn mức.</text>
+<rectangle x="60" y="1331" width="520" height="170" fill="#CFF5EE" stroke="#0B1B3A" stroke-width="3" corner-radius="24"/>
+<rectangle x="82" y="1353" width="56" height="56" corner-radius="full" fill="#0B1B3A" text="5" font-size="28" font-weight="800" color="#FFFFFF"/>
+<text x="154" y="1353" width="404" height="28" font-size="22" font-weight="800" color="#1F2A44" text-align="left" line-height="1.25">Cổng kết nối an toàn</text>
+<text x="154" y="1389" width="404" height="90" font-size="16" font-weight="400" color="#1F2A44" text-align="left" line-height="1.4">Tích hợp công cụ qua MCP hoặc dịch vụ ngoài, phân quyền thao tác theo 3 mức: Cho phép (Allowed), Hỏi trước (Ask first), hoặc Tắt (Off).</text>
+<text x="60" y="1583" width="1080" height="48" font-size="34" font-weight="800" color="#0B1B3A" text-align="left" line-height="1.4">Học được gì từ thiết kế này</text>
+<rectangle x="60" y="1649" width="525" height="108" fill="#0B1B3A" corner-radius="20"/>
+<line x1="90.8" y1="1689.8" x2="97.6" y2="1697" stroke="#FFC83D" stroke-width="5"/>
+<line x1="97.6" y1="1697" x2="110" y2="1681.8" stroke="#FFC83D" stroke-width="5"/>
+<text x="136" y="1669" width="429" height="68" font-size="16" font-weight="400" color="#FFFFFF" text-align="left" line-height="1.4">Cơ chế Atomic task checkout ngăn chặn tình trạng nhiều agent tranh chấp cùng một công việc</text>
+<rectangle x="615" y="1649" width="525" height="108" fill="#0B1B3A" corner-radius="20"/>
+<line x1="645.8" y1="1689.8" x2="652.6" y2="1697" stroke="#FFC83D" stroke-width="5"/>
+<line x1="652.6" y1="1697" x2="665" y2="1681.8" stroke="#FFC83D" stroke-width="5"/>
+<text x="691" y="1669" width="429" height="68" font-size="16" font-weight="400" color="#FFFFFF" text-align="left" line-height="1.4">Mô hình phân quyền tách biệt giữa người dùng, agent và quyền thực thi công cụ (Allowed / Ask first / Off)</text>
+<rectangle x="60" y="1781" width="525" height="108" fill="#0B1B3A" corner-radius="20"/>
+<line x1="90.8" y1="1821.8" x2="97.6" y2="1829" stroke="#FFC83D" stroke-width="5"/>
+<line x1="97.6" y1="1829" x2="110" y2="1813.8" stroke="#FFC83D" stroke-width="5"/>
+<text x="136" y="1801" width="429" height="68" font-size="16" font-weight="400" color="#FFFFFF" text-align="left" line-height="1.4">Tiêm kỹ năng lúc chạy (Runtime skill injection) giúp agent nắm bắt quy trình mà không cần huấn luyện lại</text>
+<rectangle x="615" y="1781" width="525" height="108" fill="#0B1B3A" corner-radius="20"/>
+<line x1="645.8" y1="1821.8" x2="652.6" y2="1829" stroke="#FFC83D" stroke-width="5"/>
+<line x1="652.6" y1="1829" x2="665" y2="1813.8" stroke="#FFC83D" stroke-width="5"/>
+<text x="691" y="1801" width="429" height="45" font-size="16" font-weight="400" color="#FFFFFF" text-align="left" line-height="1.4">Kiểm soát chi phí đa tầng theo tổ chức, dự án và từng agent để hạn chế vượt ngân sách</text>
+<text x="60" y="1941" width="1080" height="23" font-size="16" font-weight="400" color="#5B6478" text-align="left" line-height="1.4">Nguồn dữ kiện: paperclipai/paperclip · Giấy phép: MIT · 119.592 sao · Quét ngày 2026-12-05</text>
+</content>
