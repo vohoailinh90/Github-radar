@@ -1,5 +1,6 @@
 # Digests
 
+- [2026-12-12](2026-12-12/README.md) — jeecgboot, mdldm-maitian, paperclip
 - [2026-12-09](2026-12-09/README.md) — founder-skill, paperclip
 - [2026-12-05](2026-12-05/README.md) — founder-skill, paperclip
 - [2026-12-02](2026-12-02/README.md) — dsh-go

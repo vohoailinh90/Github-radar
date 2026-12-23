@@ -1,0 +1,337 @@
+{
+  "date": "2026-12-12",
+  "dry_run": false,
+  "langs": [
+    "vi"
+  ],
+  "conditions": {
+    "label": null,
+    "resolved": {
+      "picks_per_run": 3,
+      "min_stars": 1500,
+      "max_days_since_push": 120,
+      "langs": [
+        "vi"
+      ],
+      "rising": {
+        "enabled": true,
+        "slots": 1,
+        "created_within_days": 120,
+        "min_stars": 300
+      },
+      "buckets": {
+        "ai": [
+          "llm",
+          "ai-agents",
+          "rag",
+          "machine-learning"
+        ],
+        "software": [
+          "developer-tools",
+          "self-hosted",
+          "cli",
+          "productivity"
+        ],
+        "solutions": [
+          "automation",
+          "workflow",
+          "open-source-alternative",
+          "low-code"
+        ],
+        "startup": [
+          "saas",
+          "startup",
+          "boilerplate",
+          "indie-hacker"
+        ]
+      }
+    }
+  },
+  "candidates": 276,
+  "dropped": {
+    "already covered": 31,
+    "already covered by a report": 17,
+    "licence noassertion is not on the free list": 74,
+    "licence none is not on the free list": 17,
+    "licence cc-by-4.0 is not on the free list": 2
+  },
+  "picks": [
+    {
+      "repo": "CzzzzzzJ/mdldm-maitian",
+      "bucket": "solutions",
+      "score": 12.9828,
+      "stars": 2946,
+      "rising": true,
+      "slot": true,
+      "stars_per_30d": 2946,
+      "velocity": "lifetime",
+      "flags": []
+    },
+    {
+      "repo": "jeecgboot/JeecgBoot",
+      "bucket": "solutions",
+      "score": 14.9015,
+      "stars": 48780,
+      "rising": false,
+      "slot": false,
+      "stars_per_30d": 498,
+      "velocity": "lifetime",
+      "flags": []
+    },
+    {
+      "repo": "paperclipai/paperclip",
+      "bucket": "ai",
+      "score": 17.4319,
+      "stars": 121172,
+      "rising": false,
+      "slot": false,
+      "stars_per_30d": 12755,
+      "velocity": "lifetime",
+      "flags": []
+    }
+  ],
+  "shortlist": [
+    {
+      "repo": "ollama/ollama",
+      "bucket": "ai",
+      "score": 17.3607,
+      "stars": 189902,
+      "rising": false,
+      "flags": []
+    },
+    {
+      "repo": "yt-dlp/yt-dlp",
+      "bucket": "software",
+      "score": 17.26,
+      "stars": 214751,
+      "rising": false,
+      "flags": []
+    },
+    {
+      "repo": "Shubhamsaboo/awesome-llm-apps",
+      "bucket": "ai",
+      "score": 17.1228,
+      "stars": 147658,
+      "rising": false,
+      "flags": []
+    },
+    {
+      "repo": "TauricResearch/TradingAgents",
+      "bucket": "ai",
+      "score": 17.0325,
+      "stars": 126098,
+      "rising": false,
+      "flags": []
+    },
+    {
+      "repo": "browser-use/browser-use",
+      "bucket": "ai",
+      "score": 16.9592,
+      "stars": 123256,
+      "rising": false,
+      "flags": []
+    }
+  ],
+  "history": {
+    "tracked": 529,
+    "measured": 0
+  },
+  "written": [
+    {
+      "repo": "CzzzzzzJ/mdldm-maitian",
+      "lang": "vi",
+      "writer": "google/gemini-flash-latest",
+      "checker": "google/gemini-flash-lite-latest",
+      "independent_checker": false,
+      "fixed": true,
+      "coverage": {
+        "readme_commands": 10,
+        "used": 4
+      }
+    },
+    {
+      "repo": "jeecgboot/JeecgBoot",
+      "lang": "vi",
+      "writer": "google/gemini-flash-latest",
+      "checker": "google/gemini-flash-lite-latest",
+      "independent_checker": false,
+      "fixed": false,
+      "coverage": {
+        "readme_commands": 4,
+        "used": 3
+      }
+    },
+    {
+      "repo": "paperclipai/paperclip",
+      "lang": "vi",
+      "writer": "google/gemini-flash-latest",
+      "checker": "google/gemini-flash-lite-latest",
+      "independent_checker": false,
+      "fixed": true,
+      "coverage": {
+        "readme_commands": 13,
+        "used": 2
+      }
+    }
+  ],
+  "held": [],
+  "export_errors": [],
+  "aborted": null,
+  "ok": true,
+  "models_log": [
+    {
+      "model": "google/gemini-flash-latest",
+      "status": "ok",
+      "attempt": 1,
+      "seconds": 65.5,
+      "served": "gemini-flash-latest"
+    },
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "status": "error",
+      "attempt": 1,
+      "why": "HTTP 413 from https://api.groq.com/openai/v1/chat/completions: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m4vknev5egea5g06pmt0e1wj` service tier `on_",
+      "seconds": 0.0,
+      "headers": {
+        "retry-after": "3",
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "1000",
+        "x-ratelimit-remaining-tokens": "8000",
+        "x-ratelimit-reset-requests": "1ms",
+        "x-ratelimit-reset-tokens": "1ms"
+      }
+    },
+    {
+      "model": "groq/openai/gpt-oss-20b",
+      "status": "error",
+      "attempt": 1,
+      "why": "HTTP 413 from https://api.groq.com/openai/v1/chat/completions: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-20b` in organization `org_01m4vknev5egea5g06pmt0e1wj` service tier `on_d",
+      "seconds": 0.0,
+      "headers": {
+        "retry-after": "2",
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "1000",
+        "x-ratelimit-remaining-tokens": "8000",
+        "x-ratelimit-reset-requests": "1ms",
+        "x-ratelimit-reset-tokens": "1ms"
+      }
+    },
+    {
+      "model": "mistral/mistral-small-2603",
+      "status": "error",
+      "attempt": 1,
+      "why": "HTTP 402 from https://api.mistral.ai/v1/chat/completions: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\"",
+      "seconds": 0.2,
+      "headers": {
+        "x-ratelimit-limit-req-minute": "0",
+        "x-ratelimit-remaining-req-minute": "0"
+      }
+    },
+    {
+      "model": "google/gemini-flash-lite-latest",
+      "status": "ok",
+      "attempt": 1,
+      "seconds": 0.6,
+      "served": "gemini-flash-lite-latest"
+    },
+    {
+      "model": "google/gemini-flash-latest",
+      "status": "ok",
+      "attempt": 1,
+      "seconds": 48.0,
+      "served": "gemini-flash-latest"
+    },
+    {
+      "model": "google/gemini-flash-latest",
+      "status": "ok",
+      "attempt": 1,
+      "seconds": 58.5,
+      "served": "gemini-flash-latest"
+    },
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "status": "skipped",
+      "why": "request of ~9179 tokens exceeds this model's limit of 8000 tokens per minute"
+    },
+    {
+      "model": "groq/openai/gpt-oss-20b",
+      "status": "skipped",
+      "why": "request of ~8999 tokens exceeds this model's limit of 8000 tokens per minute"
+    },
+    {
+      "model": "mistral/mistral-small-2603",
+      "status": "error",
+      "attempt": 1,
+      "why": "HTTP 402 from https://api.mistral.ai/v1/chat/completions: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\"",
+      "seconds": 0.3,
+      "headers": {
+        "x-ratelimit-limit-req-minute": "0",
+        "x-ratelimit-remaining-req-minute": "0"
+      }
+    },
+    {
+      "model": "google/gemini-flash-lite-latest",
+      "status": "ok",
+      "attempt": 1,
+      "seconds": 0.6,
+      "served": "gemini-flash-lite-latest"
+    },
+    {
+      "model": "google/gemini-flash-latest",
+      "status": "error",
+      "attempt": 1,
+      "why": "HTTP 503 from https://generativelanguage.googleapis.com/v1beta/openai/chat/completions: [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in dem",
+      "seconds": 0.8
+    },
+    {
+      "model": "google/gemini-flash-latest",
+      "status": "ok",
+      "attempt": 2,
+      "seconds": 79.2,
+      "served": "gemini-flash-latest"
+    },
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "status": "skipped",
+      "why": "request of ~9604 tokens exceeds this model's limit of 8000 tokens per minute"
+    },
+    {
+      "model": "groq/openai/gpt-oss-20b",
+      "status": "skipped",
+      "why": "request of ~9414 tokens exceeds this model's limit of 8000 tokens per minute"
+    },
+    {
+      "model": "mistral/mistral-small-2603",
+      "status": "error",
+      "attempt": 1,
+      "why": "HTTP 402 from https://api.mistral.ai/v1/chat/completions: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\"",
+      "seconds": 0.2,
+      "headers": {
+        "x-ratelimit-limit-req-minute": "0",
+        "x-ratelimit-remaining-req-minute": "0"
+      }
+    },
+    {
+      "model": "google/gemini-flash-lite-latest",
+      "status": "ok",
+      "attempt": 1,
+      "seconds": 0.6,
+      "served": "gemini-flash-lite-latest"
+    },
+    {
+      "model": "google/gemini-flash-latest",
+      "status": "ok",
+      "attempt": 1,
+      "seconds": 37.5,
+      "served": "gemini-flash-latest"
+    }
+  ],
+  "warnings": [
+    "CzzzzzzJ/mdldm-maitian [vi]: checker shares the writer's model family",
+    "jeecgboot/JeecgBoot [vi]: checker shares the writer's model family",
+    "paperclipai/paperclip [vi]: checker shares the writer's model family"
+  ],
+  "campaign": "radar-2026-12-12"
+}
