@@ -86,3 +86,12 @@ Trợ lý lập trình AI: chương trình tự viết mã và chạy lệnh gi�
 
 - Hiệu quả “có và không có Impeccable” là ví dụ của dự án.
 - Mọi mô tả hành vi dựa trên README, chưa chạy thử; số sao và issue đổi từng ngày.
+
+## Nguồn
+
+Số liệu lấy ngày 16/11/2026.
+
+- [S1] pbakaus/impeccable, README.md: <https://github.com/pbakaus/impeccable/blob/d41d9860b0094dcb68030657da63461212835aaa/README.md>
+- [S2] GitHub, siêu dữ liệu repo (API tìm kiếm repo): sao 111.170, fork 6.644, issue mở 48, giấy phép Apache-2.0, pushed_at 2026-11-16: <https://github.com/pbakaus/impeccable>
+- [S3] LICENSE (Apache 2.0), cùng commit: <https://github.com/pbakaus/impeccable/blob/d41d9860b0094dcb68030657da63461212835aaa/LICENSE>
+- [S4] git ls-remote --tags: 221 thẻ, mới nhất skill-v4.9.1 (16/11/2026): <https://github.com/pbakaus/impeccable/tags>
