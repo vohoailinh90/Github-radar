@@ -2,7 +2,7 @@
 
 Do agent `document-expert` (`.claude/agents/document-expert.md`) chấm: 18 report trong `docs/reports/` và 37 bài `vi.md` trong `digests/`.
 Điểm là nhận định của mô hình, không phải phép đo; chia cho 7 lượt chạy nên thang giữa các nhóm có thể lệch nhau. Không kiểm sự kiện với
-nguồn ngoài, không mở hình SVG. Chưa tài liệu nào được sửa.
+nguồn ngoài, không mở hình SVG. Điểm và chi tiết là của bản trước khi sửa; sau đó chỉ có lỗi 4 (thiếu mục nguồn) được sửa, các lỗi khác còn nguyên.
 
 | Trung bình | Logic | Mạch lạc | Học được |
 |---|---|---|---|
@@ -24,7 +24,7 @@ và dùng thuật ngữ mà không giải thích.
 
 ## Nên sửa trước
 
-- Lỗi 4: thêm mục nguồn từ `sources.json` vào 5 report. Rẻ và chắc chắn.
+- Lỗi 4: **đã sửa** (mục `## Nguồn` từ `sources.json` trong 5 report).
 - Lỗi 1 và 2: sửa prompt viết bài và renderer để các bài **mới** có bước chuẩn bị đủ và giải thích từ khó. Lệnh vẫn phải chép từ README,
   không nới `radar/gates.py`.
 - Digest đã lưu là câu trả lời gốc của mô hình (`draft-*.json`); muốn sửa bài cũ phải viết lại từng repo theo yêu cầu của chủ repo.

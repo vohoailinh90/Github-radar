@@ -89,3 +89,13 @@ Agent (trợ lý AI): chương trình AI tự làm việc bằng cách chạy l�
 - “Không phí API” là lời của dự án.
 - Mọi mô tả hành vi dựa trên README, chưa chạy thử.
 - Số sao và issue đổi từng ngày.
+
+## Nguồn
+
+Số liệu lấy ngày 16/11/2026.
+
+- [S1] Panniantong/Agent-Reach, README.md: <https://github.com/Panniantong/Agent-Reach/blob/c70ae6da5d39bc90e09ad2ae0575ccc89f31e284/README.md>
+- [S2] GitHub, siêu dữ liệu repo (API tìm kiếm repo): sao 112.228, fork 10.059, issue mở 128, giấy phép MIT, pushed_at 2026-11-08: <https://github.com/Panniantong/Agent-Reach>
+- [S3] Giấy phép: LICENSE (MIT), cùng commit: <https://github.com/Panniantong/Agent-Reach/blob/c70ae6da5d39bc90e09ad2ae0575ccc89f31e284/LICENSE>
+- [S4] git ls-remote --tags: 10 thẻ, mới nhất v1.6.1 (16/11/2026): <https://github.com/Panniantong/Agent-Reach/tags>
+- [S5] docs/install.md (hướng dẫn cài cho trợ lý AI): <https://github.com/Panniantong/Agent-Reach/blob/c70ae6da5d39bc90e09ad2ae0575ccc89f31e284/docs/install.md>
