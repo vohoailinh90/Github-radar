@@ -87,3 +87,12 @@ Harness (bộ khung): công cụ, quy tắc, trí nhớ bao quanh trợ lý AI. 
 
 - Các con số 71, 314, 98 và hiệu quả thực tế do README nêu.
 - Mô tả hành vi dựa trên README, chưa chạy thử; số sao và issue đổi từng ngày.
+
+## Nguồn
+
+Số liệu lấy ngày 16/11/2026.
+
+- [S1] affaan-m/ECC, README.md: <https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/README.md>
+- [S2] GitHub, siêu dữ liệu repo (API tìm kiếm repo): sao 304.266, fork 44.824, issue mở 275, giấy phép MIT, pushed_at 2026-11-16 (mọi nhánh); commit nhánh chính mới nhất 2026-11-06: <https://github.com/affaan-m/ECC>
+- [S3] LICENSE (MIT), cùng commit: <https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE>
+- [S4] git ls-remote --tags: 29 thẻ, mới nhất v2.2.3 (16/11/2026): <https://github.com/affaan-m/ECC/tags>
