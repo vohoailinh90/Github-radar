@@ -1,0 +1,275 @@
+{
+  "draft": {
+    "analogy": "Giống như một người quản lý kho trung tâm cho phép bạn chuyển hàng tới nhiều cửa hàng cùng một lúc và tự động tổng hợp báo cáo doanh thu mỗi tối.",
+    "caveats": [
+      "Yêu cầu máy tính hoạt động thường xuyên để chạy tiến trình nền",
+      "Một số nền tảng nội địa yêu cầu người dùng tự click nút đăng cuối cùng",
+      "Phụ thuộc vào giao diện trang web của các nền tảng mạng xã hội"
+    ],
+    "facebook": {
+      "caption": "Quản lý và đăng video lên hàng loạt mạng xã hội chỉ với một câu lệnh!",
+      "hashtags": [
+        "#Maitian",
+        "#Automation",
+        "#CreatorTools",
+        "#OpenSource"
+      ]
+    },
+    "glossary": [
+      {
+        "meaning": "Trợ lý trí tuệ nhân tạo hỗ trợ thực hiện các tác vụ tự động",
+        "term": "Agent"
+      },
+      {
+        "meaning": "Thành phần cốt lõi điều phối lịch trình và dữ liệu trong hệ thống",
+        "term": "Hub"
+      }
+    ],
+    "guide": {
+      "next": [
+        "Cấu hình tính năng thông báo qua Feishu",
+        "Kết nối widget trên điện thoại",
+        "Trải nghiệm tính năng phân phối bài viết tự động"
+      ],
+      "outcome": "Cài đặt thành công Maitian trên máy tính, chạy thử chế độ demo, khởi động trình hướng dẫn cấu hình và sẵn sàng quản lý đăng bài đa nền tảng.",
+      "requirements": [
+        {
+          "detail": "Cần máy tính chạy thường xuyên để quản lý tác vụ",
+          "evidence": "README",
+          "item": "Hệ điều hành macOS hoặc Windows",
+          "link_ref": null
+        },
+        {
+          "detail": "Cần thiết vì dự án sử dụng node:sqlite tích hợp",
+          "evidence": "README",
+          "item": "Node.js từ phiên bản 22.5 trở lên",
+          "link_ref": null
+        },
+        {
+          "detail": "Dùng để thao tác và đăng nhập các nền tảng",
+          "evidence": "README",
+          "item": "Trình duyệt Google Chrome",
+          "link_ref": null
+        }
+      ],
+      "steps": [
+        {
+          "commands": [
+            "git clone https://github.com/CzzzzzzJ/mdldm-maitian.git && cd mdldm-maitian"
+          ],
+          "do": [
+            "Mở terminal trên máy tính",
+            "Chạy lệnh clone kho lưu trữ và di chuyển vào thư mục dự án"
+          ],
+          "evidence": "README",
+          "expect": "Thư mục dự án được tải về và bạn đang ở trong thư mục `mdldm-maitian`.",
+          "if_fails": "Đảm bảo đã cài đặt Git và kết nối internet ổn định.",
+          "link_ref": null,
+          "snippet_ref": null,
+          "title": "Tải mã nguồn dự án",
+          "why": "Lấy toàn bộ mã nguồn của Maitian từ GitHub về máy tính của bạn."
+        },
+        {
+          "commands": [
+            "node src/demo.mjs"
+          ],
+          "do": [
+            "Chạy lệnh demo trong terminal"
+          ],
+          "evidence": "README",
+          "expect": "Hiển thị liên kết truy cập giao diện demo tại localhost.",
+          "if_fails": "Kiểm tra lại phiên bản Node.js đã đáp ứng yêu cầu chưa.",
+          "link_ref": 4,
+          "snippet_ref": null,
+          "title": "Chạy thử nghiệm dữ liệu giả lập",
+          "why": "Kiểm tra xem hệ thống hoạt động bình thường bằng cách xem giao diện demo."
+        },
+        {
+          "commands": [
+            "node src/init.mjs"
+          ],
+          "do": [
+            "Chạy script khởi tạo cài đặt trong terminal"
+          ],
+          "evidence": "README",
+          "expect": "Trình hướng dẫn hoàn tất kiểm tra và tạo cấu hình.",
+          "if_fails": "Đảm bảo các yêu cầu về phần mềm đã được cài đặt đầy đủ.",
+          "link_ref": null,
+          "snippet_ref": null,
+          "title": "Chạy hướng dẫn cài đặt cấu hình",
+          "why": "Kiểm tra môi trường, tạo tệp config.json và thiết lập tự khởi động."
+        },
+        {
+          "commands": [
+            "node src/hub.mjs doctor"
+          ],
+          "do": [
+            "Chạy lệnh kiểm tra bác sĩ (doctor) của hub"
+          ],
+          "evidence": "README",
+          "expect": "Hiển thị trạng thái kết nối và đăng nhập của từng nền tảng.",
+          "if_fails": "Đăng nhập lại vào các nền tảng thông qua Chrome chuyên dụng.",
+          "link_ref": null,
+          "snippet_ref": null,
+          "title": "Kiểm tra trạng thái đăng nhập",
+          "why": "Xác thực trạng thái đăng nhập và trang tải lên của các nền tảng."
+        }
+      ],
+      "troubleshooting": [],
+      "verify": "Mở trình duyệt truy cập địa chỉ do hướng dẫn cung cấp hoặc liên kết demo, thấy giao diện bảng điều khiển hiển thị đầy đủ thông tin."
+    },
+    "hook": "Đăng video lên 6-7 mạng xã hội chỉ trong một câu lệnh, dữ liệu tự động đồng bộ mỗi ngày.",
+    "how_it_works": {
+      "components": [
+        {
+          "evidence": "README",
+          "icon": "server",
+          "name": "Maitian Hub",
+          "role": "Trung tâm điều phối, lên lịch và quản lý tác vụ"
+        },
+        {
+          "evidence": "README",
+          "icon": "smartphone",
+          "name": "Chrome Extension",
+          "role": "Hỗ trợ tự động hóa thao tác trên trang tải lên các nền tảng"
+        },
+        {
+          "evidence": "README",
+          "icon": "database",
+          "name": "Database",
+          "role": "Lưu trữ cấu hình, lịch sử và dữ liệu phân tích cục bộ"
+        }
+      ],
+      "flow": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "steps": [
+        {
+          "evidence": "README",
+          "text": "AI agent hỗ trợ viết nội dung và sinh gói dữ liệu xuất bản cho từng nền tảng.",
+          "title": "Soạn thảo"
+        },
+        {
+          "evidence": "README",
+          "text": "Đưa các bài viết vào kế hoạch phân phối chung để kiểm soát thời gian đăng.",
+          "title": "Lên lịch"
+        },
+        {
+          "evidence": "README",
+          "text": "Hệ thống tự động mở trang tải lên trên trình duyệt và điền thông tin sẵn có.",
+          "title": "Tự động điền"
+        },
+        {
+          "evidence": "README",
+          "text": "Hệ thống tự động quét lượt xem, tương tác và số lượng người theo dõi mỗi ngày.",
+          "title": "Thu thập dữ liệu"
+        }
+      ]
+    },
+    "learn": [
+      "Cách tự động hóa quy trình đăng bài lên mạng xã hội bằng công cụ mã nguồn mở",
+      "Phương pháp xây dựng hệ thống thu thập dữ liệu phân tích nội dung tự động",
+      "Tổ chức quy trình làm việc cá nhân tích hợp trợ lý AI"
+    ],
+    "one_liner": "Maitian là bảng điều khiển tự động hóa truyền thông xã hội do AI điều khiển, giúp bạn quản lý đăng bài, theo dõi lưu lượng và kiểm tra dữ liệu.",
+    "problem": "Những người làm sáng tạo nội dung một mình thường mất rất nhiều thời gian để sao chép tiêu đề, mô tả và video lên nhiều nền tảng khác nhau. Việc theo dõi hiệu suất, số lượng người theo dõi và doanh thu từ từng nền tảng thủ công rất phức tạp và dễ sai sót. Thiếu một hệ thống trung tâm để kiểm soát lịch phát sóng và quản lý dữ liệu hiệu quả.",
+    "title": "麦田 (Maitian): Trợ lý tự động đăng bài đa nền tảng và quản lý dữ liệu",
+    "who_for": [
+      "Người sáng tạo nội dung trên nhiều nền tảng mạng xã hội",
+      "Lập trình viên và nhà sáng tạo muốn tự động hóa quy trình xuất bản",
+      "Người làm tiếp thị số cần theo dõi dữ liệu hiệu suất tập trung"
+    ]
+  },
+  "facts": {
+    "blocks": [
+      [
+        "text",
+        "请帮我接入麦田的发布能力：阅读 https://raw.githubusercontent.com/CzzzzzzJ/mdldm-maitian/main/agent-install.md 并严格按其中的步骤完成安装与授权。"
+      ]
+    ],
+    "bucket": "solutions",
+    "forks": 720,
+    "full_name": "CzzzzzzJ/mdldm-maitian",
+    "language": "C",
+    "license": "MIT",
+    "links": [
+      [
+        "raw.githubusercontent.com",
+        "https://raw.githubusercontent.com/CzzzzzzJ/mdldm-maitian/main/agent-install.md"
+      ],
+      [
+        "ajin558",
+        "https://github.com/ajin558"
+      ],
+      [
+        "raw.githubusercontent.com",
+        "https://raw.githubusercontent.com/CzzzzzzJ/mdldm-maitian/main/scripts/install-windows.ps1"
+      ],
+      [
+        "github.com",
+        "https://github.com/CzzzzzzJ/mdldm-maitian.git"
+      ],
+      [
+        "localhost:8788",
+        "http://localhost:8788/?key=demo"
+      ],
+      [
+        "127.0.0.1:8787",
+        "http://127.0.0.1:8787/?key="
+      ],
+      [
+        "chromewebstore.google.com",
+        "https://chromewebstore.google.com/detail/eaaipbilkhibicihiollecmbpneikpnj"
+      ],
+      [
+        "github.com",
+        "https://github.com/CzzzzzzJ/mdldm-maitian/stargazers"
+      ],
+      [
+        "raw.githubusercontent.com",
+        "https://raw.githubusercontent.com/CzzzzzzJ/mdldm-maitian/main/scripts/install.sh"
+      ],
+      [
+        "高清 MP4",
+        "https://github.com/CzzzzzzJ/mdldm-maitian/releases/download/media/maitian-publish.mp4"
+      ],
+      [
+        "Scriptable",
+        "https://apps.apple.com/app/scriptable/id1405459188"
+      ],
+      [
+        "YouTube",
+        "https://www.youtube.com/channel/UCOz23ZQMefLAgDdnraGV2RQ"
+      ],
+      [
+        "@czzzzzzJ",
+        "https://x.com/czzzzzzJ_"
+      ],
+      [
+        "Issue",
+        "https://github.com/CzzzzzzJ/mdldm-maitian/issues"
+      ]
+    ],
+    "scanned": "2026-12-16",
+    "shells": {
+      "powershell -ExecutionPolicy Bypass -Command \"irm https://raw.githubusercontent.com/CzzzzzzJ/mdldm-maitian/main/scripts/install-windows.ps1 | iex\"": "powershell",
+      "powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\\scripts\\install-windows-autostart.ps1 -StartNow": "powershell",
+      "powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\\scripts\\install-windows-autostart.ps1 -Uninstall": "powershell"
+    },
+    "stars": 3095,
+    "url": "https://github.com/CzzzzzzJ/mdldm-maitian"
+  },
+  "lang": "vi",
+  "position": 1
+}
