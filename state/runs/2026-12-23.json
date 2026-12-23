@@ -1,0 +1,366 @@
+{
+  "date": "2026-12-23",
+  "dry_run": false,
+  "langs": [
+    "vi"
+  ],
+  "conditions": {
+    "label": null,
+    "resolved": {
+      "picks_per_run": 3,
+      "min_stars": 1500,
+      "max_days_since_push": 120,
+      "langs": [
+        "vi"
+      ],
+      "rising": {
+        "enabled": true,
+        "slots": 1,
+        "created_within_days": 120,
+        "min_stars": 300
+      },
+      "buckets": {
+        "ai": [
+          "llm",
+          "ai-agents",
+          "rag",
+          "machine-learning"
+        ],
+        "software": [
+          "developer-tools",
+          "self-hosted",
+          "cli",
+          "productivity"
+        ],
+        "solutions": [
+          "automation",
+          "workflow",
+          "open-source-alternative",
+          "low-code"
+        ],
+        "startup": [
+          "saas",
+          "startup",
+          "boilerplate",
+          "indie-hacker"
+        ]
+      }
+    }
+  },
+  "candidates": 293,
+  "dropped": {
+    "already covered": 29,
+    "already covered by a report": 18,
+    "licence noassertion is not on the free list": 82,
+    "licence none is not on the free list": 15,
+    "licence cc-by-4.0 is not on the free list": 2
+  },
+  "picks": [
+    {
+      "repo": "jub0t/Concat",
+      "bucket": "software",
+      "score": 15.7313,
+      "stars": 29229,
+      "rising": true,
+      "slot": true,
+      "stars_per_30d": 7307,
+      "velocity": "lifetime",
+      "flags": []
+    },
+    {
+      "repo": "yt-dlp/yt-dlp",
+      "bucket": "software",
+      "score": 17.2771,
+      "stars": 217581,
+      "rising": false,
+      "slot": false,
+      "stars_per_30d": 2902,
+      "velocity": "lifetime",
+      "flags": []
+    },
+    {
+      "repo": "jeecgboot/JeecgBoot",
+      "bucket": "solutions",
+      "score": 14.902,
+      "stars": 48857,
+      "rising": false,
+      "slot": false,
+      "stars_per_30d": 497,
+      "velocity": "lifetime",
+      "flags": []
+    }
+  ],
+  "shortlist": [
+    {
+      "repo": "paperclipai/paperclip",
+      "bucket": "ai",
+      "score": 17.4446,
+      "stars": 123758,
+      "rising": false,
+      "flags": []
+    },
+    {
+      "repo": "ccch1mneyyy/dsh-Go",
+      "bucket": "ai",
+      "score": 17.4053,
+      "stars": 70423,
+      "rising": true,
+      "flags": []
+    },
+    {
+      "repo": "ollama/ollama",
+      "bucket": "ai",
+      "score": 17.3657,
+      "stars": 191092,
+      "rising": false,
+      "flags": []
+    },
+    {
+      "repo": "Shubhamsaboo/awesome-llm-apps",
+      "bucket": "ai",
+      "score": 17.13,
+      "stars": 148934,
+      "rising": false,
+      "flags": []
+    },
+    {
+      "repo": "TauricResearch/TradingAgents",
+      "bucket": "ai",
+      "score": 17.0366,
+      "stars": 127089,
+      "rising": false,
+      "flags": []
+    }
+  ],
+  "history": {
+    "tracked": 531,
+    "measured": 0
+  },
+  "written": [
+    {
+      "repo": "jeecgboot/JeecgBoot",
+      "lang": "vi",
+      "writer": "google/gemini-flash-lite-latest",
+      "checker": "google/gemini-flash-lite-latest",
+      "independent_checker": false,
+      "fixed": true,
+      "coverage": {
+        "readme_commands": 4,
+        "used": 3
+      }
+    }
+  ],
+  "held": [
+    {
+      "repo": "jub0t/Concat",
+      "lang": "vi",
+      "problems": [
+        "[error] flow: edge [2, 3] must be two different component indexes"
+      ],
+      "blockers": [
+        {
+          "severity": "blocker",
+          "field": "guide.steps",
+          "problem": "Guide omits download/install step for prebuilt binaries",
+          "fact": "README describes two ways: website or GitHub releases"
+        },
+        {
+          "severity": "blocker",
+          "field": "guide.steps",
+          "problem": "Missing instruction to set FFMPEG_DIR environment variable for FFmpeg build",
+          "fact": "README requires pointing FFMPEG_DIR to FFmpeg build"
+        }
+      ]
+    },
+    {
+      "repo": "yt-dlp/yt-dlp",
+      "lang": "vi",
+      "problems": [
+        "[error] guide.steps[2].commands: command is not a line or code span of the README: 'gpg --verify SHA2-256SUMS.sig SHA2-256SUMS'",
+        "[error] guide.steps[3].commands: command is not a line or code span of the README: 'gpg --verify SHA2-512SUMS.sig SHA2-512SUMS'",
+        "[error] guide.steps[4].commands: command is not a line or code span of the README: 'yt-dlp --update-to nightly'"
+      ],
+      "blockers": []
+    }
+  ],
+  "export_errors": [],
+  "aborted": null,
+  "ok": true,
+  "models_log": [
+    {
+      "model": "google/gemini-flash-latest",
+      "status": "error",
+      "attempt": 1,
+      "why": "HTTP 503 from https://generativelanguage.googleapis.com/v1beta/openai/chat/completions: [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in dem",
+      "seconds": 5.5
+    },
+    {
+      "model": "google/gemini-flash-latest",
+      "status": "error",
+      "attempt": 2,
+      "why": "HTTP 599 from https://generativelanguage.googleapis.com/v1beta/openai/chat/completions: The read operation timed out",
+      "seconds": 120.1
+    },
+    {
+      "model": "google/gemini-flash-lite-latest",
+      "status": "error",
+      "attempt": 1,
+      "why": "HTTP 503 from https://generativelanguage.googleapis.com/v1beta/openai/chat/completions: [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in dem",
+      "seconds": 0.5
+    },
+    {
+      "model": "google/gemini-flash-lite-latest",
+      "status": "error",
+      "attempt": 2,
+      "why": "HTTP 503 from https://generativelanguage.googleapis.com/v1beta/openai/chat/completions: [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in dem",
+      "seconds": 0.9
+    },
+    {
+      "model": "google/gemini-flash-lite-latest",
+      "status": "ok",
+      "attempt": 3,
+      "seconds": 5.4,
+      "served": "gemini-flash-lite-latest"
+    },
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "status": "ok",
+      "attempt": 1,
+      "seconds": 1.2,
+      "served": "openai/gpt-oss-120b"
+    },
+    {
+      "model": "google/gemini-flash-latest",
+      "status": "skipped",
+      "why": "stopped answering earlier in this run"
+    },
+    {
+      "model": "google/gemini-flash-lite-latest",
+      "status": "ok",
+      "attempt": 1,
+      "seconds": 4.4,
+      "served": "gemini-flash-lite-latest"
+    },
+    {
+      "model": "google/gemini-flash-latest",
+      "status": "skipped",
+      "why": "stopped answering earlier in this run"
+    },
+    {
+      "model": "google/gemini-flash-lite-latest",
+      "status": "ok",
+      "attempt": 1,
+      "seconds": 3.8,
+      "served": "gemini-flash-lite-latest"
+    },
+    {
+      "model": "google/gemini-flash-latest",
+      "status": "skipped",
+      "why": "stopped answering earlier in this run"
+    },
+    {
+      "model": "google/gemini-flash-lite-latest",
+      "status": "ok",
+      "attempt": 1,
+      "seconds": 6.2,
+      "served": "gemini-flash-lite-latest"
+    },
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "status": "ok",
+      "attempt": 1,
+      "seconds": 1.1,
+      "served": "openai/gpt-oss-120b"
+    },
+    {
+      "model": "google/gemini-flash-latest",
+      "status": "skipped",
+      "why": "stopped answering earlier in this run"
+    },
+    {
+      "model": "google/gemini-flash-lite-latest",
+      "status": "ok",
+      "attempt": 1,
+      "seconds": 3.5,
+      "served": "gemini-flash-lite-latest"
+    },
+    {
+      "model": "google/gemini-flash-latest",
+      "status": "skipped",
+      "why": "stopped answering earlier in this run"
+    },
+    {
+      "model": "google/gemini-flash-lite-latest",
+      "status": "ok",
+      "attempt": 1,
+      "seconds": 4.5,
+      "served": "gemini-flash-lite-latest"
+    },
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "status": "error",
+      "attempt": 1,
+      "why": "HTTP 413 from https://api.groq.com/openai/v1/chat/completions: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m4vknev5egea5g06pmt0e1wj` service tier `on_",
+      "seconds": 0.4,
+      "headers": {
+        "retry-after": "12",
+        "x-ratelimit-limit-requests": "100",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "98",
+        "x-ratelimit-remaining-tokens": "8000",
+        "x-ratelimit-reset-requests": "28m48s",
+        "x-ratelimit-reset-tokens": "1ms"
+      }
+    },
+    {
+      "model": "groq/openai/gpt-oss-20b",
+      "status": "error",
+      "attempt": 1,
+      "why": "HTTP 413 from https://api.groq.com/openai/v1/chat/completions: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-20b` in organization `org_01m4vknev5egea5g06pmt0e1wj` service tier `on_d",
+      "seconds": 0.4,
+      "headers": {
+        "retry-after": "16",
+        "x-ratelimit-limit-requests": "100",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "100",
+        "x-ratelimit-remaining-tokens": "8000",
+        "x-ratelimit-reset-requests": "1ms",
+        "x-ratelimit-reset-tokens": "1ms"
+      }
+    },
+    {
+      "model": "mistral/mistral-small-2603",
+      "status": "error",
+      "attempt": 1,
+      "why": "HTTP 402 from https://api.mistral.ai/v1/chat/completions: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\"",
+      "seconds": 0.3,
+      "headers": {
+        "x-ratelimit-limit-req-minute": "0",
+        "x-ratelimit-remaining-req-minute": "0"
+      }
+    },
+    {
+      "model": "google/gemini-flash-lite-latest",
+      "status": "ok",
+      "attempt": 1,
+      "seconds": 3.8,
+      "served": "gemini-flash-lite-latest"
+    },
+    {
+      "model": "google/gemini-flash-latest",
+      "status": "skipped",
+      "why": "stopped answering earlier in this run"
+    },
+    {
+      "model": "google/gemini-flash-lite-latest",
+      "status": "ok",
+      "attempt": 1,
+      "seconds": 2.9,
+      "served": "gemini-flash-lite-latest"
+    }
+  ],
+  "warnings": [
+    "jeecgboot/JeecgBoot [vi]: checker shares the writer's model family"
+  ],
+  "campaign": "radar-2026-12-23"
+}
