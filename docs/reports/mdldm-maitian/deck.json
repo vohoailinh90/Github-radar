@@ -9,6 +9,18 @@
     "commit": "1912eb1",
     "data_date": "2026-12-23"
   },
-  "status": "canvas built; PPTX not yet downloaded",
-  "slides_json_sha256": "6dc34fd01aea558b144b42402a4796843d7fe90ab53e2a99c3a4191dac3fa76d"
+  "status": "done",
+  "slides_json_sha256": "6dc34fd01aea558b144b42402a4796843d7fe90ab53e2a99c3a4191dac3fa76d",
+  "artifacts": {
+    "mdldm-maitian.pptx": "58db6887f6e98c9febc5bde81281de4f482cee88f371928d002b7d09599ea4dc"
+  },
+  "design": "Dark navy cover, warm off-white pages with a teal side bar, Be Vietnam Pro on the canvas",
+  "postprocess": [
+    "fonts mapped to Arial",
+    "speaker notes added from slides.json"
+  ],
+  "export_caveats": [
+    "Free-plan Moda export stamps a small moda.app badge on every page (bottom right, near the page number).",
+    "Fonts are referenced by name, not embedded."
+  ]
 }

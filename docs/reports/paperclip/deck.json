@@ -9,6 +9,18 @@
     "commit": "c0ad562",
     "data_date": "2026-12-23"
   },
-  "status": "canvas built; PPTX not yet downloaded",
-  "slides_json_sha256": "1a237c716556f6db14c1a3348df3576225fe650e67a6570c07e04bea520ede32"
+  "status": "done",
+  "slides_json_sha256": "1a237c716556f6db14c1a3348df3576225fe650e67a6570c07e04bea520ede32",
+  "artifacts": {
+    "paperclip.pptx": "24bc44eaa936abd4d6475bc76ad9d0fd15146f4adc1e37262fca0ab0e8f98a91"
+  },
+  "design": "Dark navy cover, warm off-white pages with a teal side bar, Be Vietnam Pro on the canvas",
+  "postprocess": [
+    "fonts mapped to Arial",
+    "speaker notes added from slides.json"
+  ],
+  "export_caveats": [
+    "Free-plan Moda export stamps a small moda.app badge on every page (bottom right, near the page number).",
+    "Fonts are referenced by name, not embedded."
+  ]
 }
