@@ -1,9 +1,9 @@
 {
- "canvas": "https://moda.app/canvas/d8e2de62-5c4f-49b6-8d3a-226a433f005e?source=agent",
+ "canvas": "https://moda.app/canvas/a9f983b5-c605-4a48-a676-c47f4a00e3d5?source=agent",
  "pages": 22,
  "built": "2026-12-24",
  "brand_kit": null,
- "slides_json_sha256": "533c5e808a6f6c090e48056d90c9f1282578b446a9db542b6a4001929ea8726f",
+ "slides_json_sha256": "f48db9f3ac5d30b4eb2be7a7d801f33748c06e3315d43a5332d8b6d17323818a",
  "source": {
   "repo": "https://github.com/blader/humanizer",
   "commit": "772ddef05eaca885ea74a24eb3ff56c96a200a3b"
@@ -24,7 +24,7 @@
   "pptx_pages": 22
  },
  "artifacts": {
-  "humanizer.pptx": "51baeed2b069b47aa34818298bc0c146497c7027c222fca6ca7f6e36f708fcdb"
+  "humanizer.pptx": "d85c3af75baa8b5c82c536583433386014317d2ee1358cf1363b34900aab5e47"
  },
  "status": "done"
 }

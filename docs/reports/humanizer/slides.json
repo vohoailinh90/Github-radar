@@ -11,8 +11,8 @@
    "tone": "light",
    "bullets": [
     "Bắt đầu: là gì, thử lần đầu, hồ sơ",
-    "Dấu hiệu: vì sao dễ nhận, sáu nhóm, giọng riêng",
-    "Giữ sự thật: bảo vệ, thêm sự thật, cách dùng",
+    "Dấu hiệu: vì sao văn máy dễ bị nhận ra, sáu nhóm lỗi, giữ giọng riêng",
+    "Giữ sự thật và cách dùng: giữ gì, rủi ro thêm chi tiết, cách cài và dùng",
     "Cân nhắc: bằng chứng, tiếng Việt, có nên dùng"
    ],
    "notes": "Bài đi theo bốn chặng: hiểu công cụ, nhận dấu hiệu, giữ sự thật đúng, rồi cân nhắc."
@@ -44,11 +44,11 @@
    "layout": "one-highlighted-sentence",
    "tone": "light",
    "bullets": [
-    "Bắt đầu từ người đọc, chỉ sửa đoạn có vấn đề",
-    "Đoạn đã ổn thì để yên",
-    "Đối chiếu bản cuối với bản gốc"
+    "Humanizer dặn trợ lý sửa văn tiếng Anh nghe như máy mà giữ nguyên ý",
+    "Kỹ năng là một tệp chỉ dẫn để trợ lý AI đọc và làm theo",
+    "Đoạn đã ổn thì nó để yên"
    ],
-   "notes": "Kỹ năng không đặt mục tiêu số chữ."
+   "notes": "Agent là trợ lý AI tự làm được một số việc."
   },
   {
    "title": "Hồ sơ nhanh",
@@ -67,27 +67,27 @@
    "facts": [
     {
      "label": "Là gì",
-     "text": "Kỹ năng viết lại văn tiếng Anh nghe như máy"
+     "text": "Tệp chỉ dẫn sửa văn tiếng Anh nghe như máy"
     },
     {
-     "label": "Phiên bản",
-     "text": "5.0.2"
+     "label": "Dùng cho",
+     "text": "Thư, ghi chú, bài viết tiếng Anh"
     },
     {
      "label": "Giấy phép",
-     "text": "MIT, © 2025 Siqi Chen"
-    },
-    {
-     "label": "Quy mô",
-     "text": "23 tệp"
+     "text": "MIT: được dùng và sửa miễn phí"
     },
     {
      "label": "Ngôn ngữ",
      "text": "Chỉ tiếng Anh"
     },
     {
+     "label": "Phiên bản",
+     "text": "5.0.2"
+    },
+    {
      "label": "Phổ biến",
-     "text": "84.090 sao, 6.704 fork (24/12/2026)"
+     "text": "84.090 sao trên GitHub (24/12/2026)"
     }
    ]
   },
@@ -115,13 +115,13 @@
    "sources": [
     "S2"
    ],
-   "layout": "flow",
+   "layout": "two-column-comparison",
    "tone": "dark",
    "bullets": [
-    "Máy: chúc và thông cảm",
-    "Máy: rồi mới báo dời",
-    "Máy: khen hợp tác, mời hỏi",
-    "Người: dời sang thứ Năm, được không"
+    "Máy hay viết: mở đầu bằng lời chúc và thông cảm",
+    "Máy hay viết: đến câu thứ ba mới báo dời họp",
+    "Người viết: nói ngay họp dời sang thứ Năm",
+    "Người viết: cùng giờ, được không anh?"
    ],
    "notes": "Ví dụ do người viết đặt ra."
   },
@@ -135,11 +135,12 @@
    "layout": "lookup-table",
    "tone": "light",
    "bullets": [
-    "Dàn dựng: không chỉ X mà là Y",
-    "Nhịp khuôn: bộ ba ép buộc",
-    "Thổi phồng: chuyên gia không tên",
-    "Sót lại: Great question!",
-    "Nhầm người đọc: nhắc điều đã biết"
+    "Làm màu: không nói thẳng điều muốn nói",
+    "Nhịp khuôn: lúc nào cũng gom đủ ba ý",
+    "Thổi phồng: viện chuyên gia mà không nêu tên",
+    "Định dạng khuôn: in đậm để trang trí",
+    "Lời chat còn sót: như câu khen câu hỏi hay",
+    "Viết sai người: giải thích điều họ đã biết"
    ],
    "notes": "Một dấu đơn lẻ hiếm khi chứng minh gì."
   },
@@ -164,7 +165,7 @@
   {
    "title": "Những gì được bảo vệ",
    "section": "Những gì được bảo vệ",
-   "chapter": "Giữ sự thật",
+   "chapter": "Giữ sự thật và cách dùng",
    "sources": [
     "S2"
    ],
@@ -179,9 +180,9 @@
    "notes": "Đây là câu chữ trong hướng dẫn, không phải rào chắn kỹ thuật."
   },
   {
-   "title": "Nó có thể thêm sự thật",
-   "section": "Cảnh báo lớn: nó có thể thêm sự thật",
-   "chapter": "Giữ sự thật",
+   "title": "Nó có thể tự thêm chi tiết",
+   "section": "Cảnh báo lớn: nó có thể tự thêm chi tiết",
+   "chapter": "Giữ sự thật và cách dùng",
    "sources": [
     "S1",
     "S2"
@@ -189,16 +190,16 @@
    "layout": "one-highlighted-sentence",
    "tone": "dark",
    "bullets": [
-    "Chi tiết không có trong nháp: kiểm trước khi đăng",
-    "Yêu cầu: chỉ dùng sự thật trong bản nháp",
-    "Thiếu thì hỏi, đừng đoán"
+    "Bản sửa có thể chứa chi tiết bạn không hề viết, hãy kiểm trước khi gửi",
+    "Dặn thêm: chỉ dùng sự thật trong bản nháp",
+    "Thiếu thông tin thì hỏi lại, đừng đoán"
    ],
    "notes": "Đây là rủi ro lớn nhất."
   },
   {
    "title": "Kiểm hai chiều",
-   "section": "Cảnh báo lớn: nó có thể thêm sự thật",
-   "chapter": "Giữ sự thật",
+   "section": "Cảnh báo lớn: nó có thể tự thêm chi tiết",
+   "chapter": "Giữ sự thật và cách dùng",
    "sources": [
     "S1"
    ],
@@ -213,9 +214,9 @@
    "notes": "Chiều thứ hai bắt được thứ bị bịa thêm."
   },
   {
-   "title": "Cài đặt",
+   "title": "Bốn cách cài",
    "section": "Cài đặt",
-   "chapter": "Giữ sự thật",
+   "chapter": "Giữ sự thật và cách dùng",
    "sources": [
     "S1",
     "S2"
@@ -223,29 +224,29 @@
    "layout": "card-grid",
    "tone": "dark",
    "bullets": [
-    "Claude Code: plugin từ 2.1.142",
-    "Agent khác: npx skills add",
-    "Claude Desktop: tải ZIP lên",
-    "Thủ công: chép SKILL.md"
+    "Claude Code: cài như một plugin, cần bản 2.1.142 trở lên",
+    "Trợ lý khác: chạy lệnh npx skills add",
+    "Claude Desktop: tải tệp ZIP lên mục Skills",
+    "Không cài: chép tệp SKILL.md vào khung chat"
    ],
    "notes": "Đọc tệp trước khi cài."
   },
   {
-   "title": "Câu lệnh mẫu",
+   "title": "Gõ gì, nhận gì",
    "section": "Cách dùng theo tình huống",
-   "chapter": "Giữ sự thật",
+   "chapter": "Giữ sự thật và cách dùng",
    "sources": [
     "S1"
    ],
    "layout": "lookup-table",
    "tone": "light",
    "bullets": [
-    "Humanize this: chỉ bản viết lại",
-    "show the edits: kèm giải thích",
-    "Don't rewrite it: chỉ nhận xét",
-    "Sửa tệp: xem diff git trước khi commit"
+    "Humanize this: nhận bản viết lại",
+    "show the edits: nhận thêm giải thích chỗ sửa",
+    "Don't rewrite it: chỉ nhận góp ý",
+    "Sửa thẳng vào tệp: xem chỗ đổi trước khi lưu hẳn"
    ],
-   "notes": "Người mới nên bắt đầu bằng chỉ nhận xét."
+   "notes": "Người mới nên bắt đầu bằng chỉ nhận góp ý."
   },
   {
    "title": "Bằng chứng còn mỏng",
@@ -257,11 +258,11 @@
    "layout": "one-highlighted-sentence",
    "tone": "dark",
    "bullets": [
-    "16/16 cặp được chọn, nhưng giám khảo là AI cùng một họ",
-    "Công cụ dò AI vẫn đánh dấu phần lớn",
-    "Không làm để qua mặt máy dò"
+    "Giám khảo AI thích bản sửa hơn bản gốc ở 16/16 cặp, nhưng không có người chấm",
+    "Bản được thử là phiên bản cũ",
+    "Công cụ dò AI vẫn đánh dấu phần lớn bản sửa"
    ],
-   "notes": "Bản được thử là bản cũ."
+   "notes": "Nó cũng không được làm để qua mặt máy dò."
   },
   {
    "title": "Tự kiểm bản tiếng Việt",
@@ -273,10 +274,10 @@
    "layout": "numbered-rows",
    "tone": "light",
    "bullets": [
-    "Câu đầu nói ngay điều cần",
-    "Bỏ câu không đổi ý",
-    "Chuyên gia nào, nghiên cứu nào",
-    "Đọc to: mình có nói vậy không"
+    "Câu đầu có nói ngay điều người đọc cần?",
+    "Câu nào xoá đi mà ý vẫn vậy thì xoá",
+    "Nhắc chuyên gia, nghiên cứu: có nói rõ là ai?",
+    "Đọc to lên: mình có nói vậy với người đó?"
    ],
    "notes": "Danh sách này do người viết đề xuất."
   },
@@ -290,10 +291,10 @@
    "layout": "lookup-table",
    "tone": "dark",
    "bullets": [
-    "Phạm vi: loại văn nào được đưa vào",
-    "Kiểm sự thật: người gửi chịu trách nhiệm",
-    "Mẫu giọng: đoạn do người viết",
-    "Đo: số lần bị hỏi lại"
+    "Phạm vi: thống nhất loại văn nào được đưa vào",
+    "Trách nhiệm: người gửi phải kiểm sự thật",
+    "Mẫu giọng: lấy đoạn do người viết",
+    "Cách đo: người nhận có phải hỏi lại không"
    ],
    "notes": "Đừng lấy đầu ra của máy làm mẫu."
   },
@@ -307,10 +308,10 @@
    "layout": "card-grid",
    "tone": "light",
    "bullets": [
-    "Ý rỗng: vẫn rỗng",
-    "Đồng phục mới: cùng tránh 26 kiểu",
-    "Người học: dễ mất giọng",
-    "Sự thật: có thể bị thêm"
+    "Ý rỗng: sửa giọng xong vẫn không có ý",
+    "Giống nhau: ai cũng tránh cùng 26 lỗi",
+    "Người học: có thể bị sửa mất giọng riêng",
+    "Sự thật: công cụ có thể tự thêm chi tiết"
    ],
    "notes": "Sửa giọng không thay cho suy nghĩ."
   },
@@ -324,10 +325,10 @@
    "layout": "two-column-comparison",
    "tone": "dark",
    "bullets": [
-    "Đáng thử: thư và ghi chú tiếng Anh",
-    "Đáng thử: nhờ người khác chọn mù",
-    "Không cần: văn bản tiếng Việt",
-    "Không cần: chữ pháp lý phải giữ nguyên"
+    "Đáng thử: bạn hay viết thư, ghi chú tiếng Anh",
+    "Đáng thử: nhờ người khác chọn bản họ thích",
+    "Không cần: bạn chỉ viết tiếng Việt",
+    "Không cần: văn bản pháp lý phải giữ nguyên chữ"
    ],
    "notes": "Đây là suy luận của người viết."
   },
@@ -359,11 +360,11 @@
    "layout": "one-highlighted-sentence",
    "tone": "dark",
    "bullets": [
-    "Đọc tệp, chưa chạy: không phải khuyến nghị cài đặt",
-    "Bản clone ở commit 772ddef05eac, ngày 20/12/2026",
-    "Giấy phép MIT; số sao lấy ngày 24/12/2026"
+    "Người viết chỉ đọc tài liệu, chưa chạy thử công cụ",
+    "Bản được đọc là bản ngày 20/12/2026",
+    "Đừng dán tài liệu mật vào công cụ chưa được duyệt"
    ],
-   "notes": "Đừng dán tài liệu mật vào công cụ chưa được duyệt."
+   "notes": "Đây không phải khuyến nghị cài đặt."
   },
   {
    "title": "Nguồn tham khảo",
