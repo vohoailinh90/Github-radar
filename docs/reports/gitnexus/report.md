@@ -20,6 +20,8 @@ Phần này viết thêm cho người đọc phổ thông. Lệnh lấy từ REA
 1. Mở Terminal ở thư mục gốc của một dự án thử.
 2. Chạy `npx gitnexus analyze` để lập chỉ mục. Lệnh này còn ghi thêm tệp `AGENTS.md`, `CLAUDE.md`, skill và hook vào dự án; muốn chỉ lập chỉ mục thì dùng `npx gitnexus analyze --index-only`.
 3. Chạy `npx gitnexus status`.
+4. Nối với trợ lý AI (làm một lần): `npx gitnexus setup`.
+5. Mở lại trợ lý trong dự án đó và hỏi thử: “Sửa hàm này thì những chỗ nào bị ảnh hưởng?”, thay “hàm này” bằng tên một hàm của bạn.
 
 **Dấu hiệu đã chạy được:** `status` cho biết chỉ mục còn mới hay đã cũ.
 

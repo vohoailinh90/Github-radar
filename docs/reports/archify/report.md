@@ -8,7 +8,7 @@ date: 2026-10-25
 
 ## Dành cho người mới
 
-Phần này viết thêm cho người đọc phổ thông. Lệnh lấy từ README ở commit đã ghim [S1]; nhận định về đối tượng, độ khó và chi phí là **suy luận** của người viết. Người viết chưa cài và chưa chạy công cụ.
+Phần này viết thêm cho người đọc phổ thông. Lệnh lấy từ README ở commit đã ghim [S1]; nhận định về đối tượng, độ khó và chi phí là **suy luận** của người viết. Người viết đã chạy các công cụ dòng lệnh của Archify trong thư mục cô lập (xem mục “Người viết đã chạy gì”), nhưng chưa cài vào trợ lý AI nào và chưa thử các bước dưới đây qua trợ lý.
 
 - **Là gì:** bạn mô tả một hệ thống bằng lời, trợ lý AI dùng Archify để vẽ thành sơ đồ trong một tệp HTML mở bằng trình duyệt.
 - **Ai nên đọc tiếp:** người cần sơ đồ kỹ thuật và đã dùng Claude Code, Codex, Cursor hoặc OpenCode. Chỉ cần vẽ sơ đồ đơn giản thì công cụ vẽ kéo thả dễ hơn.

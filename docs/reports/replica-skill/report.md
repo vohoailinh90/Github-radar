@@ -19,7 +19,7 @@ Phần này viết thêm cho người đọc phổ thông. Lệnh lấy từ REA
 
 1. Trong Claude Code gõ `/plugin marketplace add Jakeschincariol/replica-skill`.
 2. Gõ tiếp `/plugin install replica-skill@replica-skill`.
-3. Gõ `/replica-skill:replica-entrepreneur` và đưa vào vài đánh giá thật (kèm đường dẫn) của ứng dụng bạn quan tâm.
+3. Gõ `/replica-skill:replica-entrepreneur` và đưa vào vài đánh giá thật (kèm đường dẫn) của ứng dụng bạn quan tâm. Vài đánh giá chỉ để làm quen, kết quả chưa đáng tin; skill khuyên gom 100 đánh giá từ ít nhất ba nguồn [S9].
 
 Chỉ làm với ứng dụng bạn được phép nghiên cứu; không chép mã, logo hay câu chữ của họ.
 

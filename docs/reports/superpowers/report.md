@@ -153,7 +153,7 @@ Các điểm dưới đây là chỗ hai tệp của chính repo nói không gi�
 
 - Superpowers là **thư viện skill + một hook**, không phải ứng dụng: sức mạnh nằm ở việc skill `using-superpowers` được nhét vào đầu mỗi phiên và ép agent kiểm skill trước mọi việc [S2] [S3] [S4].
 - Quy trình mặc định: **thiết kế được duyệt, kế hoạch, thực thi có review, rồi chọn cách kết thúc nhánh**; không có mã sản phẩm trước khi thiết kế được duyệt [S1] [S5] [S19].
-- Ba luật sắt cho việc viết mã (trong bốn skill có “Iron Law”, không tính writing-skills) (test trước, nguyên nhân gốc trước, bằng chứng trước) đi cùng bảng viện cớ; đó là kỹ thuật chính để định hình hành vi [S13] [S14] [S15].
+- Ba luật sắt cho việc viết mã là test trước, nguyên nhân gốc trước, bằng chứng trước (skill thứ tư có “Iron Law” là writing-skills, dành cho việc viết skill). Chúng đi cùng bảng viện cớ; đó là kỹ thuật chính để định hình hành vi [S13] [S14] [S15].
 - SDD là phần đáng học nhất cho ai giao việc cho nhiều agent: **sổ cái, phán quyết có ghi sổ, năm vòng sửa, một đợt sửa cuối** [S8] [S9] [S10].
 - Giới hạn 20.000 byte và thư mục `references/` là bài học thực tế về nén ngữ cảnh [S22] [S24].
 - Đọc kèm README với chút nghi ngờ: ít nhất bốn chỗ README và skill không khớp, và các số đo hiệu quả là do dự án tự nêu [S1] [S7] [S16] [S22].
