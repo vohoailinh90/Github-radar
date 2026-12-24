@@ -1,0 +1,588 @@
+{
+ "title": "Agent Skills: quy trình kỹ sư lâu năm viết sẵn cho agent lập trình",
+ "subtitle": "Báo cáo đọc repo addyosmani/agent-skills ở commit 702dac3",
+ "slides": [
+  {
+   "title": "Mục lục",
+   "section": "Dành cho người mới",
+   "sources": [],
+   "layout": "contents",
+   "tone": "light",
+   "bullets": [
+    "Bắt đầu: là gì, thử lần đầu, hồ sơ nhanh",
+    "Vòng đời: sáu chặng từ ý tưởng đến phát hành",
+    "Cách vận hành: cài đặt, chọn skill, cấu trúc một skill",
+    "Khi dùng thật: tự động, persona, đánh giá, an toàn",
+    "Cân nhắc: phản biện, điều cần nhớ, lưu ý"
+   ],
+   "notes": "Bài đi năm chương. Chương đầu dành cho người mới: bộ này là gì, thử thế nào, hồ sơ nhanh. Chương hai là sáu chặng làm phần mềm. Chương ba giải thích cách cài và cách một skill được viết. Chương bốn nói chuyện dùng thật: chạy tự động, các vai phụ, đánh giá và an toàn. Chương cuối là chỗ cần dè dặt và điều nên nhớ.",
+   "chapter": "Mục lục"
+  },
+  {
+   "title": "Thử lần đầu trong ba bước",
+   "section": "Dành cho người mới",
+   "sources": [
+    "S1",
+    "S11"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Mở Claude Code trong thư mục dự án thử, không phải dự án đang chạy thật",
+    "Gõ /plugin marketplace add addyosmani/agent-skills, rồi /plugin install agent-skills@addy-agent-skills",
+    "Mở phiên mới, gõ /spec kèm một việc nhỏ; agent nên hỏi lại và viết SPEC.md"
+   ],
+   "notes": "Dành cho người muốn tự thử. Hai lệnh cài gõ trong khung trò chuyện của Claude Code, không phải cửa sổ dòng lệnh. Dấu hiệu chạy được là trợ lý hỏi về mục tiêu và giới hạn, rồi viết bản yêu cầu và chờ bạn đồng ý thay vì viết mã ngay. Người viết suy ra từ tệp lệnh, chưa chạy thử. Nếu cài lỗi vì SSH, dùng địa chỉ HTTPS đầy đủ của repo.",
+   "chapter": "Bắt đầu"
+  },
+  {
+   "title": "Câu hỏi của bài",
+   "section": "Tóm tắt",
+   "sources": [
+    "S1",
+    "S22"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Agent Skills viết sẵn quy trình của kỹ sư lâu năm để agent lập trình làm theo, từ làm rõ yêu cầu đến phát hành",
+    "26 skill, 10 lệnh, 5 persona; đọc ở commit 702dac3 ngày 22/12/2026",
+    "Người viết đọc tệp, chưa chạy"
+   ],
+   "notes": "Mở bài bằng câu hỏi: Agent Skills là gì và dùng thế nào. Đây không phải một ứng dụng chạy riêng. Đó là một thư viện văn bản hướng dẫn mà trợ lý lập trình đọc khi cần: làm rõ yêu cầu, lập kế hoạch, viết từng lát nhỏ, kiểm thử, xem xét rồi mới phát hành. Người tạo là Addy Osmani cùng hai cộng tác viên. Người viết bài đọc tệp ở một commit ngày hai mươi hai tháng mười hai và chưa chạy gì.",
+   "chapter": "Bắt đầu"
+  },
+  {
+   "title": "Ba ý đáng mang theo",
+   "section": "Tóm tắt",
+   "sources": [
+    "S1",
+    "S3",
+    "S10",
+    "S20"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Đừng tin agent tự nhớ quy trình: viết nó ra, liệt kê sẵn cái cớ bỏ bước, đòi bằng chứng",
+    "Người vẫn duyệt: bản yêu cầu, kế hoạch và quyết định phát hành là của bạn",
+    "Skill tự kích hoạt chưa chắc: chính dự án đo thấy nhiều câu nói thường không gọi được"
+   ],
+   "notes": "Ba ý gói cả bài. Một: thay vì hy vọng trợ lý làm đúng, bộ này viết quy trình thành chữ, kèm những cái cớ trợ lý hay dùng để bỏ bước và lời đáp cho từng cái, rồi đòi bằng chứng. Hai: phần duyệt vẫn thuộc về người dùng, kể cả khi chạy chế độ tự động. Ba: việc skill tự được chọn không chắc chắn như lời giới thiệu, nên việc quan trọng thì gọi lệnh cho rõ.",
+   "chapter": "Bắt đầu"
+  },
+  {
+   "title": "Hồ sơ nhanh của Agent Skills",
+   "section": "Hồ sơ nhanh",
+   "sources": [
+    "S1",
+    "S18",
+    "S24",
+    "S26"
+   ],
+   "layout": "profile-card",
+   "tone": "light",
+   "bullets": [],
+   "notes": "Gom các dữ kiện nền trước khi đi vào cơ chế. Ba nhãn xuyên suốt bài: nguồn repo là đọc từ tệp, người viết đếm là con số tính bằng lệnh trên bản đã tải, suy luận là nhận định của người viết. Số sao và fork lấy từ GitHub ngày hai mươi bốn tháng mười hai và thay đổi mỗi ngày, chỉ cho biết độ phổ biến chứ không nói gì về chất lượng.",
+   "facts": [
+    {
+     "label": "Là gì",
+     "text": "26 skill, 10 lệnh tắt, 5 persona, danh sách kiểm tra"
+    },
+    {
+     "label": "Phiên bản",
+     "text": "0.6.21; giấy phép MIT"
+    },
+    {
+     "label": "Tác giả",
+     "text": "Addy Osmani, cùng Federico Bartoli và Joan León"
+    },
+    {
+     "label": "Quy mô",
+     "text": "300 tệp; 138 trong evals, 55 trong skills"
+    },
+    {
+     "label": "Văn bản skill",
+     "text": "Khoảng 54.600 từ trong 26 tệp SKILL.md"
+    },
+    {
+     "label": "Phổ biến",
+     "text": "126.569 sao GitHub (24/12/2026)"
+    }
+   ],
+   "chapter": "Bắt đầu"
+  },
+  {
+   "title": "Sáu chặng thành năm việc chính",
+   "section": "Sáu chặng từ ý tưởng đến phát hành",
+   "sources": [
+    "S1",
+    "S4",
+    "S5",
+    "S3",
+    "S6",
+    "S8"
+   ],
+   "layout": "flow",
+   "tone": "dark",
+   "bullets": [
+    "Làm rõ: hỏi từng câu, viết spec",
+    "Kế hoạch: chia lát dọc, có tiêu chí",
+    "Viết và test: từng lát nhỏ",
+    "Xem xét: năm trục",
+    "Phát hành: từng bậc, có đường lui"
+   ],
+   "notes": "Đọc từ trái sang phải như một dây chuyền. Trước hết làm rõ người dùng muốn gì và viết thành bản yêu cầu. Sau đó chia thành các lát dọc, mỗi lát chạy được từ đầu đến cuối và có tiêu chí nghiệm thu. Viết từng lát kèm kiểm thử, rồi xem xét theo năm trục, cuối cùng phát hành từng bậc và luôn có cách quay lui.",
+   "chapter": "Vòng đời"
+  },
+  {
+   "title": "Mỗi chặng có một cổng",
+   "section": "Sáu chặng từ ý tưởng đến phát hành",
+   "sources": [
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S8"
+   ],
+   "layout": "lookup-table",
+   "tone": "light",
+   "bullets": [
+    "Spec: Người duyệt yêu cầu trước khi sang kế hoạch",
+    "Kế hoạch: Mỗi việc có tiêu chí nghiệm thu và điểm dừng",
+    "Viết: Test thất bại trước, rồi mã vừa đủ để qua",
+    "Xem xét: Phát hiện Critical chặn việc gộp mã",
+    "Phát hành: Cờ tính năng, ngưỡng đi tiếp hay quay lui"
+   ],
+   "notes": "Mỗi chặng có một cổng riêng, tức điều kiện phải đạt mới đi tiếp. Bản yêu cầu cần người duyệt. Kế hoạch cần tiêu chí kiểm được. Viết mã cần bài kiểm thử thất bại trước. Xem xét có mức nghiêm trọng, mức cao nhất chặn gộp. Phát hành dùng cờ bật tắt và bảng ngưỡng để biết khi nào đi tiếp, khi nào quay lại.",
+   "chapter": "Vòng đời"
+  },
+  {
+   "title": "Lệnh ngoài sáu chặng chính",
+   "section": "Sáu chặng từ ý tưởng đến phát hành",
+   "sources": [
+    "S1"
+   ],
+   "layout": "card-grid",
+   "tone": "dark",
+   "bullets": [
+    "/constraints: đặt chuẩn chất lượng viết thành tệp",
+    "/webperf: soát tốc độ trang web",
+    "/a11y: soát khả năng tiếp cận",
+    "/code-simplify: làm mã gọn hơn, giữ nguyên hành vi"
+   ],
+   "notes": "Ngoài sáu lệnh theo vòng đời còn bốn lệnh chuyên. Lệnh constraints phỏng vấn để viết chuẩn chất lượng của dự án thành tệp, và để ý khi trợ lý lén hạ chuẩn. Lệnh webperf soát tốc độ trang, a11y soát khả năng tiếp cận cho người dùng khuyết tật, còn code simplify làm gọn mã mà không đổi hành vi.",
+   "chapter": "Vòng đời"
+  },
+  {
+   "title": "Một việc đi qua bộ skill thế nào",
+   "section": "Cài đặt và cách skill được chọn",
+   "sources": [
+    "S1",
+    "S2",
+    "S13",
+    "S22"
+   ],
+   "layout": "sequence-diagram",
+   "tone": "light",
+   "bullets": [
+    "Bạn nêu việc hoặc gõ lệnh",
+    "Công cụ đọc mô tả đầu tệp của các skill",
+    "Skill phù hợp được nạp vào ngữ cảnh",
+    "Agent làm theo các bước, nêu giả định",
+    "Đưa bằng chứng trước khi báo xong"
+   ],
+   "notes": "Claude Code và Codex tự chọn skill dựa vào phần mô tả đầu mỗi tệp. Khi việc khớp, nội dung skill được nạp vào ngữ cảnh, trợ lý làm theo từng bước, nói rõ giả định và đưa bằng chứng. Plugin không tự gắn hook nạp skill điều phối, vì như thế thành hai bộ chọn chồng nhau. Trên công cụ không tự chọn được thì mới gắn thêm.",
+   "chapter": "Cách vận hành"
+  },
+  {
+   "title": "Một bộ skill, nhiều công cụ",
+   "section": "Cài đặt và cách skill được chọn",
+   "sources": [
+    "S1",
+    "S22"
+   ],
+   "layout": "connection-diagram",
+   "tone": "dark",
+   "bullets": [
+    "Claude Code: cài qua kho plugin",
+    "Codex: hai lệnh plugin, gọi bằng @",
+    "npx skills add: nhiều công cụ khác",
+    "Công cụ còn lại: sao chép tệp Markdown"
+   ],
+   "notes": "Phần lõi là thư mục skills chứa văn bản thuần, nên công cụ nào đọc được chỉ dẫn đều dùng được. Claude Code và Codex có đường cài riêng. Lệnh npx skills add của công cụ mở cài được lên nhiều trợ lý. Các công cụ không có tệp chuyển đổi trong repo thì sao chép skill vào chỗ chúng đọc. Mức hỗ trợ khác nhau, nên đọc hướng dẫn riêng của công cụ bạn dùng.",
+   "chapter": "Cách vận hành"
+  },
+  {
+   "title": "Skill có đủ ba mục phòng vệ",
+   "section": "Một skill được viết thế nào",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "layout": "one-big-number",
+   "tone": "light",
+   "bullets": [
+    "25 trên 26 skill có bảng viện cớ, dấu hiệu đỏ và mục xác minh",
+    "Tệp điều phối không có mục nào trong ba (người viết đếm)"
+   ],
+   "notes": "Con số này do người viết đếm bằng lệnh trên bản đã tải. Ba mục đó là: bảng lời viện cớ kèm phản bác, danh sách dấu hiệu đang đi sai, và bằng chứng phải có trước khi coi là xong. README nói mọi skill đều có, nhưng tệp điều phối thì không. Đây là chi tiết nhỏ, nhưng cho thấy nên kiểm lại lời tự mô tả của một dự án.",
+   "chapter": "Cách vận hành"
+  },
+  {
+   "title": "Ba lời viện cớ được trả lời sẵn",
+   "section": "Một skill được viết thế nào",
+   "sources": [
+    "S3",
+    "S4",
+    "S6"
+   ],
+   "layout": "lookup-table",
+   "tone": "dark",
+   "bullets": [
+    "Test sau: Sẽ không viết; test viết sau thường kiểm cách làm, không kiểm hành vi",
+    "Việc đơn giản: Spec có thể hai dòng nhưng vẫn cần tiêu chí nghiệm thu",
+    "Dọn sau: Sau này không đến; yêu cầu dọn trước khi gộp"
+   ],
+   "notes": "Ba ví dụ từ ba skill khác nhau. Trợ lý, cũng như con người, dễ tự thuyết phục rằng lần này không cần làm đủ bước. Bộ skill viết sẵn câu trả lời ngắn cho từng cái cớ, để khi cái cớ xuất hiện trong lập luận thì đã có lời bác đứng ngay bên cạnh.",
+   "chapter": "Cách vận hành"
+  },
+  {
+   "title": "Anti-rationalization là gì",
+   "section": "Một skill được viết thế nào",
+   "sources": [
+    "S1",
+    "S3",
+    "S25"
+   ],
+   "layout": "explainer",
+   "tone": "light",
+   "bullets": [
+    "Rationalizations: Lời viện cớ kèm phản bác",
+    "Red Flags: Dấu hiệu đang phá quy trình",
+    "Đừng hiểu nhầm: Đây là chữ, không phải rào chặn kỹ thuật"
+   ],
+   "notes": "Đây là kỹ thuật chính của bộ skill. Trợ lý không bị chặn bằng phần mềm mà được dặn bằng chữ. Vì vậy hiệu quả phụ thuộc vào việc mô hình có đọc và làm theo hay không. Phần phản biện sẽ nói thêm về giới hạn này.",
+   "body": "Mỗi skill có bảng **Rationalizations** ghép từng cái cớ bỏ bước với câu bác, và danh sách **Red Flags** báo hiệu đang đi sai [S3].\n\nCuối cùng là mục **Verification**: phải có bằng chứng như test qua, đầu ra build, dữ liệu chạy thật; câu “trông đúng rồi” không đủ [S1]. Ngoài ra có một chuẩn “xong” chung cho mọi thay đổi [S25]. Suy luận: đây là văn bản định hướng hành vi, không phải rào chặn kỹ thuật.",
+   "chapter": "Cách vận hành"
+  },
+  {
+   "title": "/build và /build auto",
+   "section": "Từ kế hoạch đến phát hành",
+   "sources": [
+    "S10"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "dark",
+   "bullets": [
+    "/build: Làm một việc rồi dừng: đọc tiêu chí, test thất bại, viết mã, chạy cả bộ test, build, commit.",
+    "/build auto: Tạo kế hoạch nếu thiếu, xin duyệt một lần, rồi làm hết; mỗi việc vẫn một test và một commit.",
+    "Tự động bỏ việc bấm giữa các việc, không bỏ kiểm chứng"
+   ],
+   "notes": "Hai cách chạy cùng một vòng làm việc. Bản thường dừng sau mỗi việc để bạn xem. Bản auto chỉ dừng một lần để duyệt kế hoạch, sau đó tự làm tiếp. Nó đòi có bản yêu cầu từ trước và cây mã sạch, để mỗi commit là một điểm quay lại được. Câu trả lời lưng chừng khi duyệt không được tính là đồng ý.",
+   "chapter": "Khi dùng thật"
+  },
+  {
+   "title": "Bốn mức nghiêm trọng khi xem xét",
+   "section": "Từ kế hoạch đến phát hành",
+   "sources": [
+    "S6"
+   ],
+   "layout": "layers",
+   "tone": "light",
+   "bullets": [
+    "Critical: chặn gộp (bảo mật, mất dữ liệu, hỏng chức năng)",
+    "Không nhãn: bắt buộc sửa trước khi gộp",
+    "Optional hoặc Consider: nên cân nhắc, không bắt buộc",
+    "Nit và FYI: nhỏ, có thể bỏ qua"
+   ],
+   "notes": "Khi xem xét mã, mỗi nhận xét phải ghi rõ mức độ. Nhờ vậy người viết không coi mọi lời góp ý đều bắt buộc và không mất công vào chuyện hình thức. Skill cũng dặn xếp chuyện đúng sai và bảo mật lên trước, và chấp nhận kết quả không tìm thấy lỗi nào, đừng bịa ra lỗi.",
+   "chapter": "Khi dùng thật"
+  },
+  {
+   "title": "Một tính năng được mở dần thế nào",
+   "section": "Từ kế hoạch đến phát hành",
+   "sources": [
+    "S8"
+   ],
+   "layout": "timeline",
+   "tone": "dark",
+   "bullets": [
+    "Môi trường thử: chạy đủ test",
+    "Lên thật, cờ tắt: kiểm sức khỏe",
+    "Nội bộ: theo dõi 24 giờ",
+    "5% người dùng: so với mức nền",
+    "Tăng 25, 50, 100%: theo dõi một tuần"
+   ],
+   "notes": "Trình tự này giúp một tính năng mới chỉ ảnh hưởng ít người trước. Nếu số liệu xấu đi thì tắt cờ, không cần triển khai lại. Bảng ngưỡng trong skill nêu ví dụ: tỷ lệ lỗi hơn gấp đôi mức nền thì quay lui. Đây là quy trình cho sản phẩm có nhiều người dùng; dự án cá nhân nhỏ có thể không cần đủ các bậc.",
+   "chapter": "Khi dùng thật"
+  },
+  {
+   "title": "Bốn lúc /build auto dừng lại hỏi",
+   "section": "Từ kế hoạch đến phát hành",
+   "sources": [
+    "S10"
+   ],
+   "layout": "numbered-rows",
+   "tone": "light",
+   "bullets": [
+    "Test không qua hoặc build hỏng mà không rõ cách sửa",
+    "Spec mơ hồ hoặc cần quyết định chưa có trong spec",
+    "Việc đụng đăng nhập, quyền, thanh toán, dữ liệu, khóa bí mật",
+    "Việc không đảo ngược được, kể cả triển khai và xóa"
+   ],
+   "notes": "Đây là những điểm trợ lý không được tự đẩy qua. Sau khi bạn gỡ chỗ vướng, gõ lại lệnh thì nó làm tiếp từ việc đang dở. Với việc rủi ro cao, skill còn yêu cầu một lượt soi ngờ bằng ngữ cảnh mới rồi mới xin bạn đồng ý rõ ràng.",
+   "chapter": "Khi dùng thật"
+  },
+  {
+   "title": "Năm persona có thể gọi",
+   "section": "Persona và lệnh /ship",
+   "sources": [
+    "S1",
+    "S16"
+   ],
+   "layout": "card-grid",
+   "tone": "dark",
+   "bullets": [
+    "Duyệt mã: năm chiều như skill xem xét",
+    "Kiểm thử: chiến lược và khoảng trống test",
+    "Bảo mật: lỗ hổng và mô hình mối đe dọa",
+    "Web và tiếp cận: chạy qua /webperf và /a11y"
+   ],
+   "notes": "Persona là một trợ lý phụ đóng một vai, có ngữ cảnh riêng nên nhìn mã bằng mắt mới. Có năm vai: duyệt mã, kiểm thử, bảo mật, hiệu năng web và khả năng tiếp cận. Bạn gọi trực tiếp hoặc để lệnh gọi giúp. Nếu dự án đã có persona cùng tên của riêng bạn thì bản của bạn được ưu tiên.",
+   "chapter": "Khi dùng thật"
+  },
+  {
+   "title": "/ship: ba người soi, một quyết định",
+   "section": "Persona và lệnh /ship",
+   "sources": [
+    "S12"
+   ],
+   "layout": "flow",
+   "tone": "light",
+   "bullets": [
+    "Gọi ba persona cùng lúc",
+    "Mỗi người báo cáo riêng",
+    "Agent chính gộp và loại trùng",
+    "Ra GO hoặc NO-GO kèm đường lui"
+   ],
+   "notes": "Lệnh ship giao việc duyệt mã, bảo mật và kiểm thử cho ba trợ lý chạy song song, rồi trợ lý chính gộp báo cáo và kiểm thêm phần tiếp cận, hạ tầng, tài liệu. Phát hiện mức Critical thì mặc định là chưa phát hành. Kế hoạch quay lui là bắt buộc trước khi cho phép.",
+   "chapter": "Khi dùng thật"
+  },
+  {
+   "title": "Sàn tự kiểm của dự án",
+   "section": "Ai chấm điểm bộ skill",
+   "sources": [
+    "S20"
+   ],
+   "layout": "one-big-number",
+   "tone": "dark",
+   "bullets": [
+    "95%: tỷ lệ câu hỏi dẫn đúng skill đứng đầu mà CI đòi",
+    "Kiểm bằng từ vựng của mô tả, không kiểm chất lượng việc làm"
+   ],
+   "notes": "Mỗi lần đổi mã, hệ thống tự chạy bộ kiểm xem câu người dùng hay nói có đưa đúng skill lên đầu không, và đòi ít nhất chín mươi lăm phần trăm. Đây là phép đo gần đúng bằng từ vựng, không hiểu nghĩa. Nó bắt được mô tả thiếu từ hoặc quá rộng, nhưng không cho biết phần mềm làm ra có tốt hơn không.",
+   "chapter": "Khi dùng thật"
+  },
+  {
+   "title": "Ba tầng đánh giá",
+   "section": "Ai chấm điểm bộ skill",
+   "sources": [
+    "S20"
+   ],
+   "layout": "lookup-table",
+   "tone": "light",
+   "bullets": [
+    "Cấu trúc: Kiểm tệp, mục bắt buộc, liên kết; miễn phí, chạy trong CI",
+    "Gọi đúng skill: Câu nói thường dẫn đúng skill, mô tả không đè nhau; CI",
+    "Hành vi: Chạy agent thật rồi chấm; chạy khi cần vì tốn tiền"
+   ],
+   "notes": "Ba tầng từ rẻ đến đắt. Tầng một kiểm hình thức. Tầng hai kiểm việc chọn đúng skill. Tầng ba cho trợ lý làm thật rồi chấm theo danh sách kỳ vọng. Có đánh giá kèm trong kho là điểm ít dự án cùng loại làm, theo chính tài liệu so sánh của dự án.",
+   "chapter": "Khi dùng thật"
+  },
+  {
+   "title": "Quyền riêng tư và an toàn",
+   "section": "An toàn và quyền riêng tư",
+   "sources": [
+    "S13",
+    "S14",
+    "S15",
+    "S18",
+    "S21"
+   ],
+   "layout": "profile-card",
+   "tone": "dark",
+   "bullets": [],
+   "notes": "Phần cài qua plugin chủ yếu là văn bản. Các hook trong repo là tùy chọn, phải tự thêm. Hai rủi ro nên lưu ý: hook che mã sửa tạm tệp trên đĩa, và gắn công cụ trình duyệt vào Chrome đang dùng thì trợ lý thấy các phiên đã đăng nhập. Người viết đọc mã, chưa chạy.",
+   "facts": [
+    {
+     "label": "Plugin",
+     "text": "Khai báo skill và lệnh, không liệt kê hook (đọc tệp)"
+    },
+    {
+     "label": "Hook tùy chọn",
+     "text": "Nạp skill, che đoạn mã, lưu đệm tài liệu; tự thêm mới chạy"
+    },
+    {
+     "label": "Trình duyệt",
+     "text": "Dùng hồ sơ riêng; gắn Chrome thật thì agent thấy mọi cửa sổ"
+    },
+    {
+     "label": "Bạn quyết",
+     "text": "Đăng nhập, dữ liệu cá nhân, CORS: skill bảo phải hỏi trước"
+    }
+   ],
+   "chapter": "Khi dùng thật"
+  },
+  {
+   "title": "Bốn chỗ cần dè dặt",
+   "section": "Phản biện",
+   "sources": [
+    "S1",
+    "S2",
+    "S19",
+    "S20"
+   ],
+   "layout": "lookup-table",
+   "tone": "light",
+   "bullets": [
+    "Mọi skill có: README nói vậy; tệp điều phối không có ba mục",
+    "7 checklist: Thư mục references có 8 tệp",
+    "Tự kích hoạt: Chính đánh giá của dự án cho thấy không chắc",
+    "So sánh: Bảng so với hai bộ khác do dự án tự viết"
+   ],
+   "notes": "Bốn điểm này không làm bộ skill vô dụng, nhưng nhắc ta đọc lời tự giới thiệu với chút nghi ngờ. Hai điểm đầu là sai lệch nhỏ, kiểm được bằng cách đếm tệp. Điểm ba quan trọng hơn khi dùng thật: đừng cho rằng skill sẽ tự xuất hiện. Điểm bốn là chuyện ai viết bảng so sánh.",
+   "chapter": "Cân nhắc"
+  },
+  {
+   "title": "Số đo do dự án tự nêu",
+   "section": "Phản biện",
+   "sources": [
+    "S20"
+   ],
+   "layout": "explainer",
+   "tone": "dark",
+   "bullets": [
+    "Cái gì: 1/6 rồi 6/6, 0/12 rồi 12/12",
+    "Ở đâu: evals/README.md",
+    "Đừng hiểu nhầm: Đo việc gọi skill, không đo chất lượng sản phẩm"
+   ],
+   "notes": "Các con số cho thấy phần mô tả đầu tệp quyết định skill có được gọi hay không, và một bản cập nhật công cụ có thể làm kết quả đổi hẳn. Đó là lý do tác giả đề nghị ghi rõ phiên bản công cụ khi báo số liệu. Người viết không chạy lại các phép đo.",
+   "body": "Dự án ghi sau một lần cập nhật công cụ, câu dán lỗi chỉ gọi skill TDD **1 trên 6** lần; viết lại mô tả đưa lên 6 trên 6. Mô tả cũ của skill hiệu năng gọi **0 trên 12**, mô tả mới 12 trên 12 [S20].\n\nCác phép đo này cho biết skill có được gọi không, chưa cho biết phần mềm làm ra có tốt hơn không. Suy luận: đây là bằng chứng nội bộ, hãy tự thử trên việc của mình.",
+   "chapter": "Cân nhắc"
+  },
+  {
+   "title": "Điều cần nhớ",
+   "section": "Điều cần nhớ",
+   "sources": [
+    "S1",
+    "S4",
+    "S10",
+    "S20"
+   ],
+   "layout": "numbered-rows",
+   "tone": "light",
+   "bullets": [
+    "Đây là thư viện quy trình bằng chữ, không phải phần mềm chạy riêng",
+    "Sáu chặng: làm rõ, kế hoạch, viết, kiểm chứng, xem xét, phát hành",
+    "/build auto duyệt một lần nhưng vẫn dừng ở việc rủi ro",
+    "Việc quan trọng thì gọi lệnh, đừng chờ skill tự kích hoạt"
+   ],
+   "notes": "Bốn ý để nhớ sau khi đóng bài. Nếu chỉ thử một thứ, hãy thử lệnh spec trên một việc nhỏ và đọc kỹ bản yêu cầu nó viết ra. Cách đó cho bạn thấy ngay bộ skill đổi hành vi của trợ lý thế nào, trước khi quyết định đưa vào dự án thật.",
+   "chapter": "Cân nhắc"
+  },
+  {
+   "title": "Lưu ý",
+   "section": "Lưu ý",
+   "sources": [
+    "S24",
+    "S26"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "dark",
+   "bullets": [
+    "Đọc tệp, chưa chạy: bài giúp hiểu repo, không phải khuyến nghị cài đặt",
+    "Bản clone ở commit 702dac3, nhánh main, ngày 22/12/2026",
+    "Giấy phép MIT; số sao lấy ngày 24/12/2026 và đổi mỗi ngày"
+   ],
+   "notes": "Người viết không cài, không chạy hook, lệnh hay bài đánh giá nào. Mọi mô tả hành vi là suy ra từ tệp. Công cụ lập trình đổi phiên bản rất nhanh, nên nếu bạn cài hãy đọc hướng dẫn mới nhất của dự án.",
+   "chapter": "Cân nhắc"
+  },
+  {
+   "title": "Nguồn tham khảo (1/2)",
+   "section": "Nguồn tham khảo",
+   "sources": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S11",
+    "S12",
+    "S13"
+   ],
+   "layout": "references",
+   "tone": "dark",
+   "bullets": [
+    "S1: README.md",
+    "S2: using-agent-skills",
+    "S3: test-driven-development",
+    "S4: spec-driven-development",
+    "S5: planning-and-task-breakdown",
+    "S6: code-review-and-quality",
+    "S7: interview-me",
+    "S8: shipping-and-launch",
+    "S9: security-and-hardening",
+    "S10: build.md",
+    "S11: spec.md",
+    "S12: ship.md",
+    "S13: session-start.sh"
+   ],
+   "notes": "Danh sách nguồn đánh số từ S1 đến S26. Tất cả tệp lấy ở cùng một commit nên đường dẫn đầy đủ trong bản báo cáo mở đúng phiên bản đã đọc. Riêng số sao và fork lấy từ GitHub tại ngày ghi trên trang và sẽ khác đi theo thời gian.",
+   "chapter": "Nguồn tham khảo"
+  },
+  {
+   "title": "Nguồn tham khảo (2/2)",
+   "section": "Nguồn tham khảo",
+   "sources": [
+    "S14",
+    "S15",
+    "S16",
+    "S17",
+    "S18",
+    "S19",
+    "S20",
+    "S21",
+    "S22",
+    "S23",
+    "S24",
+    "S25",
+    "S26"
+   ],
+   "layout": "references",
+   "tone": "dark",
+   "bullets": [
+    "S14: sdd-cache-post.sh",
+    "S15: simplify-ignore.sh",
+    "S16: code-reviewer.md",
+    "S17: SDD-CACHE.md",
+    "S18: plugin.json",
+    "S19: comparison.md",
+    "S20: evals/README.md",
+    "S21: browser-testing",
+    "S22: getting-started.md",
+    "S23: adoption-guide.md",
+    "S24: LICENSE",
+    "S25: definition-of-done",
+    "S26: GitHub API"
+   ],
+   "notes": "Phần còn lại của danh sách nguồn, từ S14 đến S26. Mọi tệp lấy ở cùng một commit nên đường dẫn trong báo cáo mở đúng phiên bản người viết đã đọc. Riêng mục cuối là số liệu của GitHub tại ngày ghi trên trang, sẽ khác đi theo thời gian.",
+   "chapter": "Nguồn tham khảo"
+  }
+ ]
+}

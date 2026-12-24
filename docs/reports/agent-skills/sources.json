@@ -1,0 +1,191 @@
+{
+ "snapshot_date": "2026-12-24",
+ "repo": "https://github.com/addyosmani/agent-skills",
+ "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+ "branch": "main",
+ "commit_date": "2026-12-22",
+ "sources": [
+  {
+   "id": "S1",
+   "name": "addyosmani/agent-skills — README.md",
+   "url": "https://github.com/addyosmani/agent-skills/blob/HEAD/README.md",
+   "pinned_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/README.md",
+   "commit": "702dac3bb2282d8c88c003acb15070e21331cd08"
+  },
+  {
+   "id": "S2",
+   "name": "addyosmani/agent-skills — skills/using-agent-skills/SKILL.md",
+   "url": "https://github.com/addyosmani/agent-skills/blob/HEAD/skills/using-agent-skills/SKILL.md",
+   "pinned_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/using-agent-skills/SKILL.md",
+   "commit": "702dac3bb2282d8c88c003acb15070e21331cd08"
+  },
+  {
+   "id": "S3",
+   "name": "addyosmani/agent-skills — skills/test-driven-development/SKILL.md",
+   "url": "https://github.com/addyosmani/agent-skills/blob/HEAD/skills/test-driven-development/SKILL.md",
+   "pinned_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/test-driven-development/SKILL.md",
+   "commit": "702dac3bb2282d8c88c003acb15070e21331cd08"
+  },
+  {
+   "id": "S4",
+   "name": "addyosmani/agent-skills — skills/spec-driven-development/SKILL.md",
+   "url": "https://github.com/addyosmani/agent-skills/blob/HEAD/skills/spec-driven-development/SKILL.md",
+   "pinned_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/spec-driven-development/SKILL.md",
+   "commit": "702dac3bb2282d8c88c003acb15070e21331cd08"
+  },
+  {
+   "id": "S5",
+   "name": "addyosmani/agent-skills — skills/planning-and-task-breakdown/SKILL.md",
+   "url": "https://github.com/addyosmani/agent-skills/blob/HEAD/skills/planning-and-task-breakdown/SKILL.md",
+   "pinned_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/planning-and-task-breakdown/SKILL.md",
+   "commit": "702dac3bb2282d8c88c003acb15070e21331cd08"
+  },
+  {
+   "id": "S6",
+   "name": "addyosmani/agent-skills — skills/code-review-and-quality/SKILL.md",
+   "url": "https://github.com/addyosmani/agent-skills/blob/HEAD/skills/code-review-and-quality/SKILL.md",
+   "pinned_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/code-review-and-quality/SKILL.md",
+   "commit": "702dac3bb2282d8c88c003acb15070e21331cd08"
+  },
+  {
+   "id": "S7",
+   "name": "addyosmani/agent-skills — skills/interview-me/SKILL.md",
+   "url": "https://github.com/addyosmani/agent-skills/blob/HEAD/skills/interview-me/SKILL.md",
+   "pinned_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/interview-me/SKILL.md",
+   "commit": "702dac3bb2282d8c88c003acb15070e21331cd08"
+  },
+  {
+   "id": "S8",
+   "name": "addyosmani/agent-skills — skills/shipping-and-launch/SKILL.md",
+   "url": "https://github.com/addyosmani/agent-skills/blob/HEAD/skills/shipping-and-launch/SKILL.md",
+   "pinned_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/shipping-and-launch/SKILL.md",
+   "commit": "702dac3bb2282d8c88c003acb15070e21331cd08"
+  },
+  {
+   "id": "S9",
+   "name": "addyosmani/agent-skills — skills/security-and-hardening/SKILL.md",
+   "url": "https://github.com/addyosmani/agent-skills/blob/HEAD/skills/security-and-hardening/SKILL.md",
+   "pinned_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/security-and-hardening/SKILL.md",
+   "commit": "702dac3bb2282d8c88c003acb15070e21331cd08"
+  },
+  {
+   "id": "S10",
+   "name": "addyosmani/agent-skills — .claude/commands/build.md",
+   "url": "https://github.com/addyosmani/agent-skills/blob/HEAD/.claude/commands/build.md",
+   "pinned_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/.claude/commands/build.md",
+   "commit": "702dac3bb2282d8c88c003acb15070e21331cd08"
+  },
+  {
+   "id": "S11",
+   "name": "addyosmani/agent-skills — .claude/commands/spec.md",
+   "url": "https://github.com/addyosmani/agent-skills/blob/HEAD/.claude/commands/spec.md",
+   "pinned_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/.claude/commands/spec.md",
+   "commit": "702dac3bb2282d8c88c003acb15070e21331cd08"
+  },
+  {
+   "id": "S12",
+   "name": "addyosmani/agent-skills — .claude/commands/ship.md",
+   "url": "https://github.com/addyosmani/agent-skills/blob/HEAD/.claude/commands/ship.md",
+   "pinned_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/.claude/commands/ship.md",
+   "commit": "702dac3bb2282d8c88c003acb15070e21331cd08"
+  },
+  {
+   "id": "S13",
+   "name": "addyosmani/agent-skills — hooks/session-start.sh",
+   "url": "https://github.com/addyosmani/agent-skills/blob/HEAD/hooks/session-start.sh",
+   "pinned_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/hooks/session-start.sh",
+   "commit": "702dac3bb2282d8c88c003acb15070e21331cd08"
+  },
+  {
+   "id": "S14",
+   "name": "addyosmani/agent-skills — hooks/sdd-cache-post.sh",
+   "url": "https://github.com/addyosmani/agent-skills/blob/HEAD/hooks/sdd-cache-post.sh",
+   "pinned_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/hooks/sdd-cache-post.sh",
+   "commit": "702dac3bb2282d8c88c003acb15070e21331cd08"
+  },
+  {
+   "id": "S15",
+   "name": "addyosmani/agent-skills — hooks/simplify-ignore.sh",
+   "url": "https://github.com/addyosmani/agent-skills/blob/HEAD/hooks/simplify-ignore.sh",
+   "pinned_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/hooks/simplify-ignore.sh",
+   "commit": "702dac3bb2282d8c88c003acb15070e21331cd08"
+  },
+  {
+   "id": "S16",
+   "name": "addyosmani/agent-skills — agents/code-reviewer.md",
+   "url": "https://github.com/addyosmani/agent-skills/blob/HEAD/agents/code-reviewer.md",
+   "pinned_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/agents/code-reviewer.md",
+   "commit": "702dac3bb2282d8c88c003acb15070e21331cd08"
+  },
+  {
+   "id": "S17",
+   "name": "addyosmani/agent-skills — hooks/SDD-CACHE.md",
+   "url": "https://github.com/addyosmani/agent-skills/blob/HEAD/hooks/SDD-CACHE.md",
+   "pinned_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/hooks/SDD-CACHE.md",
+   "commit": "702dac3bb2282d8c88c003acb15070e21331cd08"
+  },
+  {
+   "id": "S18",
+   "name": "addyosmani/agent-skills — .claude-plugin/plugin.json",
+   "url": "https://github.com/addyosmani/agent-skills/blob/HEAD/.claude-plugin/plugin.json",
+   "pinned_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/.claude-plugin/plugin.json",
+   "commit": "702dac3bb2282d8c88c003acb15070e21331cd08"
+  },
+  {
+   "id": "S19",
+   "name": "addyosmani/agent-skills — docs/comparison.md",
+   "url": "https://github.com/addyosmani/agent-skills/blob/HEAD/docs/comparison.md",
+   "pinned_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/docs/comparison.md",
+   "commit": "702dac3bb2282d8c88c003acb15070e21331cd08"
+  },
+  {
+   "id": "S20",
+   "name": "addyosmani/agent-skills — evals/README.md",
+   "url": "https://github.com/addyosmani/agent-skills/blob/HEAD/evals/README.md",
+   "pinned_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/evals/README.md",
+   "commit": "702dac3bb2282d8c88c003acb15070e21331cd08"
+  },
+  {
+   "id": "S21",
+   "name": "addyosmani/agent-skills — skills/browser-testing-with-devtools/SKILL.md",
+   "url": "https://github.com/addyosmani/agent-skills/blob/HEAD/skills/browser-testing-with-devtools/SKILL.md",
+   "pinned_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/browser-testing-with-devtools/SKILL.md",
+   "commit": "702dac3bb2282d8c88c003acb15070e21331cd08"
+  },
+  {
+   "id": "S22",
+   "name": "addyosmani/agent-skills — docs/getting-started.md",
+   "url": "https://github.com/addyosmani/agent-skills/blob/HEAD/docs/getting-started.md",
+   "pinned_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/docs/getting-started.md",
+   "commit": "702dac3bb2282d8c88c003acb15070e21331cd08"
+  },
+  {
+   "id": "S23",
+   "name": "addyosmani/agent-skills — docs/adoption-guide.md",
+   "url": "https://github.com/addyosmani/agent-skills/blob/HEAD/docs/adoption-guide.md",
+   "pinned_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/docs/adoption-guide.md",
+   "commit": "702dac3bb2282d8c88c003acb15070e21331cd08"
+  },
+  {
+   "id": "S24",
+   "name": "addyosmani/agent-skills — LICENSE",
+   "url": "https://github.com/addyosmani/agent-skills/blob/HEAD/LICENSE",
+   "pinned_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/LICENSE",
+   "commit": "702dac3bb2282d8c88c003acb15070e21331cd08"
+  },
+  {
+   "id": "S25",
+   "name": "addyosmani/agent-skills — references/definition-of-done.md",
+   "url": "https://github.com/addyosmani/agent-skills/blob/HEAD/references/definition-of-done.md",
+   "pinned_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/references/definition-of-done.md",
+   "commit": "702dac3bb2282d8c88c003acb15070e21331cd08"
+  },
+  {
+   "id": "S26",
+   "name": "GitHub, siêu dữ liệu repo (API tìm kiếm), 24/12/2026",
+   "url": "https://github.com/addyosmani/agent-skills",
+   "pinned_url": null,
+   "commit": null
+  }
+ ]
+}
