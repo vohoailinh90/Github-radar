@@ -30,7 +30,7 @@
    "bullets": [
     "Mở Claude Code trong dự án nhỏ, không có dữ liệu nhạy cảm",
     "Gõ /plugin marketplace add KnowifyLab/Understand-Anything, rồi gửi riêng /plugin install understand-anything",
-    "Gõ /understand --language vi, đọc tệp loại trừ rồi mới xác nhận",
+    "Gõ /understand --language vi, đọc tệp loại trừ (thứ sẽ bỏ qua) rồi xác nhận",
     "Gõ /understand-dashboard để mở bản đồ"
    ],
    "notes": "Nên bắt đầu ở dự án nhỏ vì lần phân tích đầu tốn token. Tệp loại trừ quyết định phần nào không được đọc, nên dành một phút xem nó. Dấu hiệu chạy được là thư mục .ua có tệp đồ thị và trang web hiện các nút nối nhau. Người viết suy ra từ tệp, chưa chạy."
@@ -68,7 +68,7 @@
    "facts": [
     {
      "label": "Là gì",
-     "text": "Plugin phân tích mã, dựng đồ thị và bảng điều khiển"
+     "text": "Plugin dựng đồ thị (bản đồ tệp, hàm nối nhau) và bảng điều khiển"
     },
     {
      "label": "Phiên bản",
@@ -124,7 +124,7 @@
    "bullets": [
     "Trợ lý phụ: tối đa 5 chạy cùng lúc",
     "Mỗi lô: khoảng 20 đến 30 tệp",
-    "Loại điểm: 13 loại",
+    "Loại điểm (tệp, hàm, lớp…): 13 loại",
     "Loại quan hệ: 26 loại",
     "Xem lại toàn bộ: thêm --review"
    ],
@@ -198,7 +198,7 @@
     "Mở phiên: kiểm đồ thị đã cũ chưa",
     "Mở phiên: hỏi bản mới, tối đa mỗi ngày một lần",
     "Sau lệnh shell: xem có phải commit, merge không",
-    "Đã bật tự cập nhật: yêu cầu trợ lý làm, không hỏi"
+    "Nếu bật tự cập nhật: bảo trợ lý cập nhật luôn, không hỏi bạn"
    ],
    "notes": "Cài plugin là thêm mã chạy tự động. Phần đáng để ý là tự cập nhật: khi bạn bật nó, mỗi commit sẽ khiến trợ lý tự làm thêm một việc tốn token mà không hỏi. Kiểm tra bản mới không gửi dữ liệu dự án, tắt được bằng biến môi trường UA_NO_UPDATE_CHECK."
   },
@@ -222,7 +222,7 @@
    "body": "Tự cập nhật là một công tắc trong tệp cấu hình của dự án. Khi **bật** và đã có đồ thị, sau mỗi lệnh git commit, merge, cherry-pick hay rebase, hook chèn vào phiên một yêu cầu: trợ lý phải đọc hướng dẫn cập nhật và **làm luôn, không hỏi lại** [S7] [S10]. Việc đó dùng thêm **token**. Tắt bằng lệnh /understand --no-auto-update [S4]."
   },
   {
-   "title": "Ba cách chia sẻ",
+   "title": "Ba cách chia sẻ, một tuỳ chọn",
    "section": "Chia sẻ, đám mây và quyền riêng tư",
    "chapter": "Vận hành",
    "sources": [
@@ -271,7 +271,7 @@
    "bullets": [
     "README đưa lệnh curl tải install.sh rồi chạy ngay",
     "Script clone về ~/.understand-anything/repo và tạo liên kết",
-    "Cẩn thận hơn: tải về, đọc, rồi mới chạy",
+    "Người viết khuyên: tải về, đọc, rồi mới chạy",
     "Codex gọi $understand thay cho /understand"
    ],
    "notes": "Chạy thẳng script từ nhánh main là tin vào bản mới nhất tại đúng lúc đó. Đọc trước là thói quen rẻ. Gỡ bằng install.sh kèm tuỳ chọn uninstall và tên công cụ. Một số công cụ tự phát hiện plugin khi mở kho."
@@ -307,7 +307,7 @@
     "README cảnh báo tốn token nhưng không đưa con số",
     "Đồ thị đẹp không có nghĩa là hiểu đúng",
     "Đồ thị cũ dần, cập nhật lại tốn thêm",
-    "Tài liệu chạy sau mã: README ghi ít trợ lý hơn thư mục"
+    "Tài liệu chưa theo kịp: README kể ít trợ lý phụ hơn số tệp thực có"
    ],
    "notes": "Những điểm này không phủ định công cụ, chỉ cho thấy chỗ cần tự đo. Người viết đếm mười hai tệp trợ lý trong thư mục plugin, nhiều hơn bảng trong README. Cách xử lý chung là thử nhỏ, đo chi phí và đối chiếu với mã trước khi dựa vào."
   },

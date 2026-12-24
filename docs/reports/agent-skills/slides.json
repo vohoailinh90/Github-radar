@@ -46,7 +46,7 @@
    "tone": "light",
    "bullets": [
     "Agent Skills viết sẵn quy trình của kỹ sư lâu năm để agent lập trình làm theo, từ làm rõ yêu cầu đến phát hành",
-    "26 skill, 10 lệnh, 5 persona; đọc ở commit 702dac3 ngày 22/12/2026",
+    "26 skill (tệp hướng dẫn), 10 lệnh, 5 persona (vai); commit 702dac3, 22/12/2026",
     "Người viết đọc tệp, chưa chạy"
    ],
    "notes": "Mở bài bằng câu hỏi: Agent Skills là gì và dùng thế nào. Đây không phải một ứng dụng chạy riêng. Đó là một thư viện văn bản hướng dẫn mà trợ lý lập trình đọc khi cần: làm rõ yêu cầu, lập kế hoạch, viết từng lát nhỏ, kiểm thử, xem xét rồi mới phát hành. Người tạo là Addy Osmani cùng hai cộng tác viên. Người viết bài đọc tệp ở một commit ngày hai mươi hai tháng mười hai và chưa chạy gì.",
@@ -113,7 +113,7 @@
    "chapter": "Bắt đầu"
   },
   {
-   "title": "Sáu chặng thành năm việc chính",
+   "title": "Sáu chặng, gộp Viết với Kiểm chứng",
    "section": "Sáu chặng từ ý tưởng đến phát hành",
    "sources": [
     "S1",
@@ -240,7 +240,7 @@
    "layout": "lookup-table",
    "tone": "dark",
    "bullets": [
-    "Test sau: Sẽ không viết; test viết sau thường kiểm cách làm, không kiểm hành vi",
+    "Test sau: rồi sẽ chẳng viết; viết sau thường chỉ kiểm cách làm, không kiểm hành vi",
     "Việc đơn giản: Spec có thể hai dòng nhưng vẫn cần tiêu chí nghiệm thu",
     "Dọn sau: Sau này không đến; yêu cầu dọn trước khi gộp"
    ],
@@ -248,7 +248,7 @@
    "chapter": "Cách vận hành"
   },
   {
-   "title": "Anti-rationalization là gì",
+   "title": "Chặn cái cớ bỏ bước",
    "section": "Một skill được viết thế nào",
    "sources": [
     "S1",
@@ -277,7 +277,7 @@
    "bullets": [
     "/build: Làm một việc rồi dừng: đọc tiêu chí, test thất bại, viết mã, chạy cả bộ test, build, commit.",
     "/build auto: Tạo kế hoạch nếu thiếu, xin duyệt một lần, rồi làm hết; mỗi việc vẫn một test và một commit.",
-    "Tự động bỏ việc bấm giữa các việc, không bỏ kiểm chứng"
+    "Bản auto chỉ bớt lần bạn phải bấm tiếp, không bỏ kiểm chứng"
    ],
    "notes": "Hai cách chạy cùng một vòng làm việc. Bản thường dừng sau mỗi việc để bạn xem. Bản auto chỉ dừng một lần để duyệt kế hoạch, sau đó tự làm tiếp. Nó đòi có bản yêu cầu từ trước và cây mã sạch, để mỗi commit là một điểm quay lại được. Câu trả lời lưng chừng khi duyệt không được tính là đồng ý.",
    "chapter": "Khi dùng thật"
@@ -335,7 +335,7 @@
    "chapter": "Khi dùng thật"
   },
   {
-   "title": "Năm persona có thể gọi",
+   "title": "Năm persona (trợ lý phụ đóng vai)",
    "section": "Persona và lệnh /ship",
    "sources": [
     "S1",
@@ -347,7 +347,7 @@
     "Duyệt mã: năm chiều như skill xem xét",
     "Kiểm thử: chiến lược và khoảng trống test",
     "Bảo mật: lỗ hổng và mô hình mối đe dọa",
-    "Web và tiếp cận: chạy qua /webperf và /a11y"
+    "Web và tiếp cận: hai persona, qua /webperf và /a11y"
    ],
    "notes": "Persona là một trợ lý phụ đóng một vai, có ngữ cảnh riêng nên nhìn mã bằng mắt mới. Có năm vai: duyệt mã, kiểm thử, bảo mật, hiệu năng web và khả năng tiếp cận. Bạn gọi trực tiếp hoặc để lệnh gọi giúp. Nếu dự án đã có persona cùng tên của riêng bạn thì bản của bạn được ưu tiên.",
    "chapter": "Khi dùng thật"
@@ -446,7 +446,7 @@
    "layout": "lookup-table",
    "tone": "light",
    "bullets": [
-    "Mọi skill có: README nói vậy; tệp điều phối không có ba mục",
+    "“Skill nào cũng có ba mục”: README nói vậy, riêng tệp điều phối không có",
     "7 checklist: Thư mục references có 8 tệp",
     "Tự kích hoạt: Chính đánh giá của dự án cho thấy không chắc",
     "So sánh: Bảng so với hai bộ khác do dự án tự viết"
@@ -463,7 +463,7 @@
    "layout": "explainer",
    "tone": "dark",
    "bullets": [
-    "Cái gì: 1/6 rồi 6/6, 0/12 rồi 12/12",
+    "Gọi đúng skill sau khi sửa mô tả: 1/6 lên 6/6, 0/12 lên 12/12",
     "Ở đâu: evals/README.md",
     "Đừng hiểu nhầm: Đo việc gọi skill, không đo chất lượng sản phẩm"
    ],

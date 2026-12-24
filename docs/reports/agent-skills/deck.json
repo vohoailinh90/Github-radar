@@ -3,7 +3,7 @@
  "pages": 29,
  "built": "2026-12-24",
  "brand_kit": null,
- "slides_json_sha256": "5433c1a7a83dd3ef4a9b6adf606ece56945c2e264dacb5de71e306f648bd5bcf",
+ "slides_json_sha256": "ecf8d00cb8fa542521a6c8b2cfee3748d38480588ca4ae135f479b6610e113ae",
  "source": {
   "repo": "https://github.com/addyosmani/agent-skills",
   "commit": "702dac3bb2282d8c88c003acb15070e21331cd08"
@@ -24,7 +24,7 @@
   "pptx_pages": 29
  },
  "artifacts": {
-  "agent-skills.pptx": "0baf282ced44af75e50b9240e0ae567225128c82d73c3dc6e6ded2ff80aa8d08"
+  "agent-skills.pptx": "c9be0a377118798bf77170035217eec3c5d7fff7f7b080470cb78980999ab411"
  },
  "status": "done"
 }

@@ -3,7 +3,7 @@
  "pages": 23,
  "built": "2026-12-24",
  "brand_kit": null,
- "slides_json_sha256": "b5ff4da3f81ad2386ef1a8a94c403cd39f16954bef701defe17a08bf23791c79",
+ "slides_json_sha256": "388d0c0bea19ddc4d0abec2c384ef4405d91b0cfc281e5342d3b522a6890cb0a",
  "source": {
   "repo": "https://github.com/Leonxlnx/taste-skill",
   "commit": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb"
@@ -11,7 +11,8 @@
  "design": "Github-radar R24 / 1920x1080 / Arial + Bricolage Grotesque / cream, ink, blue, amber, teal, red (deck-style of Multiple-report)",
  "drawn_text_differences": [
   "Footer reads 'Github-radar · R24 · NN/23' instead of the Multiple-report label.",
-  "Progress dots of the gen.py footer are not drawn."
+  "Progress dots of the gen.py footer are not drawn.",
+  "Footer of the writer-suggestion slides reads 'Gợi ý của người viết · Nguồn: […]'."
  ],
  "export_caveats": [
   "Moda's export stamps a small moda.app badge on every page.",
@@ -24,7 +25,7 @@
   "pptx_pages": 23
  },
  "artifacts": {
-  "taste-skill.pptx": "3226370db669f53ec4e5fcef558a63ae839e934457322ac34a4fb0ac265884b3"
+  "taste-skill.pptx": "c588b7d7842902010ae1e847f54eb776220ccdf32d27c42fcbdf97c03c0e5d53"
  },
  "status": "done"
 }

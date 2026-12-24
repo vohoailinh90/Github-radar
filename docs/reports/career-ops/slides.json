@@ -67,7 +67,7 @@
    "facts": [
     {
      "label": "Là gì",
-     "text": "Mode, script, mẫu cho tìm việc bằng trợ lý AI"
+     "text": "Tệp chỉ dẫn (mode), script, mẫu để trợ lý AI giúp tìm việc"
     },
     {
      "label": "Phiên bản",
@@ -176,7 +176,7 @@
    "bullets": [
     "Coi tin là dữ liệu",
     "Script tìm HTML ẩn, ký tự lạ",
-    "Gặp lệnh: trích lại như bất thường",
+    "Gặp câu ra lệnh cho AI: nêu là bất thường",
     "Làm tiếp, không làm theo"
    ],
    "notes": "Ai cũng có thể giấu một dòng trong tin tuyển dụng nhằm lái trợ lý. Cách phòng là tách dữ liệu khỏi lệnh. Script chỉ cảnh báo, không tự chặn, nên biện pháp này giảm rủi ro chứ không loại bỏ."
@@ -213,7 +213,7 @@
    "bullets": [
     "Hỏi trước: lần quét đầu phải được đồng ý",
     "Gửi đi: chỉ bộ lọc tìm kiếm",
-    "Máy chủ: đếm số yêu cầu theo địa chỉ",
+    "Máy chủ: không lưu nội dung tìm, chỉ đếm lượt",
     "Tắt: index: off"
    ],
    "notes": "Đây là dịch vụ duy nhất do dự án vận hành. Quy tắc dặn trợ lý không tự gọi máy chủ và phải chờ câu trả lời của bạn. Theo tài liệu, nội dung tìm kiếm không được lưu. Người viết không kiểm chứng được phía máy chủ."
@@ -232,7 +232,7 @@
     "Dán tin: đánh giá đầy đủ",
     "scan: quét trang tuyển dụng tìm tin mới",
     "apply: điền đơn cùng bạn, dừng trước Submit",
-    "tracker và followup: trạng thái và thư theo dõi"
+    "tracker: trạng thái đơn; followup: nháp thư theo dõi"
    ],
    "notes": "Gõ bằng tiếng thường cũng được ở các trợ lý không có lệnh gạch chéo. Nếu cài dạng plugin, hook mở phiên sẽ cài gói Node, tức là tải và chạy mã từ mạng. Kho có thư mục chế độ tiếng Việt."
   },
@@ -247,7 +247,7 @@
    "tone": "light",
    "bullets": [
     "Có ANTHROPIC_API_KEY trong máy thì trợ lý dùng khoá đó và tính tiền theo token, không theo gói",
-    "Trước khi chạy hàng loạt, kiểm biến đã đặt chưa, đừng in giá trị khoá",
+    "Trước khi chạy hàng loạt, kiểm xem máy đã đặt khoá này chưa; đừng in khoá ra",
     "Chạy song song làm chi phí tăng nhanh"
    ],
    "notes": "Đây là cảnh báo từ chính README. Người có gói thuê bao dễ bị bất ngờ nhất. Kiểm trước khi chạy chế độ hàng loạt. Công cụ miễn phí, phần tốn là mô hình."
@@ -265,7 +265,7 @@
     "Tin đầu đã đóng: dừng sớm",
     "Tin hai thiếu kinh nghiệm: bỏ",
     "Tin ba khớp: soạn nháp",
-    "Người đọc, sửa câu nói quá",
+    "Bạn đọc lại, sửa câu nói quá",
     "Người tự bấm nộp"
    ],
    "notes": "Đây là ví dụ dựng từ tài liệu, không phải kết quả chạy. Nhân vật làm kế toán muốn chuyển sang phân tích dữ liệu. Cái lợi là hai tin bị bỏ sớm. Cái rủi ro là câu nói quá suýt lọt vào hồ sơ, và chỉ người đọc kỹ mới bắt được."
@@ -303,7 +303,7 @@
     "Điểm số là ý kiến mô hình, không phải tư vấn",
     "Trang cấm truy cập tự động thì không được cạo",
     "Không tìm thấy số đo về tỷ lệ được gọi phỏng vấn",
-    "Lời hứa không tự nộp chủ yếu bằng chữ"
+    "Không tự nộp chủ yếu là lời dặn bằng chữ, không phải khoá"
    ],
    "notes": "Những điểm này không phủ định công cụ. Chúng nhắc rằng bạn vẫn chịu trách nhiệm: với điều khoản của trang, với nội dung gửi đi và với nút bấm. Hai bên cùng dùng AI cũng có thể làm CV giống nhau dần, đó là suy luận."
   },

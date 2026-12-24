@@ -121,8 +121,8 @@
    "bullets": [
     "Sẵn dùng: Reddit và Hacker News",
     "Sẵn dùng: Polymarket và GitHub",
-    "Cần thêm: X, YouTube, TikTok, Instagram",
-    "Cần thêm: LinkedIn, Amazon qua treg, trả theo lượt"
+    "Cần khoá hay đồng ý: X, YouTube, TikTok, Instagram",
+    "Cần khoá hay đồng ý: LinkedIn, Amazon qua treg, trả theo lượt"
    ],
    "notes": "Tìm khắp nơi tuỳ vào những gì bạn bật. Bản chưa cấu hình chỉ thấy một phần. Một số nguồn cần khoá, công cụ cài thêm hay sự đồng ý của bạn."
   },
@@ -158,7 +158,7 @@
     "Wikidata: tên người hay công ty",
     "Nhà cung cấp mô hình: nếu máy có khoá",
     "treg: khi có khoá treg",
-    "Tệp riêng (corpus): chấm trên máy"
+    "Tệp riêng (corpus): chấm trên máy, không gửi đi"
    ],
    "notes": "Đây là phần nên đọc kỹ nhất. README nói gọn hơn, tài liệu bảo mật nói đầy đủ. Nếu không có khoá tìm web trả phí, công cụ dùng DuckDuckGo rồi Startpage."
   },
@@ -174,7 +174,7 @@
    "bullets": [
     "Khoá Gemini, OpenAI, xAI hay OpenRouter trong máy, kể cả đặt cho việc khác, khiến chủ đề và đoạn trích được gửi đi chấm điểm",
     "Muốn chấm tại máy: bỏ cả bốn loại khoá khỏi mọi nơi lưu",
-    "Mỗi lần chạy đều vậy"
+    "Còn khoá thì lần chạy nào cũng gửi"
    ],
    "notes": "Nhiều người đặt khoá trong shell cho công cụ khác rồi quên. Công cụ này tự tìm và dùng. Kiểm biến môi trường, tệp env, Keychain và pass nếu bạn muốn giữ việc chấm điểm tại máy."
   },
@@ -190,9 +190,9 @@
    "tone": "dark",
    "bullets": [
     "Mặc định: tắt, phải đồng ý",
-    "Chỉ đọc: cookie X và Truth Social",
+    "Chỉ lấy cookie của X và Truth Social",
     "Cách đọc: sao chép cả kho cookie ra tệp tạm",
-    "Reddit: câu hỏi riêng, có thể trái điều khoản"
+    "Reddit: hỏi riêng; tự động hoá tài khoản có thể trái điều khoản"
    ],
    "notes": "Giá trị cookie không bị ghi vào tệp cấu hình. Nhưng tự động hoá trên tài khoản đã đăng nhập có rủi ro cho chính tài khoản đó. Người viết khuyên trả lời Không trừ khi thật cần, đó là suy luận."
   },
@@ -261,7 +261,7 @@
     "Gõ tên công cụ cần xét",
     "Nhận ba lời phàn nàn có đường dẫn",
     "Mở từng đường dẫn",
-    "Một ý đã kiểm, hai ý hỏi lại"
+    "Một ý đã kiểm, hai ý cần hỏi nhà cung cấp"
    ],
    "notes": "Ví dụ dựng từ tài liệu, không phải kết quả chạy. Người quản lý nhóm muốn đổi công cụ ghi chú. Bản trả lời cho biết nên hỏi gì, còn việc mở nguồn mới cho biết ý nào đứng vững."
   },
@@ -330,7 +330,7 @@
    "bullets": [
     "Tổng hợp điều người ta nói, không chứng thực",
     "Chủ đề bạn gõ đi ra nhiều nơi",
-    "Khoá mô hình có sẵn cũng bị dùng",
+    "Khoá AI có sẵn trong máy cũng làm dữ liệu gửi đi",
     "Luôn mở vài nguồn gốc để kiểm"
    ],
    "notes": "Nếu chỉ mang theo một điều: dùng nó để biết nên đọc gì, rồi tự đọc. Trước khi chạy, nghĩ xem chủ đề có gửi ra ngoài được không."

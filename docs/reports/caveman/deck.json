@@ -3,7 +3,7 @@
  "pages": 22,
  "built": "2026-12-24",
  "brand_kit": null,
- "slides_json_sha256": "fa78ad4165e9e1f5da60cc715eeaf983d63a918b725b999ca4aef7f346c8e910",
+ "slides_json_sha256": "82e63face44c6f5c04cbbb35fabccb31e62f7a66de449484e194176fa4242f3d",
  "source": {
   "repo": "https://github.com/JuliusBrussee/caveman",
   "commit": "95227c7c981aa64e97c2398cb3d704e2612fe4b7"
@@ -11,7 +11,8 @@
  "design": "Github-radar R20 / 1920x1080 / Arial + Bricolage Grotesque / cream, ink, blue, amber, teal, red (deck-style of Multiple-report)",
  "drawn_text_differences": [
   "Footer reads 'Github-radar · R20 · NN/22' instead of the Multiple-report label.",
-  "Progress dots of the gen.py footer are not drawn."
+  "Progress dots of the gen.py footer are not drawn.",
+  "Footer of the writer-suggestion slides reads 'Gợi ý của người viết · Nguồn: […]'."
  ],
  "export_caveats": [
   "Moda's export stamps a small moda.app badge on every page.",
@@ -24,7 +25,7 @@
   "pptx_pages": 22
  },
  "artifacts": {
-  "caveman.pptx": "2c408e80e0d7e11da3eef2b49855ed1ed5bb24170cb4353a03d9be5b40499be2"
+  "caveman.pptx": "cc5f129eea191c867e878d90ec586a9fb838bc0a694b02dc51af109932ee54ff"
  },
  "status": "done"
 }

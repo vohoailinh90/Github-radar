@@ -3,7 +3,7 @@
  "pages": 22,
  "built": "2026-12-24",
  "brand_kit": null,
- "slides_json_sha256": "8aee2f65b99080addf598a49d28fef7f70d5214f147fc79723d95658c048e50d",
+ "slides_json_sha256": "a59aefa4dbfbaba67383cb5e77504dd51e41d06f1c0bf0cf2c25236125d2d974",
  "source": {
   "repo": "https://github.com/hugohe3/ppt-master",
   "commit": "d9bcead838752b231c214eb954a8a62cfcc00876"
@@ -11,7 +11,8 @@
  "design": "Github-radar R26 / 1920x1080 / Arial + Bricolage Grotesque / cream, ink, blue, amber, teal, red (deck-style of Multiple-report)",
  "drawn_text_differences": [
   "Footer reads 'Github-radar · R26 · NN/22' instead of the Multiple-report label.",
-  "Progress dots of the gen.py footer are not drawn."
+  "Progress dots of the gen.py footer are not drawn.",
+  "Footer of the writer-suggestion slides reads 'Gợi ý của người viết · Nguồn: […]'."
  ],
  "export_caveats": [
   "Moda's export stamps a small moda.app badge on every page.",
@@ -24,7 +25,7 @@
   "pptx_pages": 22
  },
  "artifacts": {
-  "ppt-master.pptx": "7590dabb7e932ff6e368d9231bb2dc847ce878c3798b542f36456f1c37596e78"
+  "ppt-master.pptx": "087fdb226857045162e5feb6ef3a033b003dce9775dbe9f7dead53faa2bc2c4d"
  },
  "status": "done"
 }

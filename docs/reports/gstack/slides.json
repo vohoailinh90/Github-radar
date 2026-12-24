@@ -104,7 +104,7 @@
     "/office-hours: phản biện ý tưởng",
     "/review: tìm lỗi trong thay đổi",
     "/qa: thử thật rồi sửa",
-    "/gstack-ship: kiểm rồi mở PR"
+    "/gstack-ship: kiểm rồi mở pull request (PR)"
    ],
    "notes": "README khuyên dừng ở bốn lệnh. Các gói khác bật thêm khi cần."
   },
@@ -136,10 +136,10 @@
    "layout": "two-column-comparison",
    "tone": "light",
    "bullets": [
-    "Opus 5.5: hội đồng bắt 71 trên 90",
+    "Opus 5.5: hội đồng review bắt 71/90 lỗi gài",
     "Opus 5.5: một câu nhắc bắt 38 trên 90",
     "GPT-6.2 Sol: 58 so với 46 trên 90",
-    "GPT-6.2 Sol: khoảng tin cậy chạm số không"
+    "GPT-6.2 Sol: chênh lệch chưa phân biệt được"
    ],
    "notes": "Cùng ba mươi PR của chính gstack được gài lỗi, mỗi cái ba lượt. Với mô hình thứ hai, chênh lệch chưa phân biệt được."
   },
@@ -161,7 +161,7 @@
    "body": "Mỗi lượt hội đồng review tốn **1,60 đô la**, so với **0,66** của một câu nhắc đơn giản trên cùng mô hình [S1]. Đổi lại bắt nhiều lỗi gài hơn. Nhưng lỗi được gài vào mã của **chính dự án**, nên không chắc giống lỗi của bạn, và người viết **chưa chạy lại** phép đo. Hãy coi đây là lý do để thử trên một thay đổi thật của bạn, không phải lời hứa về tỷ lệ bắt lỗi [S1]."
   },
   {
-   "title": "Ba câu hỏi trước khi đồng ý",
+   "title": "Ba câu hỏi và một lời nhắc",
    "section": "Đọc một phát hiện review ra sao",
    "chapter": "Cách làm",
    "sources": [
@@ -188,7 +188,7 @@
    "layout": "card-grid",
    "tone": "dark",
    "bullets": [
-    "Phát lại: 930 trên 948 lệnh phá hoại",
+    "Thử trên lệnh cũ: bắt 930/948 lệnh phá hoại",
     "Chặn nhầm hoặc hỏi: 0,39% lệnh vô hại",
     "Chạy không người: câu hỏi chỉ thành cảnh báo",
     "Phần lớn mẫu: bài quản trị máy"
@@ -207,7 +207,7 @@
    "layout": "lookup-table",
    "tone": "light",
    "bullets": [
-    "Hook: ghi vào settings.json của Claude",
+    "Hook (lệnh tự chạy): ghi vào settings.json",
     "Agent tự cài: nó chạy setup giúp bạn",
     "Khám: lệnh gstack-doctor",
     "Gỡ: dừng nếu còn việc git chưa lưu"
@@ -231,7 +231,7 @@
    "notes": "Bàn trước, đọc khác biệt của commit, biết cách quay lại. Đây là suy luận của người viết."
   },
   {
-   "title": "Ba đường dữ liệu",
+   "title": "Dữ liệu đi đâu",
    "section": "Dữ liệu đi đâu",
    "chapter": "Trên máy bạn",
    "sources": [
@@ -365,7 +365,7 @@
    "layout": "numbered-rows",
    "tone": "dark",
    "bullets": [
-    "Bốn lệnh đầu rồi dừng",
+    "Thử bốn lệnh đầu, rồi xem có hợp không",
     "Canh lệnh không phải hộp cát",
     "Đọc bộ cài trước khi chạy",
     "Chế độ nhóm phải bàn trước"

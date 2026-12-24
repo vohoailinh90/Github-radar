@@ -3,7 +3,7 @@
  "pages": 21,
  "built": "2026-12-24",
  "brand_kit": null,
- "slides_json_sha256": "2bc1295c83c0f44e11f93817e17152a6ba24e773cfd31e3fe674e510ff01af03",
+ "slides_json_sha256": "6c88615a5f7a8a82ae5e05c9325b93714e50aa0c92b39869c552264bb90c9d40",
  "source": {
   "repo": "https://github.com/KnowifyLab/Understand-Anything",
   "commit": "865ea118445ac0455f96ad2b2af037663e428c1b"
@@ -11,7 +11,8 @@
  "design": "Github-radar R15 / 1920x1080 / Arial + Bricolage Grotesque / cream, ink, blue, amber, teal, red (deck-style of Multiple-report)",
  "drawn_text_differences": [
   "Footer reads 'Github-radar · R15 · NN/21' instead of the Multiple-report label.",
-  "Progress dots of the gen.py footer are not drawn."
+  "Progress dots of the gen.py footer are not drawn.",
+  "Footer of the writer-suggestion slides reads 'Gợi ý của người viết · Nguồn: […]'."
  ],
  "export_caveats": [
   "Moda's export stamps a small moda.app badge on every page.",
@@ -24,7 +25,7 @@
   "pptx_pages": 21
  },
  "artifacts": {
-  "understand-anything.pptx": "a7178d2b2af2152fd3df85ad5cbf276d248ea6b9320b063a564b2f5a036ac1f7"
+  "understand-anything.pptx": "30c52dc5588100e49e4668a9880ecce388456806f15abc6fcac91d0ab84806cb"
  },
  "status": "done"
 }
