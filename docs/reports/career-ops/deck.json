@@ -3,7 +3,7 @@
  "pages": 21,
  "built": "2026-12-24",
  "brand_kit": null,
- "slides_json_sha256": "912aaaa7e25c3837bbd86aa364239c81f936fc3f13d8e053899b010847729a3d",
+ "slides_json_sha256": "858c1a81563be954199ddc57b6519dab2f084ea2301bf8201d6263ecb4419799",
  "source": {
   "repo": "https://github.com/career-ops-hq/career-ops",
   "commit": "bcb92e2156ef9a820cf9038e543296a8295fde06"
@@ -24,7 +24,7 @@
   "pptx_pages": 21
  },
  "artifacts": {
-  "career-ops.pptx": "de6178630e8521bf21211f4303ac26416eb9c713f66d2e93fc8ddb84b88479cc"
+  "career-ops.pptx": "00dbe60f6b52cb4c87a15a2a799bd45185739b329ca7d15c25c1e1ea09d31baf"
  },
  "status": "done"
 }

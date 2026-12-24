@@ -114,7 +114,7 @@ Còn có nhiều mode khác cho phỏng vấn, đàm phán và đọc hợp đ�
 
 ## Chi phí và tính bền
 
-Công cụ miễn phí cho người tìm việc; có nhà tài trợ mua hiển thị có ghi nhãn, README nói họ không can thiệp vào đánh giá [S1]. Phần tốn tiền là mô hình. README lưu ý: nếu máy bạn có biến `ANTHROPIC_API_KEY`, trợ lý dùng khoá đó và **tính tiền theo token** thay vì gói thuê bao [S1]. Kiểm bằng cách in biến đó ra trước khi chạy hàng loạt.
+Công cụ miễn phí cho người tìm việc; có nhà tài trợ mua hiển thị có ghi nhãn, README nói họ không can thiệp vào đánh giá [S1]. Phần tốn tiền là mô hình. README lưu ý: nếu máy bạn có biến `ANTHROPIC_API_KEY`, trợ lý dùng khoá đó và **tính tiền theo token** thay vì gói thuê bao [S1]. Trước khi chạy hàng loạt, chỉ cần kiểm xem biến đã đặt hay chưa, ví dụ trên bash: `[ -n "$ANTHROPIC_API_KEY" ] && echo "đã đặt"`. Đừng in giá trị khoá ra màn hình: khoá có thể bị lưu trong lịch sử terminal, lọt khi chia sẻ màn hình hay vào phiên của trợ lý.
 
 Chế độ xử lý hàng loạt chạy nhiều trợ lý song song, nên chi phí tăng nhanh [S1].
 

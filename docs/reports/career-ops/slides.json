@@ -247,7 +247,7 @@
    "tone": "light",
    "bullets": [
     "Có ANTHROPIC_API_KEY trong máy thì trợ lý dùng khoá đó và tính tiền theo token, không theo gói",
-    "In biến đó ra trước khi chạy hàng loạt",
+    "Trước khi chạy hàng loạt, kiểm biến đã đặt chưa, đừng in giá trị khoá",
     "Chạy song song làm chi phí tăng nhanh"
    ],
    "notes": "Đây là cảnh báo từ chính README. Người có gói thuê bao dễ bị bất ngờ nhất. Kiểm trước khi chạy chế độ hàng loạt. Công cụ miễn phí, phần tốn là mô hình."
