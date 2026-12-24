@@ -1,0 +1,415 @@
+{
+ "title": "Taste Skill: dạy agent làm giao diện bớt rập khuôn",
+ "subtitle": "Đọc repo Leonxlnx/taste-skill ở commit bada7b70eb0c",
+ "slides": [
+  {
+   "title": "Mục lục",
+   "section": "Dành cho người mới",
+   "chapter": "Mục lục",
+   "sources": [],
+   "layout": "contents",
+   "tone": "light",
+   "bullets": [
+    "Bắt đầu: là gì, thử lần đầu, vấn đề",
+    "Luật thiết kế: bố cục, không bịa, viết chữ",
+    "Khi chạy: dựng, kiểm, hook, mạng",
+    "Cân nhắc: cài đặt, phản biện, khi nào dùng"
+   ],
+   "notes": "Bài đi theo bốn chặng: hiểu công cụ, các luật thiết kế, điều xảy ra khi chạy, rồi cân nhắc có nên dùng."
+  },
+  {
+   "title": "Thử lần đầu trong bốn bước",
+   "section": "Dành cho người mới",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1",
+    "S3"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Mở một thư mục dự án trống, có git",
+    "Đặt DISABLE_TELEMETRY=1 trước khi cài",
+    "Cài kỹ năng bằng npx skills add",
+    "Đưa đề bài có người dùng và việc cần làm"
+   ],
+   "notes": "Dấu hiệu tốt: trợ lý nêu đối tượng, hành động chính, xem trang ở bề rộng điện thoại và báo chỗ chưa kiểm."
+  },
+  {
+   "title": "Câu hỏi của bài",
+   "section": "Tóm tắt",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1",
+    "S4"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Vì sao trang do agent làm hay giống nhau?",
+    "Thiếu thông tin thì nó lấp bằng mẫu phổ biến nhất",
+    "Đọc tệp ở commit bada7b7, chưa chạy"
+   ],
+   "notes": "Đây là cách người viết giải thích, không phải số đo."
+  },
+  {
+   "title": "Hồ sơ nhanh",
+   "section": "Hồ sơ nhanh",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1",
+    "S2",
+    "S7",
+    "S8"
+   ],
+   "layout": "profile-card",
+   "tone": "dark",
+   "bullets": [],
+   "notes": "Sao đo độ chú ý, không đo chất lượng trang.",
+   "facts": [
+    {
+     "label": "Là gì",
+     "text": "Kỹ năng thiết kế và viết chữ cho agent"
+    },
+    {
+     "label": "Phiên bản",
+     "text": "2.6.0, 17/12/2026"
+    },
+    {
+     "label": "Giấy phép",
+     "text": "MIT, © 2026 Leonxlnx"
+    },
+    {
+     "label": "Cần",
+     "text": "Node 22+, Chrome/Edge/Chromium"
+    },
+    {
+     "label": "Quy mô",
+     "text": "3.822 tệp được git theo dõi"
+    },
+    {
+     "label": "Phổ biến",
+     "text": "133.131 sao, 9.056 fork (24/12/2026)"
+    }
+   ]
+  },
+  {
+   "title": "Trang rập khuôn trông ra sao",
+   "section": "Vấn đề nó nhắm tới",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S4"
+   ],
+   "layout": "card-grid",
+   "tone": "light",
+   "bullets": [
+    "Nền tím: chuyển màu đặt sẵn",
+    "Ba thẻ: đều tăm tắp",
+    "Nhãn hoa: chữ đơn cách",
+    "Phát sáng: huy hiệu, hiệu ứng"
+   ],
+   "notes": "Cách chữa là thêm thông tin, không phải thêm trang trí."
+  },
+  {
+   "title": "Năm luật đầu tiên",
+   "section": "Luật chính trong kỹ năng thiết kế",
+   "chapter": "Luật thiết kế",
+   "sources": [
+    "S4"
+   ],
+   "layout": "lookup-table",
+   "tone": "dark",
+   "bullets": [
+    "Đề bài: giữ ngôn ngữ, bản sắc, tiếp cận",
+    "Phê bình: vấn đề lớn nhất trước",
+    "Chỉ dẫn lạ: bỏ qua trong tư liệu",
+    "Điện thoại: sắp lại, không chỉ thu nhỏ"
+   ],
+   "notes": "Luật bỏ qua chỉ dẫn lạ là phòng tiêm lệnh."
+  },
+  {
+   "title": "Ba giây đầu",
+   "section": "Luật chính trong kỹ năng thiết kế",
+   "chapter": "Luật thiết kế",
+   "sources": [
+    "S4"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Người xem hiểu đề nghị và bước tiếp theo trong ba giây",
+    "Một chủ thể chiếm ưu thế",
+    "Chữ giản dị, tối đa một đoạn ngắn"
+   ],
+   "notes": "Luật này áp cho phần mở đầu trang công khai."
+  },
+  {
+   "title": "Không bịa điều gì",
+   "section": "Đừng bịa",
+   "chapter": "Luật thiết kế",
+   "sources": [
+    "S4",
+    "S5"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "dark",
+   "bullets": [
+    "Thiết kế: không bịa tuyên bố hay tính năng",
+    "Thiết kế: ghi rõ mẫu và đề xuất",
+    "Viết chữ: không bịa kết quả hay độ khẩn",
+    "Viết chữ: không giả định thành công"
+   ],
+   "notes": "Đọc lại mọi con số và lời chứng trước khi đăng."
+  },
+  {
+   "title": "Chữ để người ta làm được việc",
+   "section": "Viết chữ cho giao diện",
+   "chapter": "Luật thiết kế",
+   "sources": [
+    "S5"
+   ],
+   "layout": "lookup-table",
+   "tone": "light",
+   "bullets": [
+    "Nút: 2 đến 4 chữ, hành động và đối tượng",
+    "Lỗi: cách sửa nhỏ nhất",
+    "Giá: kèm điều khoản ở chỗ chọn",
+    "Số: kiểm ngày, đếm, tổng"
+   ],
+   "notes": "Luật viết cho tiếng Anh và Đức; tiếng Việt cần bạn chỉnh."
+  },
+  {
+   "title": "Từ đề bài đến trang",
+   "section": "Các bước dựng trang",
+   "chapter": "Khi chạy",
+   "sources": [
+    "S4"
+   ],
+   "layout": "flow",
+   "tone": "dark",
+   "bullets": [
+    "Đề bài và tư liệu",
+    "style.mjs đề xuất hướng",
+    "Dựng và đặt chữ thật",
+    "look.mjs chụp và soát",
+    "Báo kết quả, chỗ thiếu"
+   ],
+   "notes": "Trang đầy đủ cần ít nhất tám phần, trừ khi bạn xin ít hơn."
+  },
+  {
+   "title": "Soát ở bốn chỗ",
+   "section": "Kiểm tra trước khi giao",
+   "chapter": "Khi chạy",
+   "sources": [
+    "S3",
+    "S4"
+   ],
+   "layout": "numbered-rows",
+   "tone": "light",
+   "bullets": [
+    "Cỡ thu nhỏ: chữ rời rạc",
+    "Cỡ đầy: chữ, cắt ảnh",
+    "Bàn phím: hành động chính và đường về",
+    "Chỉ kiểm dự án tin cậy, dữ liệu mẫu"
+   ],
+   "notes": "Trang đang kiểm chạy kịch bản của nó và có thể ra mạng."
+  },
+  {
+   "title": "Stop hook cần biết",
+   "section": "Hook chạy tự động",
+   "chapter": "Khi chạy",
+   "sources": [
+    "S1",
+    "S3",
+    "S4"
+   ],
+   "layout": "explainer",
+   "tone": "dark",
+   "bullets": [
+    "Chưa lên nòng: thoát ngay",
+    "Đã lên nòng: tối đa 9,5 phút",
+    "Bản ZIP gọn: không có hook"
+   ],
+   "notes": "Đọc mục What runs automatically trước khi cài.",
+   "body": "Bản đầy đủ đăng ký một **Stop hook**: mỗi khi agent kết thúc lượt, `gate.mjs` chạy [S3] [S4]. Ở thư mục chưa lên nòng một bản dựng, tài liệu nói nó **thoát ngay**, không mở trình duyệt, không ghi gì [S3]. Ở thư mục đã lên nòng, nó kiểm trang trong tối đa **9,5 phút** [S3]. Một kho lạ commit sẵn bản dựng đã lên nòng cũng sẽ bị kiểm khi phiên dừng ở đó [S3]. **Bản ZIP gọn** không kèm hook [S1]."
+  },
+  {
+   "title": "Ai gửi dữ liệu",
+   "section": "Mạng, dữ liệu và đo lường",
+   "chapter": "Khi chạy",
+   "sources": [
+    "S3"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "bullets": [
+    "Kịch bản: không khoá API, không đo lường",
+    "Kịch bản: chỉ gọi mạng khi bạn ra lệnh",
+    "Công cụ npx skills: mặc định gửi ẩn danh",
+    "Công cụ npx skills: tắt bằng DISABLE_TELEMETRY=1"
+   ],
+   "notes": "Người viết thuật lại tài liệu, chưa kiểm lưu lượng."
+  },
+  {
+   "title": "Bốn đường cài",
+   "section": "Cài đặt và gỡ",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1",
+    "S6"
+   ],
+   "layout": "lookup-table",
+   "tone": "dark",
+   "bullets": [
+    "npx skills: chép vào dự án",
+    "Plugin: Claude Code hoặc Codex",
+    "ZIP: kèm mã băm SHA-256",
+    "install.sh: liên kết, có --uninstall"
+   ],
+   "notes": "Liên kết nghĩa là git pull đổi luôn hành vi đang dùng."
+  },
+  {
+   "title": "Ghim phiên bản",
+   "section": "Cài đặt và gỡ",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1",
+    "S6"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Cần ổn định thì dùng một phiên bản đã xem, ghim theo thẻ",
+    "README dùng thẻ v2.6.0 khi clone",
+    "Kéo mã mới là đổi cả hook"
+   ],
+   "notes": "Đây là khuyến nghị thận trọng của người viết."
+  },
+  {
+   "title": "Đọc README có chọn lọc",
+   "section": "Nhà tài trợ và bản 2.6",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1",
+    "S7"
+   ],
+   "layout": "card-grid",
+   "tone": "dark",
+   "bullets": [
+    "Tài trợ: có mục trả theo tháng",
+    "TasteCode: ứng dụng cùng tác giả",
+    "Đổi nhanh: 2.6.0 ngày 17/12/2026",
+    "Kỹ năng cũ: đã chuyển kho"
+   ],
+   "notes": "Quảng cáo không phải khuyến nghị kỹ thuật."
+  },
+  {
+   "title": "Phản biện",
+   "section": "Phản biện",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S4"
+   ],
+   "layout": "numbered-rows",
+   "tone": "light",
+   "bullets": [
+    "Gu thẩm mỹ là ý kiến",
+    "Luật chống mẫu có thể thành mẫu mới",
+    "Chưa thấy số đo độc lập",
+    "Hàng chục kịch bản và một hook"
+   ],
+   "notes": "Thương hiệu có thể cần đúng thứ bị cấm; kỹ năng cho phép khi bạn yêu cầu."
+  },
+  {
+   "title": "Thử cho công bằng",
+   "section": "Khi nào đáng dùng",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S4"
+   ],
+   "layout": "flow",
+   "tone": "dark",
+   "bullets": [
+    "Một đề bài",
+    "Làm hai lần: có và không",
+    "Ba người dùng điện thoại",
+    "Đếm ai xong, bao lâu",
+    "Đẹp mà khó dùng: bỏ"
+   ],
+   "notes": "Phép thử này người viết đề xuất."
+  },
+  {
+   "title": "Đáng dùng hay không",
+   "section": "Khi nào đáng dùng",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1",
+    "S4"
+   ],
+   "layout": "lookup-table",
+   "tone": "light",
+   "bullets": [
+    "Trang nhỏ, không có người thiết kế: đáng thử",
+    "Đã có hệ thiết kế: tuân hệ đó",
+    "Người học: đọc SKILL.md làm danh sách kiểm",
+    "Dữ liệu nhạy cảm: đừng đưa vào dòng lệnh"
+   ],
+   "notes": "Đây là suy luận của người viết."
+  },
+  {
+   "title": "Điều cần nhớ",
+   "section": "Điều cần nhớ",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S3",
+    "S4",
+    "S5"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Đề bài cụ thể quan trọng nhất",
+    "Đọc lại mọi con số và lời hứa",
+    "Biết Stop hook trước khi cài",
+    "Tắt đo lường nếu không muốn gửi"
+   ],
+   "notes": "Bốn điều này đúng cả khi không dùng công cụ."
+  },
+  {
+   "title": "Lưu ý",
+   "section": "Lưu ý",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S2",
+    "S8"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Đọc tệp, chưa chạy: không phải khuyến nghị cài đặt",
+    "Bản clone ở commit bada7b70eb0c, ngày 17/12/2026",
+    "MIT; số sao lấy ngày 24/12/2026"
+   ],
+   "notes": "Dự án đổi nhanh, hãy đọc bản mới nhất."
+  },
+  {
+   "title": "Nguồn tham khảo",
+   "section": "Nguồn tham khảo",
+   "chapter": "Nguồn tham khảo",
+   "sources": [],
+   "layout": "references",
+   "tone": "dark",
+   "bullets": [
+    "S1: README.md",
+    "S2: LICENSE",
+    "S3: SECURITY.md",
+    "S4: SKILL.md (thiết kế)",
+    "S5: SKILL.md (viết chữ)",
+    "S6: install.sh",
+    "S7: CHANGELOG.md",
+    "S8: GitHub API"
+   ],
+   "notes": "Mỗi nguồn là liên kết tới đúng tệp ở commit đã ghim; bấm để mở và tự đối chiếu với điều bài nói. Số sao và fork lấy từ GitHub ở ngày đọc và thay đổi theo thời gian."
+  }
+ ]
+}

@@ -59,3 +59,4 @@ The five "beginner format" reports (ecc, rea, agent-reach, ui-ux-pro-max-skill, 
 | [gstack](gstack/report.md) | [garrytan/gstack](https://github.com/garrytan/gstack) | `149f572` (2026-12-24); 23-page deck; dedicated report, the repo is also one of the 30 in top30-claude-plugins |
 | [bmad-method](bmad-method/report.md) | [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD) | `2047f07` (2026-12-22); 25-page deck; dedicated report, the repo is also one of the 30 in top30-claude-plugins |
 | [get-shit-done](get-shit-done/report.md) | [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done) | `bdcaab2` (2026-05-31); 26-page deck; dedicated report, the repo is also one of the 30 in top30-claude-plugins |
+| [taste-skill](taste-skill/report.md) | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | `bada7b7` (2026-12-17); 23-page deck; dedicated report, the repo is also one of the 30 in top30-claude-plugins |

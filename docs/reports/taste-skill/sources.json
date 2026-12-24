@@ -1,0 +1,65 @@
+{
+ "snapshot_date": "2026-12-24",
+ "repo": "https://github.com/Leonxlnx/taste-skill",
+ "commit": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb",
+ "branch": "main",
+ "commit_date": "2026-12-17",
+ "sources": [
+  {
+   "id": "S1",
+   "name": "Leonxlnx/taste-skill — README.md",
+   "url": "https://github.com/Leonxlnx/taste-skill/blob/HEAD/README.md",
+   "pinned_url": "https://github.com/Leonxlnx/taste-skill/blob/bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb/README.md",
+   "commit": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb"
+  },
+  {
+   "id": "S2",
+   "name": "Leonxlnx/taste-skill — LICENSE",
+   "url": "https://github.com/Leonxlnx/taste-skill/blob/HEAD/LICENSE",
+   "pinned_url": "https://github.com/Leonxlnx/taste-skill/blob/bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb/LICENSE",
+   "commit": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb"
+  },
+  {
+   "id": "S3",
+   "name": "Leonxlnx/taste-skill — SECURITY.md",
+   "url": "https://github.com/Leonxlnx/taste-skill/blob/HEAD/SECURITY.md",
+   "pinned_url": "https://github.com/Leonxlnx/taste-skill/blob/bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb/SECURITY.md",
+   "commit": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb"
+  },
+  {
+   "id": "S4",
+   "name": "Leonxlnx/taste-skill — skills/taste-skill/SKILL.md",
+   "url": "https://github.com/Leonxlnx/taste-skill/blob/HEAD/skills/taste-skill/SKILL.md",
+   "pinned_url": "https://github.com/Leonxlnx/taste-skill/blob/bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb/skills/taste-skill/SKILL.md",
+   "commit": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb"
+  },
+  {
+   "id": "S5",
+   "name": "Leonxlnx/taste-skill — skills/taste-copywriting/SKILL.md",
+   "url": "https://github.com/Leonxlnx/taste-skill/blob/HEAD/skills/taste-copywriting/SKILL.md",
+   "pinned_url": "https://github.com/Leonxlnx/taste-skill/blob/bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb/skills/taste-copywriting/SKILL.md",
+   "commit": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb"
+  },
+  {
+   "id": "S6",
+   "name": "Leonxlnx/taste-skill — install.sh",
+   "url": "https://github.com/Leonxlnx/taste-skill/blob/HEAD/install.sh",
+   "pinned_url": "https://github.com/Leonxlnx/taste-skill/blob/bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb/install.sh",
+   "commit": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb"
+  },
+  {
+   "id": "S7",
+   "name": "Leonxlnx/taste-skill — CHANGELOG.md",
+   "url": "https://github.com/Leonxlnx/taste-skill/blob/HEAD/CHANGELOG.md",
+   "pinned_url": "https://github.com/Leonxlnx/taste-skill/blob/bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb/CHANGELOG.md",
+   "commit": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb"
+  },
+  {
+   "id": "S8",
+   "name": "Leonxlnx/taste-skill — GitHub API (133.131 sao, 9.056 fork, ngày 24/12/2026)",
+   "url": "https://github.com/Leonxlnx/taste-skill",
+   "pinned_url": "https://github.com/Leonxlnx/taste-skill",
+   "commit": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb"
+  }
+ ]
+}
