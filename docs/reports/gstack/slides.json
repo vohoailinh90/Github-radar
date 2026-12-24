@@ -1,0 +1,412 @@
+{
+ "title": "gstack: bộ lệnh đóng vai cho trợ lý viết mã",
+ "subtitle": "Đọc repo garrytan/gstack ở commit 149f57294bc0",
+ "slides": [
+  {
+   "title": "Mục lục",
+   "section": "Dành cho người mới",
+   "chapter": "Mục lục",
+   "sources": [],
+   "layout": "contents",
+   "tone": "light",
+   "bullets": [
+    "Bắt đầu: là gì, thử lần đầu, hồ sơ nhanh",
+    "Cách làm: bốn lệnh, vòng làm việc, số đo",
+    "Trên máy bạn: chặn lệnh, cài đặt, dữ liệu",
+    "Cân nhắc: thử an toàn, phản biện, khi nào dùng"
+   ],
+   "notes": "Bài đi theo bốn chặng. Làm quen trước, rồi cách làm việc và số đo. Phần ba là chuyện gì xảy ra trên máy bạn. Cuối cùng là thử an toàn và lúc nào đáng dùng."
+  },
+  {
+   "title": "Thử lần đầu trong bốn bước",
+   "section": "Dành cho người mới",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Cần Git và Bun, Windows thêm Node.js",
+    "Đọc setup trước rồi mới cài",
+    "Trên nhánh riêng, gõ /review",
+    "Kiểm lại bằng mắt và bằng test"
+   ],
+   "notes": "Người viết chưa chạy. Bước đọc trước khi cài là lời khuyên của người viết."
+  },
+  {
+   "title": "Câu hỏi của bài",
+   "section": "Tóm tắt",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Làm sao giao mã do agent viết mà vẫn tin được?",
+    "gstack trả lời bằng review, canh lệnh và bằng chứng trong PR",
+    "Đọc tệp ở commit 149f572, chưa chạy"
+   ],
+   "notes": "Mở bằng nỗi lo thường gặp: agent viết nhanh hơn mình đọc kịp."
+  },
+  {
+   "title": "Hồ sơ nhanh",
+   "section": "Hồ sơ nhanh",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1",
+    "S2",
+    "S7",
+    "S8"
+   ],
+   "layout": "profile-card",
+   "tone": "dark",
+   "bullets": [],
+   "notes": "Tác giả là chủ tịch kiêm CEO Y Combinator theo README. Sao chỉ nói độ phổ biến.",
+   "facts": [
+    {
+     "label": "Là gì",
+     "text": "Bộ kỹ năng cho trợ lý viết mã"
+    },
+    {
+     "label": "Phiên bản",
+     "text": "1.114.1.0"
+    },
+    {
+     "label": "Giấy phép",
+     "text": "MIT, © 2026 Garry Tan"
+    },
+    {
+     "label": "Yêu cầu",
+     "text": "Git, Bun; Node.js trên Windows"
+    },
+    {
+     "label": "Quy mô",
+     "text": "5.982 tệp được git theo dõi"
+    },
+    {
+     "label": "Phổ biến",
+     "text": "145.616 sao, 21.512 fork (24/12/2026)"
+    }
+   ]
+  },
+  {
+   "title": "Bốn lệnh đầu tiên",
+   "section": "Bốn lệnh để bắt đầu",
+   "chapter": "Cách làm",
+   "sources": [
+    "S1"
+   ],
+   "layout": "lookup-table",
+   "tone": "light",
+   "bullets": [
+    "/office-hours: phản biện ý tưởng",
+    "/review: tìm lỗi trong thay đổi",
+    "/qa: thử thật rồi sửa",
+    "/gstack-ship: kiểm rồi mở PR"
+   ],
+   "notes": "README khuyên dừng ở bốn lệnh. Các gói khác bật thêm khi cần."
+  },
+  {
+   "title": "Một vòng từ ý tưởng",
+   "section": "Một vòng làm việc trông thế nào",
+   "chapter": "Cách làm",
+   "sources": [
+    "S1"
+   ],
+   "layout": "flow",
+   "tone": "dark",
+   "bullets": [
+    "Phản biện ý tưởng",
+    "Kế hoạch, bạn duyệt",
+    "Agent viết mã",
+    "Review và qa",
+    "Mở PR kèm bằng chứng"
+   ],
+   "notes": "Ví dụ trong README là rút gọn để minh hoạ. Các điểm dừng là nơi bạn phải đọc thật."
+  },
+  {
+   "title": "Số đo trên hai mô hình",
+   "section": "Con số review và cách đọc",
+   "chapter": "Cách làm",
+   "sources": [
+    "S1"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "bullets": [
+    "Opus 5.5: hội đồng bắt 71 trên 90",
+    "Opus 5.5: một câu nhắc bắt 38 trên 90",
+    "GPT-6.2 Sol: 58 so với 46 trên 90",
+    "GPT-6.2 Sol: khoảng tin cậy chạm số không"
+   ],
+   "notes": "Cùng ba mươi PR của chính gstack được gài lỗi, mỗi cái ba lượt. Với mô hình thứ hai, chênh lệch chưa phân biệt được."
+  },
+  {
+   "title": "Đắt hơn bao nhiêu",
+   "section": "Con số review và cách đọc",
+   "chapter": "Cách làm",
+   "sources": [
+    "S1"
+   ],
+   "layout": "explainer",
+   "tone": "dark",
+   "bullets": [
+    "Tiền: 1,60 so với 0,66 đô",
+    "Khoảng 2,4 lần",
+    "Mã gài: của chính dự án"
+   ],
+   "notes": "Lợi ích phải bù được tiền. Đo trên việc của mình mới biết.",
+   "body": "Mỗi lượt hội đồng review tốn **1,60 đô la**, so với **0,66** của một câu nhắc đơn giản trên cùng mô hình [S1]. Đổi lại bắt nhiều lỗi gài hơn. Nhưng lỗi được gài vào mã của **chính dự án**, nên không chắc giống lỗi của bạn, và người viết **chưa chạy lại** phép đo. Hãy coi đây là lý do để thử trên một thay đổi thật của bạn, không phải lời hứa về tỷ lệ bắt lỗi [S1]."
+  },
+  {
+   "title": "Ba câu hỏi trước khi đồng ý",
+   "section": "Đọc một phát hiện review ra sao",
+   "chapter": "Cách làm",
+   "sources": [
+    "S1"
+   ],
+   "layout": "numbered-rows",
+   "tone": "light",
+   "bullets": [
+    "Lỗi xảy ra với đầu vào hay trạng thái nào?",
+    "Có tái hiện được bằng một bài test không?",
+    "Bản sửa đổi hành vi nào khác?",
+    "Không thấy lỗi không phải chứng nhận"
+   ],
+   "notes": "Đọc cả những bản tự sửa như mọi thay đổi khác. Đây là suy luận của người viết."
+  },
+  {
+   "title": "Canh lệnh, không phải hộp cát",
+   "section": "Lớp chặn lệnh phá hoại",
+   "chapter": "Trên máy bạn",
+   "sources": [
+    "S1",
+    "S4"
+   ],
+   "layout": "card-grid",
+   "tone": "dark",
+   "bullets": [
+    "Phát lại: 930 trên 948 lệnh phá hoại",
+    "Chặn nhầm hoặc hỏi: 0,39% lệnh vô hại",
+    "Chạy không người: câu hỏi chỉ thành cảnh báo",
+    "Phần lớn mẫu: bài quản trị máy"
+   ],
+   "notes": "Bật sẵn, tắt bằng cờ no-destructive-guard. Vẫn cần máy tách biệt, git và sao lưu."
+  },
+  {
+   "title": "Bộ cài làm gì",
+   "section": "Cài đặt: chuyện gì xảy ra trên máy bạn",
+   "chapter": "Trên máy bạn",
+   "sources": [
+    "S1",
+    "S4",
+    "S6"
+   ],
+   "layout": "lookup-table",
+   "tone": "light",
+   "bullets": [
+    "Hook: ghi vào settings.json của Claude",
+    "Agent tự cài: nó chạy setup giúp bạn",
+    "Khám: lệnh gstack-doctor",
+    "Gỡ: dừng nếu còn việc git chưa lưu"
+   ],
+   "notes": "Hook chạy trên máy bạn mỗi phiên. Coi nó là phần mềm đã cài."
+  },
+  {
+   "title": "Chế độ nhóm là quyết định chung",
+   "section": "Chế độ nhóm: ảnh hưởng tới đồng đội",
+   "chapter": "Trên máy bạn",
+   "sources": [
+    "S4"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "dark",
+   "bullets": [
+    "Bật chế độ nhóm là commit vào dự án và áp cho cả đội",
+    "Mức required chặn kỹ năng khi thiếu gstack",
+    "Mỗi phiên tự kiểm cập nhật"
+   ],
+   "notes": "Bàn trước, đọc khác biệt của commit, biết cách quay lại. Đây là suy luận của người viết."
+  },
+  {
+   "title": "Ba đường dữ liệu",
+   "section": "Dữ liệu đi đâu",
+   "chapter": "Trên máy bạn",
+   "sources": [
+    "S1",
+    "S3"
+   ],
+   "layout": "lookup-table",
+   "tone": "light",
+   "bullets": [
+    "Thống kê: tắt trừ khi bạn chọn bật",
+    "Kiểm cập nhật: bật sẵn",
+    "Mô hình thứ hai: gửi mã, bật sẵn",
+    "Bản cũ: từng gửi đoạn thông báo lỗi"
+   ],
+   "notes": "Với mã công ty, kiểm tra chính sách trước khi để review mô hình thứ hai chạy."
+  },
+  {
+   "title": "Chỗ tốn token",
+   "section": "Token, tiền và ngữ cảnh",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1"
+   ],
+   "layout": "card-grid",
+   "tone": "dark",
+   "bullets": [
+    "Mỗi kỹ năng: chiếm chỗ từ đầu phiên",
+    "Bộ mặc định: khoảng 1.819 token",
+    "Review nhiều vai: phần tốn tiền chính",
+    "Cài ít trước: thêm khi thấy thiếu"
+   ],
+   "notes": "Đếm cả các bộ khác đã cài. Ngữ cảnh đầy sớm thì trợ lý quên chi tiết bạn dặn."
+  },
+  {
+   "title": "Thử an toàn trong một buổi",
+   "section": "Một buổi thử an toàn",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1"
+   ],
+   "layout": "flow",
+   "tone": "light",
+   "bullets": [
+    "Nhánh bỏ được",
+    "Đọc setup và hook",
+    "Cài bộ mặc định",
+    "Gài hai lỗi rồi review",
+    "So với câu nhắc đơn giản"
+   ],
+   "notes": "Ghi cả tiền lẫn thời gian. Không hơn rõ thì gỡ."
+  },
+  {
+   "title": "Đóng vai là chỉ dẫn viết sẵn",
+   "section": "Đóng vai có giúp gì",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Một lệnh là một tệp chỉ dẫn dài",
+    "Lợi ích đến từ quy trình lặp lại được",
+    "Đọc tệp kỹ năng trước khi tin",
+    "Bỏ kỹ năng không dùng"
+   ],
+   "notes": "Trợ lý không thành người khác. Mỗi kỹ năng cũng chiếm chỗ trong ngữ cảnh."
+  },
+  {
+   "title": "Đặt cạnh bộ khác",
+   "section": "Với Superpowers và BMAD thì khác gì",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1"
+   ],
+   "layout": "lookup-table",
+   "tone": "light",
+   "bullets": [
+    "gstack: vai cụ thể, trình duyệt, số đo",
+    "Superpowers: có báo cáo riêng trong repo",
+    "Đừng chồng nhiều quy trình cùng lúc",
+    "Bài này không so hiệu quả"
+   ],
+   "notes": "Hai bộ quy trình dễ đưa chỉ dẫn mâu thuẫn."
+  },
+  {
+   "title": "Phản biện",
+   "section": "Phản biện",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1",
+    "S4",
+    "S5"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Số do tác giả đo, trên mã nhà",
+    "Thay đổi nhanh, gần sáu nghìn tệp",
+    "Tự cập nhật ở chế độ nhóm",
+    "Đắt hơn mỗi lượt review"
+   ],
+   "notes": "Sửa bảo mật chỉ ở bản mới nên bạn phải cập nhật."
+  },
+  {
+   "title": "Đáng dùng hay không",
+   "section": "Khi nào đáng dùng",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1"
+   ],
+   "layout": "card-grid",
+   "tone": "light",
+   "bullets": [
+    "Đáng thử: gộp mã agent, có test",
+    "Ít đáng: dự án rất nhỏ",
+    "Ít đáng: không được gửi mã ra ngoài",
+    "Người mới: đọc từng phát hiện"
+   ],
+   "notes": "Người mới học nên để công cụ chỉ ra lỗi rồi tự sửa một phần."
+  },
+  {
+   "title": "Điều cần nhớ",
+   "section": "Điều cần nhớ",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1",
+    "S3",
+    "S4"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Bốn lệnh đầu rồi dừng",
+    "Canh lệnh không phải hộp cát",
+    "Đọc bộ cài trước khi chạy",
+    "Chế độ nhóm phải bàn trước"
+   ],
+   "notes": "Nếu chỉ mang theo một điều: bạn vẫn là người duyệt."
+  },
+  {
+   "title": "Lưu ý",
+   "section": "Lưu ý",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S2",
+    "S8"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Đọc tệp, chưa chạy, chưa đo: không phải khuyến nghị cài đặt",
+    "Bản clone ở commit 149f57294bc0, ngày 24/12/2026",
+    "MIT; số sao lấy ngày 24/12/2026"
+   ],
+   "notes": "Kho đổi rất nhanh, kiểm lại lệnh trước khi làm theo."
+  },
+  {
+   "title": "Nguồn tham khảo",
+   "section": "Nguồn tham khảo",
+   "chapter": "Nguồn tham khảo",
+   "sources": [],
+   "layout": "references",
+   "tone": "dark",
+   "bullets": [
+    "S1: README.md",
+    "S2: LICENSE",
+    "S3: privacy.md",
+    "S4: install.md",
+    "S5: SECURITY.md",
+    "S6: uninstall.md",
+    "S7: VERSION",
+    "S8: GitHub API"
+   ],
+   "notes": "Mỗi nguồn là liên kết tới đúng tệp ở commit đã ghim; bấm để mở và tự đối chiếu với điều bài nói. Số sao và fork lấy từ GitHub ở ngày đọc và thay đổi theo thời gian."
+  }
+ ]
+}

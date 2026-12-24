@@ -1,0 +1,93 @@
+{
+ "snapshot_date": "2026-12-24",
+ "repo": "https://github.com/gsd-build/get-shit-done",
+ "commit": "bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815",
+ "branch": "main",
+ "commit_date": "2026-05-31",
+ "sources": [
+  {
+   "id": "S1",
+   "name": "gsd-build/get-shit-done — README.md",
+   "url": "https://github.com/gsd-build/get-shit-done/blob/HEAD/README.md",
+   "pinned_url": "https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/README.md",
+   "commit": "bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815"
+  },
+  {
+   "id": "S2",
+   "name": "gsd-build/get-shit-done — LICENSE",
+   "url": "https://github.com/gsd-build/get-shit-done/blob/HEAD/LICENSE",
+   "pinned_url": "https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/LICENSE",
+   "commit": "bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815"
+  },
+  {
+   "id": "S3",
+   "name": "gsd-build/get-shit-done — docs/USER-GUIDE.md",
+   "url": "https://github.com/gsd-build/get-shit-done/blob/HEAD/docs/USER-GUIDE.md",
+   "pinned_url": "https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/docs/USER-GUIDE.md",
+   "commit": "bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815"
+  },
+  {
+   "id": "S4",
+   "name": "gsd-build/get-shit-done — docs/ARCHITECTURE.md",
+   "url": "https://github.com/gsd-build/get-shit-done/blob/HEAD/docs/ARCHITECTURE.md",
+   "pinned_url": "https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/docs/ARCHITECTURE.md",
+   "commit": "bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815"
+  },
+  {
+   "id": "S5",
+   "name": "gsd-build/get-shit-done — hooks/gsd-prompt-guard.js",
+   "url": "https://github.com/gsd-build/get-shit-done/blob/HEAD/hooks/gsd-prompt-guard.js",
+   "pinned_url": "https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/hooks/gsd-prompt-guard.js",
+   "commit": "bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815"
+  },
+  {
+   "id": "S6",
+   "name": "gsd-build/get-shit-done — hooks/gsd-check-update-worker.js",
+   "url": "https://github.com/gsd-build/get-shit-done/blob/HEAD/hooks/gsd-check-update-worker.js",
+   "pinned_url": "https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/hooks/gsd-check-update-worker.js",
+   "commit": "bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815"
+  },
+  {
+   "id": "S7",
+   "name": "gsd-build/get-shit-done — package.json",
+   "url": "https://github.com/gsd-build/get-shit-done/blob/HEAD/package.json",
+   "pinned_url": "https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/package.json",
+   "commit": "bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815"
+  },
+  {
+   "id": "S8",
+   "name": "gsd-build/get-shit-done — README.pt-BR.md",
+   "url": "https://github.com/gsd-build/get-shit-done/blob/HEAD/README.pt-BR.md",
+   "pinned_url": "https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/README.pt-BR.md",
+   "commit": "bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815"
+  },
+  {
+   "id": "S9",
+   "name": "gsd-build/get-shit-done — GitHub API (64.005 sao, 5.442 fork, kho đã lưu trữ, ngày 24/12/2026)",
+   "url": "https://github.com/gsd-build/get-shit-done",
+   "pinned_url": "https://github.com/gsd-build/get-shit-done",
+   "commit": "bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815"
+  },
+  {
+   "id": "S10",
+   "name": "gsd-build/get-shit-done — CHANGELOG.md",
+   "url": "https://github.com/gsd-build/get-shit-done/blob/HEAD/CHANGELOG.md",
+   "pinned_url": "https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/CHANGELOG.md",
+   "commit": "bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815"
+  },
+  {
+   "id": "S11",
+   "name": "gsd-build/get-shit-done — SECURITY.md",
+   "url": "https://github.com/gsd-build/get-shit-done/blob/HEAD/SECURITY.md",
+   "pinned_url": "https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/SECURITY.md",
+   "commit": "bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815"
+  },
+  {
+   "id": "S12",
+   "name": "gsd-build/get-shit-done — hooks/gsd-read-injection-scanner.js",
+   "url": "https://github.com/gsd-build/get-shit-done/blob/HEAD/hooks/gsd-read-injection-scanner.js",
+   "pinned_url": "https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/hooks/gsd-read-injection-scanner.js",
+   "commit": "bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815"
+  }
+ ]
+}

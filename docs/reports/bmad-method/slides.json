@@ -1,0 +1,450 @@
+{
+ "title": "BMad Method: quy trình agile cho agent viết mã",
+ "subtitle": "Đọc repo bmad-code-org/BMAD-METHOD ở commit 2047f07bc848",
+ "slides": [
+  {
+   "title": "Mục lục",
+   "section": "Dành cho người mới",
+   "chapter": "Mục lục",
+   "sources": [],
+   "layout": "contents",
+   "tone": "light",
+   "bullets": [
+    "Bắt đầu: là gì, thử lần đầu, hồ sơ nhanh",
+    "Phương pháp: bốn hoạt động, vai, phiếu việc",
+    "Khi chạy: review, không người canh, cài đặt",
+    "Cân nhắc: thử, phản biện, khi nào dùng"
+   ],
+   "notes": "Bài đi theo bốn chặng. Làm quen trước, rồi bốn hoạt động và cách tổ chức. Phần ba là lúc chạy thật: review, không người canh và cài đặt. Cuối cùng là cân nhắc."
+  },
+  {
+   "title": "Thử lần đầu trong bốn bước",
+   "section": "Dành cho người mới",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1",
+    "S8"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Cần uv, Node.js 22+ và Git",
+    "Trong dự án thử, chạy npx bmad-method",
+    "Bảo agent bmad chạy bmad setup",
+    "Giao một thay đổi nhỏ cho bmad-agent-dev"
+   ],
+   "notes": "Người viết chưa chạy. Hãy thử trên dự án bỏ được."
+  },
+  {
+   "title": "Câu hỏi của bài",
+   "section": "Tóm tắt",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1",
+    "S6"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Làm sao để giả định của agent lộ ra trước khi thành mã?",
+    "Tách bốn hoạt động và ghi quyết định vào một nơi",
+    "Đọc tệp ở commit 2047f07, chưa chạy"
+   ],
+   "notes": "Trợ lý viết mã giỏi nhưng hay tự đoán. Phương pháp này đối phó với chuyện đó."
+  },
+  {
+   "title": "Hồ sơ nhanh",
+   "section": "Hồ sơ nhanh",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1",
+    "S2",
+    "S5",
+    "S8",
+    "S9"
+   ],
+   "layout": "profile-card",
+   "tone": "dark",
+   "bullets": [],
+   "notes": "Tên BMad là nhãn hiệu, không nằm trong MIT. Số sao đọc ngày hai mươi bốn tháng mười hai.",
+   "facts": [
+    {
+     "label": "Là gì",
+     "text": "Phương pháp và kỹ năng làm phần mềm với agent"
+    },
+    {
+     "label": "Phiên bản",
+     "text": "7.3.0, 22/12/2026"
+    },
+    {
+     "label": "Giấy phép",
+     "text": "MIT, © 2025 BMad Code, LLC"
+    },
+    {
+     "label": "Cần",
+     "text": "uv, Node.js 22+, Git"
+    },
+    {
+     "label": "Quy mô",
+     "text": "1.303 tệp được git theo dõi"
+    },
+    {
+     "label": "Phổ biến",
+     "text": "57.290 sao, 6.298 fork (24/12/2026)"
+    }
+   ]
+  },
+  {
+   "title": "Bốn hoạt động",
+   "section": "Bốn hoạt động",
+   "chapter": "Phương pháp",
+   "sources": [
+    "S6"
+   ],
+   "layout": "lookup-table",
+   "tone": "light",
+   "bullets": [
+    "Làm rõ: vì sao làm, có đáng không",
+    "Lập kế hoạch: làm gì, theo thứ tự nào",
+    "Xây và kiểm: có chạy đúng ý không",
+    "Học và chỉnh: nên đổi gì"
+   ],
+   "notes": "Không phải dây chuyền bắt buộc. Sửa nhỏ vào thẳng bước xây."
+  },
+  {
+   "title": "Vì sao trợ lý quên lý do",
+   "section": "Vì sao ngữ cảnh mất giữa các phiên",
+   "chapter": "Phương pháp",
+   "sources": [
+    "S6"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Phiên mới không nhớ cuộc trò chuyện cũ",
+    "Tóm gọn giữ kết luận, bỏ lý do",
+    "Ghi quyết định vào tệp trong dự án",
+    "Tệp sai tệ hơn không có tệp"
+   ],
+   "notes": "Đây là kiến thức nền. Một tệp quyết định ngắn đáng làm kể cả khi không dùng BMad."
+  },
+  {
+   "title": "Một cửa, nhiều vai",
+   "section": "Các vai và phiếu việc",
+   "chapter": "Phương pháp",
+   "sources": [
+    "S1",
+    "S6"
+   ],
+   "layout": "card-grid",
+   "tone": "light",
+   "bullets": [
+    "bmad: hỏi nên chạy gì tiếp",
+    "Mary, John: phân tích và sản phẩm",
+    "Sofia, Sally, Winston: phiếu, giao diện, kiến trúc",
+    "Amelia: viết và kiểm mã"
+   ],
+   "notes": "Người mới chỉ cần nhớ cửa bmad. Vai là tệp chỉ dẫn, không phải người thật."
+  },
+  {
+   "title": "Epic khác story",
+   "section": "Các vai và phiếu việc",
+   "chapter": "Phương pháp",
+   "sources": [
+    "S6"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "dark",
+   "bullets": [
+    "Epic: một năng lực người dùng thấy được",
+    "Epic: gồm một hay vài story",
+    "Story: một hành vi trọn vẹn",
+    "Story: kiểm được từ đầu đến cuối"
+   ],
+   "notes": "Phiếu trong ticket tree đóng vai đặc tả chung cho mọi phiên, theo suy luận của người viết."
+  },
+  {
+   "title": "Một yêu cầu mơ hồ đi qua",
+   "section": "Ví dụ: từ một yêu cầu mơ hồ",
+   "chapter": "Phương pháp",
+   "sources": [
+    "S6"
+   ],
+   "layout": "flow",
+   "tone": "light",
+   "bullets": [
+    "Câu nói mơ hồ",
+    "Làm rõ ai, dữ liệu, lỗi",
+    "Chia thành story",
+    "Xây và kiểm từng cái",
+    "Quyết định nằm trong phiếu"
+   ],
+   "notes": "Ví dụ nhập dữ liệu là người viết dựng ra. Công viết tài liệu chỉ đáng khi việc đủ lớn."
+  },
+  {
+   "title": "Bốn điều soi trong phiếu",
+   "section": "Đọc một phiếu story",
+   "chapter": "Khi chạy",
+   "sources": [
+    "S7"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Người dùng làm gì và thấy gì?",
+    "Điều gì không được đổi?",
+    "Kiểm bằng cách nào cụ thể?",
+    "Còn câu hỏi mở nào?"
+   ],
+   "notes": "Phiếu mơ hồ thì review bao nhiêu lượt cũng chỉ kiểm được sự khớp với một đặc tả mơ hồ."
+  },
+  {
+   "title": "Bốn mức review",
+   "section": "Mức độ review",
+   "chapter": "Khi chạy",
+   "sources": [
+    "S5"
+   ],
+   "layout": "lookup-table",
+   "tone": "light",
+   "bullets": [
+    "low: mã và phụ thuộc trực tiếp",
+    "medium: người review mới, mặc định",
+    "high: bốn lượt, sửa, quét lại",
+    "none: bỏ review tích hợp, vẫn chạy kiểm tra"
+   ],
+   "notes": "Chọn theo rủi ro. Đổi chữ trên nút không cần bốn lượt."
+  },
+  {
+   "title": "Số đo nên đọc thế nào",
+   "section": "Mức độ review",
+   "chapter": "Khi chạy",
+   "sources": [
+    "S5"
+   ],
+   "layout": "explainer",
+   "tone": "dark",
+   "bullets": [
+    "75 kiểm tra hành vi: đạt hết",
+    "Một mô hình: phạm vi của phép so",
+    "Chưa xem dữ liệu gốc"
+   ],
+   "notes": "Số dự án tự công bố chỉ là gợi ý. Đo trên việc của mình.",
+   "body": "Ghi chú phát hành 7.3 nói bản **Amelia** mới đạt đủ **75 kiểm tra hành vi** và dùng ít token phiên chính nhất trong năm quy trình được so, **trên một mô hình** [S5]. Người viết **chưa xem** dữ liệu gốc. Với người dùng, câu hỏi thực tế hơn là: trên dự án của bạn, mức `medium` bắt được lỗi nào mà bạn bỏ sót, và tốn thêm bao nhiêu token? Đó là phép đo chỉ bạn làm được [S5]."
+  },
+  {
+   "title": "Hàng rào khi chạy tự động",
+   "section": "Chạy không người canh",
+   "chapter": "Khi chạy",
+   "sources": [
+    "S7"
+   ],
+   "layout": "card-grid",
+   "tone": "light",
+   "bullets": [
+    "Nhánh main: dừng nếu chưa được đồng ý",
+    "Commit tại máy, không tự push",
+    "Ghi rõ phần chưa kiểm được",
+    "Không tự đánh dấu xong"
+   ],
+   "notes": "Đây là chỉ dẫn và kịch bản, không phải cô lập máy. Vẫn nên chạy ở container riêng."
+  },
+  {
+   "title": "Khi nào để máy tự làm",
+   "section": "Chạy không người canh",
+   "chapter": "Khi chạy",
+   "sources": [
+    "S7"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "dark",
+   "bullets": [
+    "Nên tự: story sau khi nền tảng đã có",
+    "Nên tự: sửa lỗi phạm vi rõ",
+    "Nên ngồi cùng: story đầu của epic",
+    "Nên ngồi cùng: kiến trúc rủi ro, giao diện"
+   ],
+   "notes": "Story đầu đặt khuôn mẫu cho các story sau, nên đáng ngồi cùng."
+  },
+  {
+   "title": "Cài và cập nhật",
+   "section": "Cài đặt và cập nhật",
+   "chapter": "Khi chạy",
+   "sources": [
+    "S1",
+    "S5",
+    "S8"
+   ],
+   "layout": "lookup-table",
+   "tone": "light",
+   "bullets": [
+    "npx bmad-method: tải bản mới nhất",
+    "Skills CLI hoặc chợ plugin: cũng được",
+    "bmad-loop: cài thẳng từ kho git",
+    "Đang dùng bản 6: đọc ghi chú đổi trước"
+   ],
+   "notes": "Người viết khuyên ghim phiên bản cho cả nhóm. Đây là suy luận."
+  },
+  {
+   "title": "Chỉnh cho đúng nhóm",
+   "section": "Tuỳ biến cho nhóm",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1"
+   ],
+   "layout": "card-grid",
+   "tone": "dark",
+   "bullets": [
+    "Nơi chỉnh: _bmad/custom/",
+    "Giữ được: qua các lần cập nhật",
+    "Nên làm: đưa vào git và review",
+    "Nên ghi: lý do cạnh mỗi luật"
+   ],
+   "notes": "Một dòng luật sai sẽ áp cho mọi phiên của cả nhóm. Đây là suy luận."
+  },
+  {
+   "title": "Đừng chồng nhiều quy trình",
+   "section": "Với gstack và Superpowers thì khác gì",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Mỗi bộ quy trình có luật dừng và hỏi riêng",
+    "Chọn một trước khi thêm cái khác",
+    "Bài này không so hiệu quả"
+   ],
+   "notes": "Chỉ dẫn mâu thuẫn khiến trợ lý hành xử khó đoán. Đây là suy luận."
+  },
+  {
+   "title": "Hai thứ phải trả",
+   "section": "Cái giá: thời gian đọc và token",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S5"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "dark",
+   "bullets": [
+    "Thời gian: đọc phiếu, trả lời, duyệt",
+    "Thời gian: sửa luật khi lên bản mới",
+    "Token: mỗi vai đọc lại tài liệu",
+    "Token: mức high tốn nhất"
+   ],
+   "notes": "Ghi một tuần thử rồi so với một tuần làm như cũ. Đặt giới hạn tiền trước khi thử."
+  },
+  {
+   "title": "Thử trong một buổi",
+   "section": "Một buổi thử",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1",
+    "S8"
+   ],
+   "layout": "flow",
+   "tone": "light",
+   "bullets": [
+    "Nhánh sạch",
+    "Cài Core và Method",
+    "Chọn việc vừa phải",
+    "Đọc phiếu và kết quả",
+    "So công đọc với lợi"
+   ],
+   "notes": "Nếu đọc giấy lâu hơn sửa mã, việc đó quá nhỏ cho phương pháp."
+  },
+  {
+   "title": "Phản biện",
+   "section": "Phản biện",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S4",
+    "S5"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Giấy tờ dễ lỗi thời nếu không dọn",
+    "Bản 7 đổi mạnh so với bản 6",
+    "Số đo do dự án công bố",
+    "Chỉ bản mới nhất được vá bảo mật"
+   ],
+   "notes": "Người vẫn chịu trách nhiệm quyết định, không phải nhân vật trong tệp."
+  },
+  {
+   "title": "Đáng dùng hay không",
+   "section": "Khi nào đáng dùng",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1",
+    "S6"
+   ],
+   "layout": "card-grid",
+   "tone": "light",
+   "bullets": [
+    "Đáng thử: dự án nhiều tuần, nhiều phiên",
+    "Đáng thử: giả định sai là đắt",
+    "Ít đáng: script dùng một lần",
+    "Người học: dùng phần làm rõ trước"
+   ],
+   "notes": "Chưa biết mình muốn gì thì thử nghiệm trước, đừng lập kế hoạch dài."
+  },
+  {
+   "title": "Điều cần nhớ",
+   "section": "Điều cần nhớ",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S5",
+    "S7"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Làm giả định lộ ra trước khi thành mã",
+    "Mức review theo rủi ro",
+    "Tự động không push, không đánh dấu xong",
+    "Dùng tài liệu đúng phiên bản"
+   ],
+   "notes": "Nếu chỉ mang theo một điều: hỏi cho rõ trước khi xây."
+  },
+  {
+   "title": "Lưu ý",
+   "section": "Lưu ý",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S2",
+    "S3",
+    "S9"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Đọc tệp, chưa chạy: không phải khuyến nghị cài đặt",
+    "Bản clone ở commit 2047f07bc848, ngày 22/12/2026",
+    "MIT; tên BMad có quy định nhãn hiệu riêng"
+   ],
+   "notes": "Kho ra bản mới thường xuyên, kiểm lại lệnh trước khi làm theo."
+  },
+  {
+   "title": "Nguồn tham khảo",
+   "section": "Nguồn tham khảo",
+   "chapter": "Nguồn tham khảo",
+   "sources": [],
+   "layout": "references",
+   "tone": "dark",
+   "bullets": [
+    "S1: README.md",
+    "S2: LICENSE",
+    "S3: TRADEMARK.md",
+    "S4: SECURITY.md",
+    "S5: CHANGELOG.md",
+    "S6: how-bmad-works.md",
+    "S7: autonomous-loops.md",
+    "S8: install-bmad.md",
+    "S9: GitHub API"
+   ],
+   "notes": "Mỗi nguồn là liên kết tới đúng tệp ở commit đã ghim; bấm để mở và tự đối chiếu với điều bài nói. Số sao và fork lấy từ GitHub ở ngày đọc và thay đổi theo thời gian."
+  }
+ ]
+}

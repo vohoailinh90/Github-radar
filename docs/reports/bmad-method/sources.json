@@ -1,0 +1,72 @@
+{
+ "snapshot_date": "2026-12-24",
+ "repo": "https://github.com/bmad-code-org/BMAD-METHOD",
+ "commit": "2047f07bc848a1f92fa28790237092cf3d260427",
+ "branch": "main",
+ "commit_date": "2026-12-22",
+ "sources": [
+  {
+   "id": "S1",
+   "name": "bmad-code-org/BMAD-METHOD — README.md",
+   "url": "https://github.com/bmad-code-org/BMAD-METHOD/blob/HEAD/README.md",
+   "pinned_url": "https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/README.md",
+   "commit": "2047f07bc848a1f92fa28790237092cf3d260427"
+  },
+  {
+   "id": "S2",
+   "name": "bmad-code-org/BMAD-METHOD — LICENSE",
+   "url": "https://github.com/bmad-code-org/BMAD-METHOD/blob/HEAD/LICENSE",
+   "pinned_url": "https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/LICENSE",
+   "commit": "2047f07bc848a1f92fa28790237092cf3d260427"
+  },
+  {
+   "id": "S3",
+   "name": "bmad-code-org/BMAD-METHOD — TRADEMARK.md",
+   "url": "https://github.com/bmad-code-org/BMAD-METHOD/blob/HEAD/TRADEMARK.md",
+   "pinned_url": "https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/TRADEMARK.md",
+   "commit": "2047f07bc848a1f92fa28790237092cf3d260427"
+  },
+  {
+   "id": "S4",
+   "name": "bmad-code-org/BMAD-METHOD — SECURITY.md",
+   "url": "https://github.com/bmad-code-org/BMAD-METHOD/blob/HEAD/SECURITY.md",
+   "pinned_url": "https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/SECURITY.md",
+   "commit": "2047f07bc848a1f92fa28790237092cf3d260427"
+  },
+  {
+   "id": "S5",
+   "name": "bmad-code-org/BMAD-METHOD — CHANGELOG.md",
+   "url": "https://github.com/bmad-code-org/BMAD-METHOD/blob/HEAD/CHANGELOG.md",
+   "pinned_url": "https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/CHANGELOG.md",
+   "commit": "2047f07bc848a1f92fa28790237092cf3d260427"
+  },
+  {
+   "id": "S6",
+   "name": "bmad-code-org/BMAD-METHOD — docs/start/how-bmad-works.md",
+   "url": "https://github.com/bmad-code-org/BMAD-METHOD/blob/HEAD/docs/start/how-bmad-works.md",
+   "pinned_url": "https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/docs/start/how-bmad-works.md",
+   "commit": "2047f07bc848a1f92fa28790237092cf3d260427"
+  },
+  {
+   "id": "S7",
+   "name": "bmad-code-org/BMAD-METHOD — docs/build/autonomous-development-loops.md",
+   "url": "https://github.com/bmad-code-org/BMAD-METHOD/blob/HEAD/docs/build/autonomous-development-loops.md",
+   "pinned_url": "https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/docs/build/autonomous-development-loops.md",
+   "commit": "2047f07bc848a1f92fa28790237092cf3d260427"
+  },
+  {
+   "id": "S8",
+   "name": "bmad-code-org/BMAD-METHOD — docs/start/install-bmad.md",
+   "url": "https://github.com/bmad-code-org/BMAD-METHOD/blob/HEAD/docs/start/install-bmad.md",
+   "pinned_url": "https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/docs/start/install-bmad.md",
+   "commit": "2047f07bc848a1f92fa28790237092cf3d260427"
+  },
+  {
+   "id": "S9",
+   "name": "bmad-code-org/BMAD-METHOD — GitHub API (57.290 sao, 6.298 fork ngày 24/12/2026)",
+   "url": "https://github.com/bmad-code-org/BMAD-METHOD",
+   "pinned_url": "https://github.com/bmad-code-org/BMAD-METHOD",
+   "commit": "2047f07bc848a1f92fa28790237092cf3d260427"
+  }
+ ]
+}

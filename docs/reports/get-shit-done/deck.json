@@ -1,0 +1,30 @@
+{
+ "canvas": "https://moda.app/canvas/46f6ed27-86e3-4cf9-aef7-badc72dc91f2?source=agent",
+ "pages": 26,
+ "built": "2026-12-24",
+ "brand_kit": null,
+ "slides_json_sha256": "89d83848137b583aa4dd2d2a4f4207ec10b795d2dd2f0e0e01eb9fec0a828011",
+ "source": {
+  "repo": "https://github.com/gsd-build/get-shit-done",
+  "commit": "bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815"
+ },
+ "design": "Github-radar R23 / 1920x1080 / Arial + Bricolage Grotesque / cream, ink, blue, amber, teal, red (deck-style of Multiple-report)",
+ "drawn_text_differences": [
+  "Footer reads 'Github-radar · R23 · NN/26' instead of the Multiple-report label.",
+  "Progress dots of the gen.py footer are not drawn."
+ ],
+ "export_caveats": [
+  "Moda's export stamps a small moda.app badge on every page.",
+  "Fonts are referenced by name, not embedded.",
+  "Moda has no Arial: the canvas is drawn in Inter; the exported PPTX was post-processed with python-pptx to Arial and given the speaker notes of slides.json."
+ ],
+ "verification": {
+  "gate": "check_lesson.py R23 OK (warnings only)",
+  "canvas_pages_screenshotted": "none; checked by rendering the exported PPTX with LibreOffice",
+  "pptx_pages": 26
+ },
+ "artifacts": {
+  "get-shit-done.pptx": "ac14a82c85dae9d4acacc953a7715958a08cb7ca9583d151483788358caeab89"
+ },
+ "status": "done"
+}

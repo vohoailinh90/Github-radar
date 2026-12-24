@@ -1,0 +1,30 @@
+{
+ "canvas": "https://moda.app/canvas/1a483383-cbdd-4f50-a6ef-2e570805e668?source=agent",
+ "pages": 25,
+ "built": "2026-12-24",
+ "brand_kit": null,
+ "slides_json_sha256": "879a3204bdc567c4a57b6b58a156785424a288f86ff560e91f3608b34eb6e8be",
+ "source": {
+  "repo": "https://github.com/bmad-code-org/BMAD-METHOD",
+  "commit": "2047f07bc848a1f92fa28790237092cf3d260427"
+ },
+ "design": "Github-radar R22 / 1920x1080 / Arial + Bricolage Grotesque / cream, ink, blue, amber, teal, red (deck-style of Multiple-report)",
+ "drawn_text_differences": [
+  "Footer reads 'Github-radar · R22 · NN/25' instead of the Multiple-report label.",
+  "Progress dots of the gen.py footer are not drawn."
+ ],
+ "export_caveats": [
+  "Moda's export stamps a small moda.app badge on every page.",
+  "Fonts are referenced by name, not embedded.",
+  "Moda has no Arial: the canvas is drawn in Inter; the exported PPTX was post-processed with python-pptx to Arial and given the speaker notes of slides.json."
+ ],
+ "verification": {
+  "gate": "check_lesson.py R22 OK (warnings only)",
+  "canvas_pages_screenshotted": "none; checked by rendering the exported PPTX with LibreOffice",
+  "pptx_pages": 25
+ },
+ "artifacts": {
+  "bmad-method.pptx": "14fc5ecbae42f5b27c421062cfd88b42c77ff10a7b32f74f93391ae93881310c"
+ },
+ "status": "done"
+}
