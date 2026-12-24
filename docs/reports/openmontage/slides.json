@@ -1,0 +1,397 @@
+{
+ "title": "OpenMontage: xưởng video do trợ lý AI điều phối",
+ "subtitle": "Đọc repo OpenMontageInc/OpenMontage ở commit 4daa0566053b",
+ "slides": [
+  {
+   "title": "Mục lục",
+   "section": "Dành cho người mới",
+   "chapter": "Mục lục",
+   "sources": [],
+   "layout": "contents",
+   "tone": "light",
+   "bullets": [
+    "Bắt đầu: là gì, từ cần biết, thử lần đầu",
+    "Cách nó chạy: quy trình, ví dụ, miễn phí và trả phí",
+    "Tiền, duyệt, giấy phép: ngân sách, cổng duyệt, AGPL",
+    "Cân nhắc: mở kho an toàn, phản biện, có nên dùng"
+   ],
+   "notes": "Bài đi theo bốn chặng: làm quen, xem quy trình, giữ tiền và giấy phép, rồi cân nhắc."
+  },
+  {
+   "title": "OpenMontage là gì",
+   "section": "Dành cho người mới",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "dark",
+   "bullets": [
+    "Trợ lý AI của bạn làm video theo quy trình viết sẵn, còn bạn duyệt",
+    "OpenMontage không tự làm: nó là quy trình và công cụ cho trợ lý",
+    "Người không muốn cài có ứng dụng Studio riêng"
+   ],
+   "notes": "Người viết chưa cài hay chạy."
+  },
+  {
+   "title": "Vài từ cần biết",
+   "section": "Dành cho người mới",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1"
+   ],
+   "layout": "lookup-table",
+   "tone": "light",
+   "bullets": [
+    "Trợ lý AI (agent): phần mềm tự làm việc trên máy",
+    "Kỹ năng: tệp chỉ dẫn để trợ lý làm theo",
+    "Khoá API: mã bí mật, gọi dịch vụ và tính tiền",
+    "Cổng duyệt: điểm dừng chờ bạn đồng ý",
+    "Kho: thư mục dự án công khai trên GitHub"
+   ],
+   "notes": "Giải thích của người viết."
+  },
+  {
+   "title": "Được gì và cần để ý gì",
+   "section": "Tóm tắt",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1",
+    "S3"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "dark",
+   "bullets": [
+    "Bạn đọc và sửa được cả quy trình làm video",
+    "Luật nằm trong văn bản, nên phụ thuộc trợ lý làm đúng",
+    "Chế độ ngân sách mặc định chỉ cảnh báo khi vượt trần"
+   ],
+   "notes": "Ba điều này được nói kỹ ở các chương sau."
+  },
+  {
+   "title": "Thử lần đầu",
+   "section": "Thử lần đầu",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1",
+    "S3"
+   ],
+   "layout": "numbered-rows",
+   "tone": "light",
+   "bullets": [
+    "Cài Python 3.10+, FFmpeg, Node.js, trợ lý lập trình",
+    "Tải kho bằng git clone rồi vào thư mục",
+    "Gõ: make setup",
+    "Trong config.yaml, đổi mode từ warn thành cap",
+    "Nhờ một video ngắn, không dùng khoá trả phí"
+   ],
+   "notes": "Đây là đường cần gõ lệnh."
+  },
+  {
+   "title": "Hồ sơ nhanh",
+   "section": "Hồ sơ nhanh",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1",
+    "S2",
+    "S9"
+   ],
+   "layout": "profile-card",
+   "tone": "dark",
+   "bullets": [],
+   "notes": "Số sao không đo chất lượng video.",
+   "facts": [
+    {
+     "label": "Là gì",
+     "text": "Quy trình và công cụ để trợ lý AI làm video"
+    },
+    {
+     "label": "Giấy phép",
+     "text": "GNU AGPLv3"
+    },
+    {
+     "label": "Cần gì",
+     "text": "Python, FFmpeg, Node.js, trợ lý lập trình"
+    },
+    {
+     "label": "Chi phí",
+     "text": "Có đường không cần khoá trả phí"
+    },
+    {
+     "label": "Tên kho nay",
+     "text": "OpenMontageInc/OpenMontage"
+    },
+    {
+     "label": "Phổ biến",
+     "text": "90.813 sao trên GitHub (24/12/2026)"
+    }
+   ]
+  },
+  {
+   "title": "Đường đi của một video",
+   "section": "Cách nó hoạt động",
+   "chapter": "Cách nó chạy",
+   "sources": [
+    "S1"
+   ],
+   "layout": "flow",
+   "tone": "light",
+   "bullets": [
+    "Tìm hiểu và đề xuất",
+    "Kịch bản, chia cảnh (bạn duyệt)",
+    "Bạn duyệt rồi mới làm hình, tiếng",
+    "Dựng và ghép",
+    "Tự kiểm rồi giao"
+   ],
+   "notes": "Các mốc có cổng duyệt."
+  },
+  {
+   "title": "Ba thứ tạo nên nó",
+   "section": "Cách nó hoạt động",
+   "chapter": "Cách nó chạy",
+   "sources": [
+    "S1",
+    "S7"
+   ],
+   "layout": "card-grid",
+   "tone": "dark",
+   "bullets": [
+    "Bản kê quy trình: các bước và yêu cầu từng bước",
+    "Tệp kỹ năng: dạy trợ lý làm từng khâu",
+    "Bảng Backlot: xem tiến độ, chỉ chạy trên máy bạn"
+   ],
+   "notes": "Không có chương trình điều phối; trợ lý là người làm."
+  },
+  {
+   "title": "Yêu cầu mơ hồ và yêu cầu rõ",
+   "section": "Một ví dụ: video giải thích cho lớp học",
+   "chapter": "Cách nó chạy",
+   "sources": [
+    "S1"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "bullets": [
+    "Mơ hồ: làm video hay về các mùa",
+    "Mơ hồ: trợ lý tự chọn tuổi và độ dài",
+    "Rõ: 60 giây, lớp 6, ý về trục nghiêng",
+    "Rõ: dừng ở kịch bản để tôi duyệt"
+   ],
+   "notes": "Ví dụ do người viết đặt ra."
+  },
+  {
+   "title": "Đường không cần khoá",
+   "section": "Những gì làm được không cần khoá",
+   "chapter": "Cách nó chạy",
+   "sources": [
+    "S1",
+    "S6"
+   ],
+   "layout": "lookup-table",
+   "tone": "dark",
+   "bullets": [
+    "Giọng đọc: Piper, chạy ngoại tuyến",
+    "Cảnh mở: Archive.org, NASA, Wikimedia",
+    "Dựng hình: Remotion, HyperFrames",
+    "Ghép: FFmpeg và phụ đề tự sinh",
+    "Lưu ý: trợ lý AI vẫn tính theo gói của nó"
+   ],
+   "notes": "Mỗi cảnh có giấy phép riêng."
+  },
+  {
+   "title": "Thêm khoá thì sao",
+   "section": "Thêm khoá thì được gì",
+   "chapter": "Cách nó chạy",
+   "sources": [
+    "S1",
+    "S6",
+    "S8"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "bullets": [
+    "Được thêm: hình, video, giọng từ nhiều dịch vụ",
+    "Được thêm: ước tính 0,15 đến 3 USD mỗi video",
+    "Phải lo: có khoá chưa chắc được dùng mô hình đó",
+    "Phải lo: lệnh bị treo thì xem hoá đơn trước khi gửi lại"
+   ],
+   "notes": "Ước tính do dự án công bố."
+  },
+  {
+   "title": "Trần 10 USD mặc định chỉ cảnh báo",
+   "section": "Ngân sách: đọc kỹ chỗ này",
+   "chapter": "Tiền, duyệt, giấy phép",
+   "sources": [
+    "S3",
+    "S4"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "dark",
+   "bullets": [
+    "Chế độ mặc định là cảnh báo: vượt trần chỉ bị ghi chú",
+    "Đổi sang cap chỉ chặn khi bộ đếm được gọi",
+    "Muốn chắc: đặt hạn mức ở tài khoản dịch vụ"
+   ],
+   "notes": "Đọc từ cấu hình và mã đếm chi phí."
+  },
+  {
+   "title": "Giữ tiền cho chắc",
+   "section": "Ngân sách: đọc kỹ chỗ này",
+   "chapter": "Tiền, duyệt, giấy phép",
+   "sources": [
+    "S3",
+    "S4"
+   ],
+   "layout": "numbered-rows",
+   "tone": "light",
+   "bullets": [
+    "Đổi chế độ ngân sách sang cap",
+    "Đặt hạn mức chi ở tài khoản dịch vụ",
+    "Nạp ít tiền, dùng khoá riêng",
+    "Đối chiếu trang hoá đơn sau mỗi video"
+   ],
+   "notes": "Bộ đếm trong kho chưa được công cụ tự gọi, theo tìm kiếm của người viết."
+  },
+  {
+   "title": "Bạn duyệt gì",
+   "section": "Cổng duyệt của người",
+   "chapter": "Tiền, duyệt, giấy phép",
+   "sources": [
+    "S1",
+    "S5"
+   ],
+   "layout": "card-grid",
+   "tone": "dark",
+   "bullets": [
+    "Đề xuất: hướng làm và chi phí",
+    "Kịch bản: số liệu và nguồn",
+    "Cảnh: người thật, nhãn hiệu, chữ sai",
+    "Đăng: chỉ khi bạn đồng ý"
+   ],
+   "notes": "Cổng duyệt chỉ có ích khi đọc thật."
+  },
+  {
+   "title": "AGPL nói gì với bạn",
+   "section": "Giấy phép AGPL nghĩa là gì",
+   "chapter": "Tiền, duyệt, giấy phép",
+   "sources": [
+    "S2"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Sửa rồi cho người khác dùng qua mạng thì phải đưa mã bản sửa",
+    "Làm video trên máy mình thường không vướng",
+    "Định đưa vào sản phẩm công ty thì hỏi pháp lý"
+   ],
+   "notes": "Đây là suy luận, không phải tư vấn pháp lý."
+  },
+  {
+   "title": "Mở kho cho an toàn",
+   "section": "Điều nên biết khi mở kho trong trợ lý",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Đọc qua tệp chỉ dẫn trước khi giao việc",
+    "Chạy trong thư mục riêng, không có tệp mật",
+    "Giữ chế độ hỏi phép của trợ lý"
+   ],
+   "notes": "Mở thư mục là trợ lý làm theo chỉ dẫn trong đó."
+  },
+  {
+   "title": "Điểm yếu cần biết",
+   "section": "Điểm yếu cần biết",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1",
+    "S3",
+    "S4"
+   ],
+   "layout": "card-grid",
+   "tone": "light",
+   "bullets": [
+    "Cài đặt: nhiều phần mềm, khó cho người mới",
+    "Trợ lý: có thể bỏ bước đã viết",
+    "Chi phí: mặc định chỉ cảnh báo",
+    "Quảng bá: con số do dự án công bố"
+   ],
+   "notes": "Chất lượng vẫn do người duyệt."
+  },
+  {
+   "title": "Đáng dùng hay không",
+   "section": "Khi nào đáng dùng",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "dark",
+   "bullets": [
+    "Đáng thử: làm video giải thích thường xuyên",
+    "Đáng thử: đã quen dùng trợ lý lập trình",
+    "Không cần: chỉ cắt ghép vài đoạn",
+    "Ngại cài đặt: dự án có ứng dụng Studio riêng"
+   ],
+   "notes": "Đây là suy luận."
+  },
+  {
+   "title": "Điều cần nhớ",
+   "section": "Điều cần nhớ",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "layout": "numbered-rows",
+   "tone": "light",
+   "bullets": [
+    "Trợ lý làm, bạn duyệt ở các cổng",
+    "Đổi sang cap, nhưng đừng coi là rào chắn chắc",
+    "Đặt hạn mức ở tài khoản dịch vụ",
+    "AGPL: hỏi pháp lý nếu làm dịch vụ"
+   ],
+   "notes": "Bốn điều này giữ bạn an toàn."
+  },
+  {
+   "title": "Lưu ý",
+   "section": "Lưu ý",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S9"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "dark",
+   "bullets": [
+    "Người viết chỉ đọc tài liệu, chưa cài và chưa chạy",
+    "Bản được đọc là bản ngày 18/12/2026",
+    "Giá là ước tính của dự án và có thể đổi"
+   ],
+   "notes": "Không phải tư vấn pháp lý."
+  },
+  {
+   "title": "Nguồn tham khảo",
+   "section": "Nguồn tham khảo",
+   "chapter": "Nguồn tham khảo",
+   "sources": [],
+   "layout": "references",
+   "tone": "dark",
+   "bullets": [
+    "S1: README.md",
+    "S2: LICENSE",
+    "S3: config.yaml",
+    "S4: Mã đếm chi phí",
+    "S5: Hướng dẫn cho trợ lý",
+    "S6: Mẫu tệp khoá",
+    "S7: Bảng theo dõi Backlot",
+    "S8: Hướng dẫn nhà cung cấp",
+    "S9: GitHub API"
+   ],
+   "notes": "Mỗi nguồn là liên kết tới đúng tệp ở commit đã ghim; bấm để mở và tự đối chiếu với điều bài nói. Số sao và fork lấy từ GitHub ở ngày đọc và thay đổi theo thời gian."
+  }
+ ]
+}

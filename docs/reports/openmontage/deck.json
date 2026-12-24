@@ -1,0 +1,30 @@
+{
+ "canvas": "https://moda.app/canvas/79452935-c25f-483d-9210-4166129d6d04?source=agent",
+ "pages": 22,
+ "built": "2026-12-24",
+ "brand_kit": null,
+ "slides_json_sha256": "3dd66beab7c912042fec74f8608ffed2bc5bca0762b693ee261dd6758849e80a",
+ "source": {
+  "repo": "https://github.com/OpenMontageInc/OpenMontage",
+  "commit": "4daa0566053be270ee6109dee0b0c940bcce7301"
+ },
+ "design": "Github-radar R31 / 1920x1080 / Arial + Bricolage Grotesque / cream, ink, blue, amber, teal, red (deck-style of Multiple-report)",
+ "drawn_text_differences": [
+  "Footer reads 'Github-radar · R31 · NN/22' instead of the Multiple-report label.",
+  "Progress dots of the gen.py footer are not drawn."
+ ],
+ "export_caveats": [
+  "Moda's export stamps a small moda.app badge on every page.",
+  "Fonts are referenced by name, not embedded.",
+  "Moda has no Arial: the canvas is drawn in Inter; the exported PPTX was post-processed with python-pptx to Arial and given the speaker notes of slides.json."
+ ],
+ "verification": {
+  "gate": "check_lesson.py R31 OK (warnings only)",
+  "canvas_pages_screenshotted": "none; checked by rendering the exported PPTX with LibreOffice",
+  "pptx_pages": 22
+ },
+ "artifacts": {
+  "openmontage.pptx": "646732d2ad1a37667b2e13f6ccf7e5f95497503253b6760496159b9e22cd78a2"
+ },
+ "status": "done"
+}

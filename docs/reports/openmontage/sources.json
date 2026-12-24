@@ -1,0 +1,72 @@
+{
+ "snapshot_date": "2026-12-24",
+ "repo": "https://github.com/OpenMontageInc/OpenMontage",
+ "commit": "4daa0566053be270ee6109dee0b0c940bcce7301",
+ "branch": "main",
+ "commit_date": "2026-12-18",
+ "sources": [
+  {
+   "id": "S1",
+   "name": "OpenMontageInc/OpenMontage — README.md",
+   "url": "https://github.com/OpenMontageInc/OpenMontage/blob/HEAD/README.md",
+   "pinned_url": "https://github.com/OpenMontageInc/OpenMontage/blob/4daa0566053be270ee6109dee0b0c940bcce7301/README.md",
+   "commit": "4daa0566053be270ee6109dee0b0c940bcce7301"
+  },
+  {
+   "id": "S2",
+   "name": "OpenMontageInc/OpenMontage — LICENSE",
+   "url": "https://github.com/OpenMontageInc/OpenMontage/blob/HEAD/LICENSE",
+   "pinned_url": "https://github.com/OpenMontageInc/OpenMontage/blob/4daa0566053be270ee6109dee0b0c940bcce7301/LICENSE",
+   "commit": "4daa0566053be270ee6109dee0b0c940bcce7301"
+  },
+  {
+   "id": "S3",
+   "name": "OpenMontageInc/OpenMontage — config.yaml",
+   "url": "https://github.com/OpenMontageInc/OpenMontage/blob/HEAD/config.yaml",
+   "pinned_url": "https://github.com/OpenMontageInc/OpenMontage/blob/4daa0566053be270ee6109dee0b0c940bcce7301/config.yaml",
+   "commit": "4daa0566053be270ee6109dee0b0c940bcce7301"
+  },
+  {
+   "id": "S4",
+   "name": "OpenMontageInc/OpenMontage — tools/cost_tracker.py",
+   "url": "https://github.com/OpenMontageInc/OpenMontage/blob/HEAD/tools/cost_tracker.py",
+   "pinned_url": "https://github.com/OpenMontageInc/OpenMontage/blob/4daa0566053be270ee6109dee0b0c940bcce7301/tools/cost_tracker.py",
+   "commit": "4daa0566053be270ee6109dee0b0c940bcce7301"
+  },
+  {
+   "id": "S5",
+   "name": "OpenMontageInc/OpenMontage — AGENT_GUIDE.md",
+   "url": "https://github.com/OpenMontageInc/OpenMontage/blob/HEAD/AGENT_GUIDE.md",
+   "pinned_url": "https://github.com/OpenMontageInc/OpenMontage/blob/4daa0566053be270ee6109dee0b0c940bcce7301/AGENT_GUIDE.md",
+   "commit": "4daa0566053be270ee6109dee0b0c940bcce7301"
+  },
+  {
+   "id": "S6",
+   "name": "OpenMontageInc/OpenMontage — .env.example",
+   "url": "https://github.com/OpenMontageInc/OpenMontage/blob/HEAD/.env.example",
+   "pinned_url": "https://github.com/OpenMontageInc/OpenMontage/blob/4daa0566053be270ee6109dee0b0c940bcce7301/.env.example",
+   "commit": "4daa0566053be270ee6109dee0b0c940bcce7301"
+  },
+  {
+   "id": "S7",
+   "name": "OpenMontageInc/OpenMontage — backlot/README.md",
+   "url": "https://github.com/OpenMontageInc/OpenMontage/blob/HEAD/backlot/README.md",
+   "pinned_url": "https://github.com/OpenMontageInc/OpenMontage/blob/4daa0566053be270ee6109dee0b0c940bcce7301/backlot/README.md",
+   "commit": "4daa0566053be270ee6109dee0b0c940bcce7301"
+  },
+  {
+   "id": "S8",
+   "name": "OpenMontageInc/OpenMontage — docs/PROVIDERS.md",
+   "url": "https://github.com/OpenMontageInc/OpenMontage/blob/HEAD/docs/PROVIDERS.md",
+   "pinned_url": "https://github.com/OpenMontageInc/OpenMontage/blob/4daa0566053be270ee6109dee0b0c940bcce7301/docs/PROVIDERS.md",
+   "commit": "4daa0566053be270ee6109dee0b0c940bcce7301"
+  },
+  {
+   "id": "S9",
+   "name": "OpenMontageInc/OpenMontage — GitHub API (90.813 sao, 12.423 fork, ngày 24/12/2026)",
+   "url": "https://github.com/OpenMontageInc/OpenMontage",
+   "pinned_url": "https://github.com/OpenMontageInc/OpenMontage",
+   "commit": "4daa0566053be270ee6109dee0b0c940bcce7301"
+  }
+ ]
+}
