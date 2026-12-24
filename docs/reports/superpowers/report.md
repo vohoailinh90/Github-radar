@@ -6,6 +6,25 @@ date: 2026-10-31
 ---
 # Superpowers: skill tự kích hoạt cho agent lập trình
 
+## Dành cho người mới
+
+Phần này viết thêm cho người đọc phổ thông. Lệnh lấy từ README ở commit đã ghim [S1]; nhận định về đối tượng, độ khó và chi phí là **suy luận** của người viết. Người viết chưa cài và chưa chạy công cụ.
+
+- **Là gì:** bộ quy trình viết sẵn để trợ lý AI viết mã làm việc có kỷ luật hơn: hỏi và lập thiết kế trước, kiểm thử trước, có bằng chứng rồi mới báo xong.
+- **Ai nên đọc tiếp:** người đã dùng trợ lý AI để viết phần mềm. Nếu bạn chỉ trò chuyện với AI và không viết mã, có thể bỏ qua.
+- **Chi phí:** bộ skill theo giấy phép MIT. Trợ lý AI đi kèm (ví dụ Claude Code) có thể tính phí theo gói hoặc lượng dùng; việc giao cho nhiều trợ lý phụ làm tốn thêm.
+- **Độ khó:** trung bình: cần biết mở trợ lý viết mã và đọc được kết quả nó làm.
+
+**Thử lần đầu**
+
+1. Mở Claude Code trong một thư mục dự án thử.
+2. Gõ trong khung trò chuyện của Claude Code (không phải trong Terminal): `/plugin install superpowers@claude-plugins-official`.
+3. Mở phiên mới, rồi nhờ một việc nhỏ, ví dụ: “Thêm một nút đổi giao diện sáng/tối”.
+
+**Dấu hiệu đã chạy được:** theo thiết kế của bộ skill, trợ lý hỏi lại và đề xuất thiết kế trước khi viết mã, thay vì viết ngay.
+
+**Từ cần biết:** **harness**: phần mềm chạy trợ lý AI (Claude Code, Codex…). **skill**: tệp hướng dẫn trợ lý đọc khi cần. **hook**: lệnh tự chạy khi mở phiên. **nén ngữ cảnh**: trợ lý tóm tắt cuộc trò chuyện dài, dễ quên quy tắc. **worktree**: bản làm việc riêng của mã để không đụng bản đang dùng.
+
 ## Tóm tắt
 
 Superpowers là gì, dùng thế nào, và chỗ nào cần dè dặt? README tự mô tả đây là "một phương pháp phát triển phần mềm hoàn chỉnh cho các agent lập trình", dựng trên một bộ kỹ năng (skill) ghép được và vài chỉ dẫn ban đầu để agent chắc chắn dùng chúng [S1]. Nhìn vào tệp thì nó là một plugin gồm 15 tệp `SKILL.md`, một hook chạy lúc mở phiên, và nhiều tệp khai báo để cùng một bộ skill cài được lên 16 môi trường agent khác nhau [S1] [S4] [S28]. Cài xong, bạn không phải gọi gì đặc biệt: hook nhét skill `using-superpowers` vào đầu phiên, skill đó buộc agent kiểm tra xem có skill nào áp dụng trước khi làm bất cứ việc gì [S2] [S3].
@@ -134,7 +153,7 @@ Các điểm dưới đây là chỗ hai tệp của chính repo nói không gi�
 
 - Superpowers là **thư viện skill + một hook**, không phải ứng dụng: sức mạnh nằm ở việc skill `using-superpowers` được nhét vào đầu mỗi phiên và ép agent kiểm skill trước mọi việc [S2] [S3] [S4].
 - Quy trình mặc định: **thiết kế được duyệt, kế hoạch, thực thi có review, rồi chọn cách kết thúc nhánh**; không có mã sản phẩm trước khi thiết kế được duyệt [S1] [S5] [S19].
-- Ba luật sắt (test trước, nguyên nhân gốc trước, bằng chứng trước) đi cùng bảng viện cớ; đó là kỹ thuật chính để định hình hành vi [S13] [S14] [S15].
+- Ba luật sắt cho việc viết mã (trong bốn skill có “Iron Law”, không tính writing-skills) (test trước, nguyên nhân gốc trước, bằng chứng trước) đi cùng bảng viện cớ; đó là kỹ thuật chính để định hình hành vi [S13] [S14] [S15].
 - SDD là phần đáng học nhất cho ai giao việc cho nhiều agent: **sổ cái, phán quyết có ghi sổ, năm vòng sửa, một đợt sửa cuối** [S8] [S9] [S10].
 - Giới hạn 20.000 byte và thư mục `references/` là bài học thực tế về nén ngữ cảnh [S22] [S24].
 - Đọc kèm README với chút nghi ngờ: ít nhất bốn chỗ README và skill không khớp, và các số đo hiệu quả là do dự án tự nêu [S1] [S7] [S16] [S22].

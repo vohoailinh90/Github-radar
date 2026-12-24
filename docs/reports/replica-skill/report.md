@@ -6,6 +6,27 @@ date: 2026-11-08
 ---
 # Replica Skill: mười một skill Claude để dựng lại một ứng dụng
 
+## Dành cho người mới
+
+Phần này viết thêm cho người đọc phổ thông. Lệnh lấy từ README ở commit đã ghim [S1]; nhận định về đối tượng, độ khó và chi phí là **suy luận** của người viết. Người viết chưa cài và chưa chạy công cụ.
+
+- **Là gì:** mười một skill cho Claude, đi từng bước để làm một ứng dụng có chức năng giống một ứng dụng bạn chọn, mang tên và giao diện riêng.
+- **Ai nên đọc tiếp:** người muốn làm sản phẩm và chịu khó theo từng bước; biết lập trình sẽ đỡ nhiều. Chỉ muốn nghiên cứu thị trường thì thử riêng `replica-entrepreneur`.
+- **Chi phí:** bộ skill miễn phí (MIT). Claude có thể tính phí; khi đưa sản phẩm ra còn có máy chủ, cơ sở dữ liệu, thanh toán, tên miền và tài khoản cửa hàng (Apple: 99 đô la một năm).
+- **Độ khó:** làm trọn chuỗi: khó. Thử một skill: dễ.
+
+**Thử lần đầu**
+
+1. Trong Claude Code gõ `/plugin marketplace add Jakeschincariol/replica-skill`.
+2. Gõ tiếp `/plugin install replica-skill@replica-skill`.
+3. Gõ `/replica-skill:replica-entrepreneur` và đưa vào vài đánh giá thật (kèm đường dẫn) của ứng dụng bạn quan tâm.
+
+Chỉ làm với ứng dụng bạn được phép nghiên cứu; không chép mã, logo hay câu chữ của họ.
+
+**Dấu hiệu đã chạy được:** công cụ trả về các phàn nàn hay gặp kèm trích dẫn có nguồn.
+
+**Từ cần biết:** **skill**: tệp hướng dẫn cho Claude. **backend**: phần chạy trên máy chủ. **deploy**: đưa sản phẩm lên mạng. **clean room**: tự viết lại chức năng mà không nhìn mã gốc.
+
 ## Tóm tắt
 
 Repo này là gì, dùng thế nào, và cần cẩn thận ở đâu? README mô tả đây là "mười một skill Claude để nhân bản bất kỳ ứng dụng nào", miễn phí, giấy phép MIT, không cần đăng ký hay khóa API [S1]. Thực chất là một bộ **mười một thư mục skill**, mỗi thư mục một tệp `SKILL.md` viết như quy trình cho Claude, chạy theo một chuỗi cố định: `recon` (đọc ứng dụng gốc), `architect` (chọn công nghệ và lược đồ), `design` (dựng hệ thống thiết kế), `build` (dựng từng màn hình), `backend` (đăng nhập, cơ sở dữ liệu, thanh toán), `test`, `diff` (chấm điểm so với bản gốc), `entrepreneur` (đọc đánh giá thật của người dùng), `brand`, `launch` và `deploy` [S1]. Kèm theo là sáu công cụ Python chỉ dùng thư viện chuẩn, làm những việc mà một mô hình không nên tự "cảm nhận": tính điểm, so ảnh, xếp hạng phản hồi, quét thương hiệu còn sót, kiểm tra tin đăng cửa hàng, đo độ tương phản màu [S13] [S14] [S15] [S16] [S17] [S18].
@@ -124,7 +145,7 @@ Suy luận: những luật này được lặp lại ở nhiều skill (recon, b
 ## Điều cần nhớ
 
 - Đây là **chuỗi mười một skill** đọc và ghi trong thư mục `replica/`, từ đọc ứng dụng gốc đến triển khai trên miền riêng [S1] [S2] [S12].
-- `features.csv` là xương sống: mọi bước chạm vào nó, và `parity.py` biến nó thành một con số có trọng số 3, 2, 1 [S13] [S23].
+- `features.csv` là xương sống: nhiều bước dùng nó, và `parity.py` biến nó thành một con số có trọng số 3, 2, 1 [S13] [S23].
 - Mỗi skill mở bằng luật: chỉ nguồn công khai, không chép mã hay tài sản, không bịa trích dẫn, Claude không tự đăng ký hay nhập thẻ [S2] [S5] [S6] [S9] [S12].
 - `entrepreneur` là phần khác biệt: ba danh sách (ghét, thiếu, chưa ai giải) từ đánh giá có đường dẫn, xếp hạng bằng mã chứ không bằng cảm nhận [S9] [S15].
 - Sáu công cụ chỉ dùng thư viện chuẩn và có 57 hàm test; còn mười một `SKILL.md` thì chỉ được kiểm về hình thức [S22].

@@ -6,6 +6,25 @@ date: 2026-10-31
 ---
 # Matt Pocock Skills: 27 skill nhỏ ghép được
 
+## Dành cho người mới
+
+Phần này viết thêm cho người đọc phổ thông. Lệnh lấy từ README ở commit đã ghim [S1]; nhận định về đối tượng, độ khó và chi phí là **suy luận** của người viết. Người viết chưa cài và chưa chạy công cụ.
+
+- **Là gì:** tập skill nhỏ cho trợ lý AI viết mã, mỗi skill chữa một lỗi hay gặp, ví dụ trợ lý làm sai ý bạn thì nó phỏng vấn bạn cho rõ trước.
+- **Ai nên đọc tiếp:** người lập trình dùng Claude Code hoặc Codex. Người không viết mã có thể bỏ qua.
+- **Chi phí:** bộ skill theo giấy phép MIT. Trợ lý AI đi kèm có thể tính phí theo gói hoặc lượng dùng.
+- **Độ khó:** trung bình: cần quen dùng dòng lệnh và quản lý công việc trong một dự án mã.
+
+**Thử lần đầu**
+
+1. Chạy trong Terminal (cửa sổ gõ lệnh của máy): `claude plugin install mattpocock-skills@claude-plugins-official`.
+2. Mở Claude Code trong thư mục dự án, gõ `/setup-matt-pocock-skills` (một lần cho mỗi dự án) và trả lời các câu nó hỏi.
+3. Thử `/grill-me` với một ý tưởng nhỏ.
+
+**Dấu hiệu đã chạy được:** bước 2 hỏi bạn dùng công cụ theo dõi công việc nào và lưu tài liệu ở đâu; bước 3 đặt câu hỏi về ý tưởng của bạn trước khi làm.
+
+**Từ cần biết:** **TDD**: viết bài kiểm tra trước, rồi viết mã cho nó đạt. **seam**: chỗ nối đã thống nhất để kiểm tra. **spec**: bản mô tả việc cần làm. **ticket**: một mẩu việc. **review**: xem lại mã trước khi nhận.
+
 ## Tóm tắt
 
 Repo này là gì, dùng thế nào, và khác các bộ quy trình lớn ở đâu? README tự giới thiệu là "bộ skill tôi dùng hằng ngày để làm kỹ thuật thật, không phải vibe coding", và đặt mình đối lập với GSD, BMAD, Spec-Kit vì những bộ đó "sở hữu quy trình" nên người dùng mất quyền kiểm soát [S1]. Về hình thức, đây là một plugin gồm 27 skill được quảng bá (mỗi skill một tệp `SKILL.md`), chia làm 16 skill do người gõ lệnh gọi và 11 skill để mô hình tự gọi, cộng 11 skill thử nghiệm hoặc ít dùng không nằm trong plugin [S1] [S4]. Cài xong, bạn chạy `/setup-matt-pocock-skills` một lần cho mỗi repo để khai báo nơi chứa issue, nhãn triage và nơi đặt tài liệu [S1].
