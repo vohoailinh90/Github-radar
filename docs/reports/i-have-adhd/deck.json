@@ -1,9 +1,9 @@
 {
- "canvas": "https://moda.app/canvas/c049500b-3e45-4fa4-b37b-af9805ba0cd7?source=agent",
+ "canvas": "https://moda.app/canvas/2b333ae0-0bd4-439a-bd02-31c404e71550?source=agent",
  "pages": 22,
  "built": "2026-12-24",
  "brand_kit": null,
- "slides_json_sha256": "a65346adc7c69fbaa042bc034c5a5fb322a3e26d19907f567e39364086b4810a",
+ "slides_json_sha256": "65b87cb05c32af0944df1c4d789ffc0aa9c97fb6b62bc1dcb97546169c86ed36",
  "source": {
   "repo": "https://github.com/ayghri/i-have-adhd",
   "commit": "658a9d0ff51e087300d864d8fa3569426337f997"
@@ -24,7 +24,7 @@
   "pptx_pages": 22
  },
  "artifacts": {
-  "i-have-adhd.pptx": "828acc6e5932c6634ecd162fb23d8a6b6a0462fc66c8c8a58efcb12952d45bcf"
+  "i-have-adhd.pptx": "c4aac291f5f2cf2da2e273b6a1c216a67f07187cb988a77af54f42b56b1ae080"
  },
  "status": "done"
 }

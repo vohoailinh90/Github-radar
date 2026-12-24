@@ -8,6 +8,8 @@ date: 2026-12-24
 
 ## Dành cho người mới
 
+**Vài từ dùng trong bài:** agent là trợ lý AI có thể tự làm một số việc trên máy bạn, như đọc tệp hay chạy lệnh. Kỹ năng (skill) là một tệp chỉ dẫn để trợ lý đọc và làm theo.
+
 Bạn hỏi trợ lý cách sửa một lỗi, và nhận về lời khen câu hỏi, bối cảnh, ba hướng đi, một lời nhắc ngoài lề và câu chúc. Việc cần làm nằm ở đâu đó giữa. i-have-adhd là một kỹ năng đổi hình dạng câu trả lời: **hành động trước**, các bước đánh số, không lời dạo đầu, không câu kết xã giao [S1] [S2].
 
 - **Là gì:** tệp hướng dẫn mười quy tắc, kèm hook tuỳ chọn để luôn bật [S1] [S4].
@@ -27,7 +29,7 @@ Bạn hỏi trợ lý cách sửa một lỗi, và nhận về lời khen câu h
 
 ## Tóm tắt
 
-Kỹ năng không chạy tự động: tệp ghi `disable-model-invocation: true`, nên bạn gọi nó bằng tay, và một khi bật thì giữ cho cả phiên [S2]. Muốn luôn bật, bạn tạo một tệp cờ; hook lúc mở phiên đọc tệp đó và chèn toàn bộ quy tắc [S4].
+Kỹ năng không chạy tự động: tệp ghi `disable-model-invocation: true`, nên bạn gọi nó bằng tay, và một khi bật thì giữ cho cả phiên [S2]. Muốn lúc nào cũng bật, bạn tạo một tệp đánh dấu (tệp cờ). Mỗi lần mở phiên, một chương trình nhỏ gọi là hook thấy tệp này sẽ tự nạp toàn bộ quy tắc [S4].
 
 ## Hồ sơ nhanh
 
@@ -83,10 +85,10 @@ Thử tự viết lại một câu trả lời cho quen tay. Câu gốc: “Có 
 - Sắp làm việc phá huỷ như xoá tệp, ép đẩy, xoá bảng: **hỏi trước**. An toàn thắng ngắn gọn.
 - Ba lượt liền vẫn lỗi: ngừng sửa, nêu giả định có thể sai, hỏi một câu chẩn đoán.
 - Yêu cầu mơ hồ thật: một câu hỏi ngắn tốt hơn đoán.
-- Khi quy tắc làm mất chính đáp án, việc thắng, hình dạng giữ lại.
+- Nếu theo đúng quy tắc mà câu trả lời mất điều bạn cần, ưu tiên nội dung, chỉ giữ cách trình bày ở mức có thể.
 - Trong agent, chỉ dẫn hệ thống đứng trên kỹ năng.
 
-Cũng có quy tắc không được bỏ sót mục liên quan khi cần đầy đủ: giới hạn 5 mục chỉ là cách trình bày [S2].
+Giới hạn 5 mục chỉ là cách trình bày. Khi cần đầy đủ, trợ lý không được bỏ bớt mục có liên quan [S2].
 
 ## Kiểm trước khi gửi
 
@@ -107,6 +109,8 @@ Một chú ý khi cài: README gợi ý dán vào trợ lý câu bảo nó cài 
 Cách kiểm hook trên máy mình (suy luận): sau khi tạo tệp cờ, mở phiên mới và xem thông báo có dòng kiểm cờ không, rồi hỏi một câu bình thường xem câu trả lời có đổi không. Muốn tắt trong phiên thì nói câu tắt; muốn tắt hẳn thì xoá tệp. Nếu dùng nhiều công cụ, lưu ý mỗi công cụ có thể tìm tệp cờ ở một thư mục khác nhau, như mã cho thấy với Copilot [S4]. Khi gỡ plugin, kiểm xem tệp cờ còn sót không.
 
 ## Đánh giá kèm kho
+
+Nói gọn: dự án tự chấm thì điểm tăng và lỗi nặng (họ gọi là lỗi chặn) giảm, nhưng vì còn lỗi nặng nên chưa đạt chuẩn phát hành của chính họ.
 
 Kho có kết quả một lần chạy: 14 tình huống, 3 lượt mỗi tình huống, điểm có trọng số tăng từ 4,045 lên 4,473; lỗi chặn giảm từ 7 còn 3, nhưng **cổng phát hành trượt** vì vẫn còn lỗi chặn [S5]. Tác giả ghi cả trường hợp kỹ năng thua và điểm yếu của cổng, đó là điểm cộng về trung thực.
 
