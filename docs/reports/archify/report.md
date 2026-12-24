@@ -6,6 +6,27 @@ date: 2026-10-25
 ---
 # Archify: kỹ năng agent vẽ sơ đồ HTML có kiểm chứng
 
+## Dành cho người mới
+
+Phần này viết thêm cho người đọc phổ thông. Lệnh lấy từ README ở commit đã ghim [S1]; nhận định về đối tượng, độ khó và chi phí là **suy luận** của người viết. Người viết chưa cài và chưa chạy công cụ.
+
+- **Là gì:** bạn mô tả một hệ thống bằng lời, trợ lý AI dùng Archify để vẽ thành sơ đồ trong một tệp HTML mở bằng trình duyệt.
+- **Ai nên đọc tiếp:** người cần sơ đồ kỹ thuật và đã dùng Claude Code, Codex, Cursor hoặc OpenCode. Chỉ cần vẽ sơ đồ đơn giản thì công cụ vẽ kéo thả dễ hơn.
+- **Chi phí:** công cụ mã nguồn mở, miễn phí. Trợ lý AI đi kèm có thể tính phí theo gói hoặc lượng dùng.
+- **Độ khó:** trung bình: cần Node.js 18 trở lên, Terminal và một trợ lý viết mã.
+
+**Thử lần đầu**
+
+1. Cài Node.js (nodejs.org).
+2. Chạy trong Terminal: `npx skills add tt-a1i/archify -g`.
+3. Gửi cho trợ lý câu mẫu của README: “Use Archify to diagram a web request: Browser calls the API, the API checks Redis, and a cache miss queries PostgreSQL and fills the cache.”
+
+Các lệnh có `cd archify` ở phần sau chỉ dùng khi bạn tải mã nguồn của repo về; bước cài ở trên không tạo thư mục đó trong dự án của bạn.
+
+**Dấu hiệu đã chạy được:** trợ lý trả về một tệp HTML; mở bằng trình duyệt thấy sơ đồ.
+
+**Từ cần biết:** **skill**: tệp hướng dẫn cho trợ lý AI. **CLI**: công cụ gõ lệnh. **JSON**: định dạng dữ liệu dạng chữ. **commit**: một mốc lưu của mã nguồn.
+
 ## Tóm tắt
 
 Archify là gì, có đáng tin để dùng không, và cần cẩn thận chỗ nào? Câu trả lời ngắn: đây là một **kỹ năng (skill) cho agent lập trình**, không phải thư viện để import và cũng không phải ứng dụng vẽ. Nó gồm một tệp hướng dẫn `SKILL.md` dành cho agent và một công cụ dòng lệnh Node.js không cần gói ngoài khi chạy; công cụ nhận một bản mô tả hệ thống dạng JSON có kiểu (typed JSON IR) và trả về **một tệp HTML đứng riêng** chứa sơ đồ tương tác được [S1] [S2] [S17]. Có mười loại sơ đồ (kiến trúc, quy trình, tuần tự, luồng dữ liệu, vòng đời, ERD, lớp, cây, dòng thời gian, thác thời gian) và từ bản 3.2.0 có thêm "trang trả lời một trang" (explainer) [S2] [S5].

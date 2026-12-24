@@ -1,0 +1,26 @@
+{
+  "canvas": "https://moda.app/canvas/cb13e16e-dae7-46dd-98c2-97fc5154e5b8?source=agent",
+  "canvas_id": "cvs_6B2FGPXPQ78VESHGMQZH8N9SDR",
+  "pages": 9,
+  "built": "2026-12-23",
+  "brand_kit": null,
+  "source": {
+    "repo": "https://github.com/jeecgboot/JeecgBoot",
+    "commit": "909c804",
+    "data_date": "2026-12-23"
+  },
+  "status": "done",
+  "slides_json_sha256": "7a9f0a230fa777913b6114ac5576f8f8502b19cca322bd2a0de38b9463032f0a",
+  "artifacts": {
+    "jeecgboot.pptx": "85ea8961168b211485de31d7b6ba4db243902456bb2a9567e7da1fe754189ac0"
+  },
+  "design": "Dark navy cover, warm off-white pages with a teal side bar, Be Vietnam Pro on the canvas",
+  "postprocess": [
+    "fonts mapped to Arial",
+    "speaker notes added from slides.json"
+  ],
+  "export_caveats": [
+    "Free-plan Moda export stamps a small moda.app badge on every page (bottom right, near the page number).",
+    "Fonts are referenced by name, not embedded."
+  ]
+}

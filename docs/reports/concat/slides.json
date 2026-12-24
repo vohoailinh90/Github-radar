@@ -1,0 +1,178 @@
+{
+  "title": "Concat: phần mềm dựng video miễn phí chạy ngay trên máy bạn",
+  "subtitle": "Cho người không chuyên, dữ liệu lấy ngày 23/12/2026",
+  "audience": "người không chuyên IT/AI",
+  "language": "vi",
+  "slides": [
+    {
+      "section": "Bìa",
+      "layout": "cover",
+      "title": "Concat",
+      "bullets": [
+        "Dựng video không watermark, không tài khoản, không tải video lên mạng",
+        "Dữ liệu lấy ngày 23/12/2026"
+      ],
+      "n": 1,
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "notes": "Concat. Dựng video không watermark, không tài khoản, không tải video lên mạng Dữ liệu lấy ngày 23/12/2026"
+    },
+    {
+      "section": "Hồ sơ nhanh",
+      "layout": "stats",
+      "title": "Vài con số trước khi quyết định",
+      "bullets": [
+        "Sao: 29.348",
+        "Fork: 3.571",
+        "Issue mở: 423",
+        "Giấy phép: AGPL-3.0",
+        "Bản mới nhất: v0.2.14",
+        "Trạng thái: Beta"
+      ],
+      "n": 2,
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "notes": "Vài con số trước khi quyết định. Sao: 29.348 Fork: 3.571 Issue mở: 423 Giấy phép: AGPL-3.0 Bản mới nhất: v0.2.14 Trạng thái: Beta"
+    },
+    {
+      "section": "Nó là gì",
+      "layout": "bullets",
+      "title": "Nó làm được gì",
+      "bullets": [
+        "Cắt ghép nhiều lớp, tiêu đề, hiệu ứng, chuyển cảnh, chỉnh tốc độ, xuất tới 4K.",
+        "AI chạy trên máy: tự tạo phụ đề, tách giọng nói khỏi nhạc hoặc tiếng ồn, xóa nền, đọc văn bản thành tiếng.",
+        "Mô hình AI tải một lần trong phần Settings, sau đó dùng được khi không có mạng.",
+        "Cho người dùng nâng cao: có máy chủ MCP (cổng để trợ lý AI điều khiển phần mềm)."
+      ],
+      "n": 3,
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "notes": "Nó làm được gì. Cắt ghép nhiều lớp, tiêu đề, hiệu ứng, chuyển cảnh, chỉnh tốc độ, xuất tới 4K. AI chạy trên máy: tự tạo phụ đề, tách giọng nói khỏi nhạc hoặc tiếng ồn, xóa nền, đọc văn bản thành tiếng. Mô hình AI tải một lần trong phần Settings, sau đó dùng được khi không có mạng. Cho người dùng nâng cao: có máy chủ MCP (cổng để trợ lý AI điều khiển phần mềm)."
+    },
+    {
+      "section": "Ví dụ",
+      "layout": "bullets",
+      "title": "Hình dung khi dùng",
+      "bullets": [
+        "Ví dụ minh họa: quay video dạy nấu ăn, để Concat tạo phụ đề theo ngôn ngữ bạn nói (hãy thử xem tiếng Việt đạt không), tách tiếng ồn bếp, rồi xuất video dọc cho TikTok.",
+        "Phù hợp: người làm video TikTok, Reels, YouTube, bài giảng quay màn hình; muốn riêng tư và không watermark.",
+        "Chưa nên dùng: cần phần mềm đã ổn định cho sản xuất chuyên nghiệp; cần kho mẫu và nhạc có sẵn kiểu dịch vụ trực tuyến."
+      ],
+      "n": 4,
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "notes": "Hình dung khi dùng. Ví dụ minh họa: quay video dạy nấu ăn, để Concat tạo phụ đề theo ngôn ngữ bạn nói (hãy thử xem tiếng Việt đạt không), tách tiếng ồn bếp, rồi xuất video dọc cho TikTok. Phù hợp: người làm video TikTok, Reels, YouTube, bài giảng quay màn hình; muốn riêng tư và không watermark. Chưa nên dùng: cần phần mềm đã ổn định cho sản xuất chuyên nghiệp; cần kho mẫu và nhạc có sẵn kiểu dịch vụ trực tuyến."
+    },
+    {
+      "section": "Chuẩn bị",
+      "layout": "bullets",
+      "title": "Cần gì trước khi bắt đầu",
+      "bullets": [
+        "Một máy Windows (x86_64), macOS, Linux hoặc điện thoại Android. Dung lượng mô hình AI tùy chọn xem trên trang chủ.",
+        "macOS không mở được bản chưa ký: chạy xattr -dr com.apple.quarantine /Applications/Concat.app trong Terminal."
+      ],
+      "n": 5,
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "notes": "Cần gì trước khi bắt đầu. Một máy Windows (x86_64), macOS, Linux hoặc điện thoại Android. Dung lượng mô hình AI tùy chọn xem trên trang chủ. macOS không mở được bản chưa ký: chạy xattr -dr com.apple.quarantine /Applications/Concat.app trong Terminal."
+    },
+    {
+      "section": "Làm theo",
+      "layout": "bullets",
+      "title": "Các bước bắt đầu",
+      "bullets": [
+        "1. Vào trang chính thức concatapp.com hoặc mục Releases trên GitHub; README cảnh báo bản ở nơi khác, đòi tiền hay có quảng cáo, không phải của dự án.",
+        "2. Tải và cài bản đúng máy. Windows báo SmartScreen (bản chưa ký số): More info › Run anyway, chỉ làm với bản tải từ nguồn chính thức.",
+        "3. Kéo video vào, cắt một đoạn, thử phụ đề tự động (lần đầu sẽ tải mô hình), rồi Export."
+      ],
+      "n": 6,
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "notes": "Các bước bắt đầu. 1. Vào trang chính thức concatapp.com hoặc mục Releases trên GitHub; README cảnh báo bản ở nơi khác, đòi tiền hay có quảng cáo, không phải của dự án. 2. Tải và cài bản đúng máy. Windows báo SmartScreen (bản chưa ký số): More info › Run anyway, chỉ làm với bản tải từ nguồn chính thức. 3. Kéo video vào, cắt một đoạn, thử phụ đề tự động (lần đầu sẽ tải mô hình), rồi Export."
+    },
+    {
+      "section": "Rủi ro",
+      "layout": "bullets",
+      "title": "Đọc trước khi dùng",
+      "bullets": [
+        "Bản beta: giữ bản gốc của video, đừng dựa vào nó cho việc gấp khi chưa thử.",
+        "Windows và macOS chưa ký số, hệ điều hành sẽ cảnh báo; bản Windows trên chip ARM đang tạm ngưng.",
+        "Giấy phép: AGPL-3.0; muốn đưa mã vào sản phẩm đóng thì có điều kiện theo doanh thu (dưới 100.000 USD/năm miễn phí, trên đó mua giấy phép). Dựng video của riêng bạn không liên quan.",
+        "Nhân bản giọng nói: chỉ dùng giọng của mình hoặc người đã đồng ý.",
+        "README có mục nhà tài trợ trả phí; đó là quảng cáo."
+      ],
+      "n": 7,
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "notes": "Đọc trước khi dùng. Bản beta: giữ bản gốc của video, đừng dựa vào nó cho việc gấp khi chưa thử. Windows và macOS chưa ký số, hệ điều hành sẽ cảnh báo; bản Windows trên chip ARM đang tạm ngưng. Giấy phép: AGPL-3.0; muốn đưa mã vào sản phẩm đóng thì có điều kiện theo doanh thu (dưới 100.000 USD/năm miễn phí, trên đó mua giấy phép). Dựng video của riêng bạn không liên quan. Nhân bản giọng nói: chỉ dùng giọng của mình hoặc người đã đồng ý. README có mục nhà tài trợ trả phí; đó là quảng cáo."
+    },
+    {
+      "section": "Thuật ngữ",
+      "layout": "bullets",
+      "title": "Từ cần biết",
+      "bullets": [
+        "Mã nguồn mở: ai cũng xem được mã",
+        "Watermark: dấu chìm đè lên video",
+        "Beta: bản thử, còn lỗi",
+        "MCP: chuẩn nối trợ lý AI với công cụ",
+        "Ký số: chứng nhận tệp đến từ đúng người phát hành",
+        "AGPL: giấy phép buộc công khai mã nếu bạn sửa và cung cấp cho người khác"
+      ],
+      "n": 8,
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "notes": "Từ cần biết. Mã nguồn mở: ai cũng xem được mã Watermark: dấu chìm đè lên video Beta: bản thử, còn lỗi MCP: chuẩn nối trợ lý AI với công cụ Ký số: chứng nhận tệp đến từ đúng người phát hành AGPL: giấy phép buộc công khai mã nếu bạn sửa và cung cấp cho người khác"
+    },
+    {
+      "section": "Nguồn",
+      "layout": "bullets",
+      "title": "Nguồn và giới hạn",
+      "bullets": [
+        "Repo: github.com/jub0t/Concat (commit 3188d86)",
+        "Số liệu lấy ngày 23/12/2026",
+        "Người viết chưa cài và chưa chạy công cụ",
+        "Nguồn đầy đủ: report.md đi kèm"
+      ],
+      "n": 9,
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "notes": "Nguồn và giới hạn. Repo: github.com/jub0t/Concat (commit 3188d86) Số liệu lấy ngày 23/12/2026 Người viết chưa cài và chưa chạy công cụ Nguồn đầy đủ: report.md đi kèm"
+    }
+  ]
+}

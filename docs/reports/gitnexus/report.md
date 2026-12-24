@@ -6,6 +6,25 @@ date: 2026-10-24
 ---
 # GitNexus: biến cả codebase thành đồ thị tri thức cho AI agent
 
+## Dành cho người mới
+
+Phần này viết thêm cho người đọc phổ thông. Lệnh lấy từ README ở commit đã ghim [S1]; nhận định về đối tượng, độ khó và chi phí là **suy luận** của người viết. Người viết chưa cài và chưa chạy công cụ.
+
+- **Là gì:** công cụ lập “bản đồ” một dự án mã: hàm nào gọi hàm nào, để trợ lý AI biết sửa một chỗ sẽ ảnh hưởng đâu.
+- **Ai nên đọc tiếp:** lập trình viên làm với dự án mã lớn. Người không viết mã có thể bỏ qua.
+- **Chi phí:** chỉ dùng phi thương mại miễn phí (giấy phép PolyForm Noncommercial); dùng cho việc kinh doanh cần giấy phép riêng. Trợ lý AI đi kèm có thể tính phí riêng.
+- **Độ khó:** khó: cần Node.js 22.18 trở lên (dòng 22.x) hoặc 24.11 trở lên, Git và quen Terminal.
+
+**Thử lần đầu**
+
+1. Mở Terminal ở thư mục gốc của một dự án thử.
+2. Chạy `npx gitnexus analyze` để lập chỉ mục. Lệnh này còn ghi thêm tệp `AGENTS.md`, `CLAUDE.md`, skill và hook vào dự án; muốn chỉ lập chỉ mục thì dùng `npx gitnexus analyze --index-only`.
+3. Chạy `npx gitnexus status`.
+
+**Dấu hiệu đã chạy được:** `status` cho biết chỉ mục còn mới hay đã cũ.
+
+**Từ cần biết:** **đồ thị tri thức**: bản đồ các phần mã và quan hệ giữa chúng. **MCP**: chuẩn nối trợ lý AI với công cụ. **monorepo**: nhiều phần mềm trong một kho mã. **index**: dữ liệu đã lập sẵn để tra nhanh.
+
 ## Tóm tắt
 
 GitNexus là gì, dùng vào việc gì, và chỗ nào cần dè dặt? README mô tả nó là công cụ lập chỉ mục một codebase thành đồ thị tri thức gồm symbol, lời gọi, phụ thuộc và luồng thực thi; coding agent hỏi đồ thị đó qua công cụ MCP, dòng lệnh hoặc giao diện web [S1]. Bộ lập chỉ mục chạy cục bộ và không dùng LLM [S1]. Về hình thức, đây là một monorepo TypeScript: gói npm `gitnexus` (CLI, MCP server, API HTTP, bộ lập chỉ mục), giao diện web React và một gói kiểu dùng chung [S4] [S3]. Gói npm ở phiên bản 1.6.12 và đòi hỏi Node 22.18 trở lên (nhánh 22) hoặc 24.11 trở lên [S13].
@@ -14,7 +33,7 @@ Bài này đọc repo theo ba tầng. Tầng một là ý tưởng và cách dù
 
 Mỗi khẳng định trong bài mang một trong ba nhãn. **Nguồn: repo** nghĩa là đọc trực tiếp từ file của repo ở commit d8a256a (24/10/2026). **Người viết đếm** nghĩa là một con số tính bằng lệnh trên bản đã tải về, và bài nói rõ đếm cái gì. **Suy luận** là nhận xét của người viết, không phải lời của tác giả repo. Bài **chưa chạy** công cụ nào: mọi mô tả hành vi là đọc mã và tài liệu, không phải kết quả thực nghiệm.
 
-Ba ý đáng mang theo. Thứ nhất, giá trị của GitNexus nằm ở chỗ đồ thị được tính trước, nên agent hỏi "ai gọi hàm này" và "sửa nó ảnh hưởng gì" bằng một lời gọi thay vì nhiều lượt grep [S2]. Thứ hai, repo tự đặt nguyên tắc "chính xác hơn đầy đủ": bỏ sót một route là giới hạn độ phủ, còn bịa ra một route là nói sai sự thật, và kết quả luôn kèm độ tin cậy [S3]. Thứ ba, trước khi dùng trong công việc có thu tiền hoặc mở máy chủ ra ngoài mạng, hãy đọc giấy phép PolyForm Noncommercial và phần bảo mật của tài liệu triển khai [S8] [S7].
+Ba ý đáng mang theo. Thứ nhất, giá trị của GitNexus nằm ở chỗ đồ thị được tính trước, nên agent hỏi "ai gọi hàm này" và "sửa nó ảnh hưởng gì" bằng một lời gọi thay vì nhiều lượt grep [S2]. Thứ hai, repo tự đặt nguyên tắc "chính xác hơn đầy đủ": bỏ sót một route là giới hạn độ phủ, còn bịa ra một route là nói sai sự thật, và `impact` và `context` trả kèm độ tin cậy [S3]. Thứ ba, trước khi dùng trong công việc có thu tiền hoặc mở máy chủ ra ngoài mạng, hãy đọc giấy phép PolyForm Noncommercial và phần bảo mật của tài liệu triển khai [S8] [S7].
 
 ## Repo này là gì
 
@@ -126,7 +145,7 @@ Ba ý đáng mang theo. Thứ nhất, giá trị của GitNexus nằm ở chỗ 
 
 ## Điều cần nhớ
 
-Bốn điều đáng mang theo. Một: GitNexus tính sẵn đồ thị để agent hỏi "ai gọi" và "ảnh hưởng gì" bằng một lời gọi, và kết quả luôn kèm độ tin cậy [S2] [S3]. Hai: mọi con số cấu trúc quan trọng trong bài (20 phase, 19 công cụ, 35 loại node, 33 loại quan hệ, 18 ngôn ngữ) đều lấy từ mã, và chúng lệch với tài liệu kiến trúc, nên khi hai nguồn mâu thuẫn hãy tin mã [S9] [S6] [S10] [S11] [S3]. Ba: giấy phép PolyForm Noncommercial không cho dùng thương mại nếu chưa có giấy phép riêng [S8]. Bốn: máy chủ `serve` chưa tự xác thực, nên đặt nó sau proxy có token trước khi mở ra mạng [S7] [S5].
+Bốn điều đáng mang theo. Một: GitNexus tính sẵn đồ thị để agent hỏi "ai gọi" và "ảnh hưởng gì" bằng một lời gọi, và `impact` và `context` trả kèm độ tin cậy [S2] [S3]. Hai: mọi con số cấu trúc quan trọng trong bài (20 phase, 19 công cụ, 35 loại node, 33 loại quan hệ, 18 ngôn ngữ) đều lấy từ mã, và chúng lệch với tài liệu kiến trúc, nên khi hai nguồn mâu thuẫn hãy tin mã [S9] [S6] [S10] [S11] [S3]. Ba: giấy phép PolyForm Noncommercial không cho dùng thương mại nếu chưa có giấy phép riêng [S8]. Bốn: máy chủ `serve` chưa tự xác thực, nên đặt nó sau proxy có token trước khi mở ra mạng [S7] [S5].
 
 ## Lưu ý
 

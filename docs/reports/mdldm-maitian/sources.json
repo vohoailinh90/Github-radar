@@ -1,0 +1,26 @@
+{
+  "snapshot_date": "2026-12-23",
+  "sources": [
+    {
+      "id": "S1",
+      "name": "CzzzzzzJ/mdldm-maitian, README.md",
+      "url": "https://github.com/CzzzzzzJ/mdldm-maitian/blob/1912eb1518d1a86545f3b52920214f33217c8709/README.md",
+      "pinned_url": "https://github.com/CzzzzzzJ/mdldm-maitian/blob/1912eb1518d1a86545f3b52920214f33217c8709/README.md",
+      "commit": "1912eb1518d1a86545f3b52920214f33217c8709"
+    },
+    {
+      "id": "S2",
+      "name": "CzzzzzzJ/mdldm-maitian, GitHub, siêu dữ liệu repo: sao 3.311, fork 758, issue mở 6, giấy phép MIT, pushed_at 2026-12-22",
+      "url": "https://github.com/CzzzzzzJ/mdldm-maitian",
+      "pinned_url": null,
+      "commit": null
+    },
+    {
+      "id": "S3",
+      "name": "CzzzzzzJ/mdldm-maitian, agent-install.md",
+      "url": "https://github.com/CzzzzzzJ/mdldm-maitian/blob/1912eb1518d1a86545f3b52920214f33217c8709/agent-install.md",
+      "pinned_url": "https://github.com/CzzzzzzJ/mdldm-maitian/blob/1912eb1518d1a86545f3b52920214f33217c8709/agent-install.md",
+      "commit": "1912eb1518d1a86545f3b52920214f33217c8709"
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "title": "Founder skill: kiểm tra ý tưởng kinh doanh bằng 11 “trợ lý” Claude",
+  "subtitle": "Cho người không chuyên, dữ liệu lấy ngày 23/12/2026",
+  "audience": "người không chuyên IT/AI",
+  "language": "vi",
+  "slides": [
+    {
+      "section": "Bìa",
+      "layout": "cover",
+      "title": "Founder skill",
+      "bullets": [
+        "11 kỹ năng cho Claude giúp soi ý tưởng kinh doanh trước khi bỏ tiền",
+        "Dữ liệu lấy ngày 23/12/2026"
+      ],
+      "n": 1,
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "notes": "Founder skill. 11 kỹ năng cho Claude giúp soi ý tưởng kinh doanh trước khi bỏ tiền Dữ liệu lấy ngày 23/12/2026"
+    },
+    {
+      "section": "Hồ sơ nhanh",
+      "layout": "stats",
+      "title": "Vài con số trước khi quyết định",
+      "bullets": [
+        "Sao: 7.019",
+        "Fork: 935",
+        "Issue mở: 25",
+        "Giấy phép: MIT",
+        "Cập nhật: 07/10/2026",
+        "Thẻ phiên bản: 0"
+      ],
+      "n": 2,
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "notes": "Vài con số trước khi quyết định. Sao: 7.019 Fork: 935 Issue mở: 25 Giấy phép: MIT Cập nhật: 07/10/2026 Thẻ phiên bản: 0"
+    },
+    {
+      "section": "Nó là gì",
+      "layout": "bullets",
+      "title": "Nó làm được gì",
+      "bullets": [
+        "Bạn kể ý tưởng, ví dụ quán matcha bán 6,50 USD một ly. Bộ skill lần lượt: chấm ý tưởng, tìm đối thủ, hỏi người mua giả lập, chọn giá, dựng lời chào hàng, tính lãi lỗ, lập kế hoạch marketing, thương hiệu, vận hành, ra mắt, rồi gộp thành kế hoạch kinh doanh.",
+        "Kết quả được lưu trong thư mục founder/ của dự án; bước sau đọc kết quả bước trước.",
+        "Phần tính toán do 4 công cụ Python chạy, không gọi mạng: lãi mỗi sản phẩm, điểm hòa vốn (mức bán đủ bù chi phí), khoảng giá chấp nhận được và kế hoạch."
+      ],
+      "n": 3,
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "notes": "Nó làm được gì. Bạn kể ý tưởng, ví dụ quán matcha bán 6,50 USD một ly. Bộ skill lần lượt: chấm ý tưởng, tìm đối thủ, hỏi người mua giả lập, chọn giá, dựng lời chào hàng, tính lãi lỗ, lập kế hoạch marketing, thương hiệu, vận hành, ra mắt, rồi gộp thành kế hoạch kinh doanh. Kết quả được lưu trong thư mục founder/ của dự án; bước sau đọc kết quả bước trước. Phần tính toán do 4 công cụ Python chạy, không gọi mạng: lãi mỗi sản phẩm, điểm hòa vốn (mức bán đủ bù chi phí), khoảng giá chấp nhận được và kế hoạch."
+    },
+    {
+      "section": "Ví dụ",
+      "layout": "bullets",
+      "title": "Hình dung khi dùng",
+      "bullets": [
+        "Ví dụ trong repo, với số liệu đầu vào của tác giả (không phải số thật của bạn): mỗi ly lãi 4,76 USD sau chi phí riêng, hòa vốn ở 186 ly/ngày, cần 34.092 USD tiền mặt trước khi tự nuôi được mình.",
+        "Phù hợp: người sắp mở quán, bán sản phẩm hoặc làm dịch vụ nhỏ; muốn có danh sách câu hỏi và phản đối để đem đi hỏi khách thật.",
+        "Chưa nên dùng: muốn dự báo doanh thu đáng tin; chưa dùng Claude; cần số liệu thị trường đã được kiểm chứng."
+      ],
+      "n": 4,
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "notes": "Hình dung khi dùng. Ví dụ trong repo, với số liệu đầu vào của tác giả (không phải số thật của bạn): mỗi ly lãi 4,76 USD sau chi phí riêng, hòa vốn ở 186 ly/ngày, cần 34.092 USD tiền mặt trước khi tự nuôi được mình. Phù hợp: người sắp mở quán, bán sản phẩm hoặc làm dịch vụ nhỏ; muốn có danh sách câu hỏi và phản đối để đem đi hỏi khách thật. Chưa nên dùng: muốn dự báo doanh thu đáng tin; chưa dùng Claude; cần số liệu thị trường đã được kiểm chứng."
+    },
+    {
+      "section": "Chuẩn bị",
+      "layout": "bullets",
+      "title": "Cần gì trước khi bắt đầu",
+      "bullets": [
+        "Claude Code (trợ lý AI chạy trong cửa sổ dòng lệnh) và Python 3.8 trở lên cho các công cụ tính; không cần khóa API, không phải pip install gì. Bộ skill miễn phí, còn bản thân Claude có thể tính phí theo gói bạn dùng.",
+        "Không có Claude Code: dán nội dung một tệp SKILL.md vào đầu cuộc trò chuyện; khi đó mất phần trợ lý phụ và công cụ Python."
+      ],
+      "n": 5,
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "notes": "Cần gì trước khi bắt đầu. Claude Code (trợ lý AI chạy trong cửa sổ dòng lệnh) và Python 3.8 trở lên cho các công cụ tính; không cần khóa API, không phải pip install gì. Bộ skill miễn phí, còn bản thân Claude có thể tính phí theo gói bạn dùng. Không có Claude Code: dán nội dung một tệp SKILL.md vào đầu cuộc trò chuyện; khi đó mất phần trợ lý phụ và công cụ Python."
+    },
+    {
+      "section": "Làm theo",
+      "layout": "bullets",
+      "title": "Các bước bắt đầu",
+      "bullets": [
+        "1. Mở Claude Code, gõ /plugin marketplace add Jakeschincariol/founder-skill rồi Enter (lệnh trong Claude, không phải trong terminal).",
+        "2. Gõ tiếp /plugin install founder-skill@founder-skill.",
+        "3. Gõ /founder-skill:founder-consumer --quick và kể ý tưởng của bạn để thử nhanh."
+      ],
+      "n": 6,
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "notes": "Các bước bắt đầu. 1. Mở Claude Code, gõ /plugin marketplace add Jakeschincariol/founder-skill rồi Enter (lệnh trong Claude, không phải trong terminal). 2. Gõ tiếp /plugin install founder-skill@founder-skill. 3. Gõ /founder-skill:founder-consumer --quick và kể ý tưởng của bạn để thử nhanh."
+    },
+    {
+      "section": "Rủi ro",
+      "layout": "bullets",
+      "title": "Đọc trước khi dùng",
+      "bullets": [
+        "Người mua là giả lập, không phải khách thật. Chính tác giả nói mô hình AI hay dễ dãi, nên coi tỉ lệ mua là mức trần và phải thử với người thật.",
+        "Số liệu chỉ đúng bằng đầu vào. Hỏi giá thật từ nhà cung cấp; thuế và lương hỏi kế toán.",
+        "Tốn hạn mức: bảng người mua mặc định gọi 100 trợ lý phụ; dùng --quick khi thử.",
+        "Không phải tư vấn tài chính, pháp lý hay thuế. “Hội đồng” áp dụng khung lý thuyết đã xuất bản, không phải ý kiến của Hormozi, Thiel hay Jobs."
+      ],
+      "n": 7,
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "notes": "Đọc trước khi dùng. Người mua là giả lập, không phải khách thật. Chính tác giả nói mô hình AI hay dễ dãi, nên coi tỉ lệ mua là mức trần và phải thử với người thật. Số liệu chỉ đúng bằng đầu vào. Hỏi giá thật từ nhà cung cấp; thuế và lương hỏi kế toán. Tốn hạn mức: bảng người mua mặc định gọi 100 trợ lý phụ; dùng --quick khi thử. Không phải tư vấn tài chính, pháp lý hay thuế. “Hội đồng” áp dụng khung lý thuyết đã xuất bản, không phải ý kiến của Hormozi, Thiel hay Jobs."
+    },
+    {
+      "section": "Thuật ngữ",
+      "layout": "bullets",
+      "title": "Từ cần biết",
+      "bullets": [
+        "Skill: tập hướng dẫn viết sẵn cho trợ lý AI",
+        "Trợ lý phụ (sub-agent): một phiên AI con do phiên chính tạo ra",
+        "Terminal: cửa sổ gõ lệnh",
+        "Khóa API: mã bí mật để chương trình dùng dịch vụ",
+        "Điểm hòa vốn: mức bán đủ bù mọi chi phí",
+        "MIT: cho dùng, sửa, chia sẻ miễn phí"
+      ],
+      "n": 8,
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "notes": "Từ cần biết. Skill: tập hướng dẫn viết sẵn cho trợ lý AI Trợ lý phụ (sub-agent): một phiên AI con do phiên chính tạo ra Terminal: cửa sổ gõ lệnh Khóa API: mã bí mật để chương trình dùng dịch vụ Điểm hòa vốn: mức bán đủ bù mọi chi phí MIT: cho dùng, sửa, chia sẻ miễn phí"
+    },
+    {
+      "section": "Nguồn",
+      "layout": "bullets",
+      "title": "Nguồn và giới hạn",
+      "bullets": [
+        "Repo: github.com/Jakeschincariol/founder-skill (commit fd9385b)",
+        "Số liệu lấy ngày 23/12/2026",
+        "Người viết chưa cài và chưa chạy công cụ",
+        "Nguồn đầy đủ: report.md đi kèm"
+      ],
+      "n": 9,
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "notes": "Nguồn và giới hạn. Repo: github.com/Jakeschincariol/founder-skill (commit fd9385b) Số liệu lấy ngày 23/12/2026 Người viết chưa cài và chưa chạy công cụ Nguồn đầy đủ: report.md đi kèm"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "snapshot_date": "2026-12-23",
+  "sources": [
+    {
+      "id": "S1",
+      "name": "Jakeschincariol/founder-skill, README.md",
+      "url": "https://github.com/Jakeschincariol/founder-skill/blob/fd9385b0cfe1b96bebce3898fbd506d73eff5a9d/README.md",
+      "pinned_url": "https://github.com/Jakeschincariol/founder-skill/blob/fd9385b0cfe1b96bebce3898fbd506d73eff5a9d/README.md",
+      "commit": "fd9385b0cfe1b96bebce3898fbd506d73eff5a9d"
+    },
+    {
+      "id": "S2",
+      "name": "Jakeschincariol/founder-skill, GitHub, siêu dữ liệu repo: sao 7.019, fork 935, issue mở 25, giấy phép MIT, pushed_at 2026-10-07",
+      "url": "https://github.com/Jakeschincariol/founder-skill",
+      "pinned_url": null,
+      "commit": null
+    },
+    {
+      "id": "S3",
+      "name": "Jakeschincariol/founder-skill, LICENSE",
+      "url": "https://github.com/Jakeschincariol/founder-skill/blob/fd9385b0cfe1b96bebce3898fbd506d73eff5a9d/LICENSE",
+      "pinned_url": "https://github.com/Jakeschincariol/founder-skill/blob/fd9385b0cfe1b96bebce3898fbd506d73eff5a9d/LICENSE",
+      "commit": "fd9385b0cfe1b96bebce3898fbd506d73eff5a9d"
+    },
+    {
+      "id": "S4",
+      "name": "Jakeschincariol/founder-skill, skills/founder-consumer/SKILL.md",
+      "url": "https://github.com/Jakeschincariol/founder-skill/blob/fd9385b0cfe1b96bebce3898fbd506d73eff5a9d/skills/founder-consumer/SKILL.md",
+      "pinned_url": "https://github.com/Jakeschincariol/founder-skill/blob/fd9385b0cfe1b96bebce3898fbd506d73eff5a9d/skills/founder-consumer/SKILL.md",
+      "commit": "fd9385b0cfe1b96bebce3898fbd506d73eff5a9d"
+    }
+  ]
+}

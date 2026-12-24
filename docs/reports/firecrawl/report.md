@@ -6,6 +6,25 @@ date: 2026-11-08
 ---
 # Firecrawl: API web cho agent, và phần nào thực sự mở
 
+## Dành cho người mới
+
+Phần này viết thêm cho người đọc phổ thông. Lệnh lấy từ README ở commit đã ghim [S1]; nhận định về đối tượng, độ khó và chi phí là **suy luận** của người viết. Người viết chưa cài và chưa chạy công cụ.
+
+- **Là gì:** dịch vụ lấy nội dung trang web thành chữ sạch cho trợ lý AI đọc, ví dụ gom thông tin giá từ vài trang để so sánh.
+- **Ai nên đọc tiếp:** người viết ứng dụng hoặc trợ lý AI cần đọc web. Chỉ cần đọc vài trang thì tự sao chép là đủ.
+- **Chi phí:** bản dịch vụ cần đăng ký và khóa API; bài này không kiểm bảng giá, hãy xem trên firecrawl.dev. Bản tự chạy theo AGPL-3.0 nhưng bạn tự lo máy chủ.
+- **Độ khó:** dùng thử trên web: dễ. Gọi từ chương trình: trung bình. Tự chạy máy chủ: khó.
+
+**Thử lần đầu**
+
+1. Đăng ký ở https://firecrawl.dev để lấy khóa API.
+2. Thử ngay trên trang https://firecrawl.dev/playground, không cần viết mã.
+3. Chỉ thử với trang bạn được phép lấy dữ liệu.
+
+**Dấu hiệu đã chạy được:** trang thử trả về nội dung chữ của địa chỉ bạn nhập.
+
+**Từ cần biết:** **cào (scrape)**: lấy nội dung một trang bằng máy. **crawl**: đi theo liên kết để lấy nhiều trang. **API, khóa API**: cổng cho chương trình gọi dịch vụ, và mã riêng để được gọi. **endpoint**: một địa chỉ của API. **robots.txt**: tệp trang web ghi phần nào không muốn bị lấy tự động.
+
 ## Tóm tắt
 
 Repo này là gì, dùng thế nào, và cần cẩn thận ở đâu? README mô tả Firecrawl là "API để tìm kiếm, cào và tương tác với web ở quy mô lớn", "API ngữ cảnh cho các agent AI", mã nguồn mở và có bản dịch vụ lưu trữ sẵn [S1]. Về hình thức đây là một **monorepo**: `apps/api` là API và các worker, các thư mục `apps/*-sdk` là thư viện khách, cùng một dịch vụ Playwright, hàng đợi trên Postgres, Redis và một thư mục ví dụ [S3] [S7]. Cách dùng quen thuộc nhất là lấy khóa API ở dịch vụ lưu trữ, rồi gọi `search`, `scrape`, `crawl`, `map` hoặc `agent` qua REST hay SDK; cách thứ hai là tự lưu trữ bằng Docker Compose [S1] [S6].

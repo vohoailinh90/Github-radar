@@ -1,0 +1,26 @@
+{
+  "canvas": "https://moda.app/canvas/b43c8dd9-337e-441b-bfde-df9350a71a98?source=agent",
+  "canvas_id": "cvs_5M7J6XJCVY8GDVZQPZJD8AE6MR",
+  "pages": 9,
+  "built": "2026-12-23",
+  "brand_kit": null,
+  "source": {
+    "repo": "https://github.com/CzzzzzzJ/mdldm-maitian",
+    "commit": "1912eb1",
+    "data_date": "2026-12-23"
+  },
+  "status": "done",
+  "slides_json_sha256": "6dc34fd01aea558b144b42402a4796843d7fe90ab53e2a99c3a4191dac3fa76d",
+  "artifacts": {
+    "mdldm-maitian.pptx": "58db6887f6e98c9febc5bde81281de4f482cee88f371928d002b7d09599ea4dc"
+  },
+  "design": "Dark navy cover, warm off-white pages with a teal side bar, Be Vietnam Pro on the canvas",
+  "postprocess": [
+    "fonts mapped to Arial",
+    "speaker notes added from slides.json"
+  ],
+  "export_caveats": [
+    "Free-plan Moda export stamps a small moda.app badge on every page (bottom right, near the page number).",
+    "Fonts are referenced by name, not embedded."
+  ]
+}

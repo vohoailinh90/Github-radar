@@ -1,0 +1,26 @@
+{
+  "canvas": "https://moda.app/canvas/d86ae8af-7e54-4bf2-ad85-a8af50ffd0a9?source=agent",
+  "canvas_id": "cvs_6RDBMAYZJM9FSAV1D8NX8FZM59",
+  "pages": 9,
+  "built": "2026-12-23",
+  "brand_kit": null,
+  "source": {
+    "repo": "https://github.com/Jakeschincariol/founder-skill",
+    "commit": "fd9385b",
+    "data_date": "2026-12-23"
+  },
+  "status": "done",
+  "slides_json_sha256": "9c6fc3ecc9c19c32db65a1058710c696f5ff5706bd7d36d94d11f56aba046519",
+  "artifacts": {
+    "founder-skill.pptx": "981dedd03000a1b8d009995e9b039d7888b5bfff891a1ceeafa84675527e0e3e"
+  },
+  "design": "Dark navy cover, warm off-white pages with a teal side bar, Be Vietnam Pro on the canvas",
+  "postprocess": [
+    "fonts mapped to Arial",
+    "speaker notes added from slides.json"
+  ],
+  "export_caveats": [
+    "Free-plan Moda export stamps a small moda.app badge on every page (bottom right, near the page number).",
+    "Fonts are referenced by name, not embedded."
+  ]
+}

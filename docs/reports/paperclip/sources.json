@@ -1,0 +1,26 @@
+{
+  "snapshot_date": "2026-12-23",
+  "sources": [
+    {
+      "id": "S1",
+      "name": "paperclipai/paperclip, README.md",
+      "url": "https://github.com/paperclipai/paperclip/blob/c0ad5627a5023828fcd05818270334923fa27b06/README.md",
+      "pinned_url": "https://github.com/paperclipai/paperclip/blob/c0ad5627a5023828fcd05818270334923fa27b06/README.md",
+      "commit": "c0ad5627a5023828fcd05818270334923fa27b06"
+    },
+    {
+      "id": "S2",
+      "name": "paperclipai/paperclip, GitHub, siêu dữ liệu repo: sao 123.895, fork 20.687, issue mở 7.017, giấy phép MIT, pushed_at 2026-12-23",
+      "url": "https://github.com/paperclipai/paperclip",
+      "pinned_url": null,
+      "commit": null
+    },
+    {
+      "id": "S3",
+      "name": "paperclipai/paperclip, LICENSE",
+      "url": "https://github.com/paperclipai/paperclip/blob/c0ad5627a5023828fcd05818270334923fa27b06/LICENSE",
+      "pinned_url": "https://github.com/paperclipai/paperclip/blob/c0ad5627a5023828fcd05818270334923fa27b06/LICENSE",
+      "commit": "c0ad5627a5023828fcd05818270334923fa27b06"
+    }
+  ]
+}
