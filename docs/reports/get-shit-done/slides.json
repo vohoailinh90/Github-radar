@@ -1,0 +1,472 @@
+{
+ "title": "GSD: đặc tả trước, rồi mới giao cho agent",
+ "subtitle": "Đọc repo gsd-build/get-shit-done ở commit bdcaab2c752d",
+ "slides": [
+  {
+   "title": "Mục lục",
+   "section": "Dành cho người mới",
+   "chapter": "Mục lục",
+   "sources": [],
+   "layout": "contents",
+   "tone": "light",
+   "bullets": [
+    "Bắt đầu: đã lưu trữ, ý chính, hồ sơ nhanh",
+    "Ý tưởng: kiến trúc, ngữ cảnh mới, sáu lệnh",
+    "An toàn: quyền, canh tiêm lệnh, cài đặt",
+    "Cân nhắc: học gì, phản biện, có nên dùng"
+   ],
+   "notes": "Bài đi theo bốn chặng. Trước hết nói rõ kho đã lưu trữ. Rồi ý tưởng đáng học. Phần ba là an toàn. Cuối cùng là mang theo được gì."
+  },
+  {
+   "title": "Đọc trước: kho đã lưu trữ",
+   "section": "Dành cho người mới",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1",
+    "S9"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "dark",
+   "bullets": [
+    "Kho này đã dừng, dự án chuyển sang open-gsd/gsd-core",
+    "GitHub đánh dấu chỉ đọc",
+    "Bài để học ý tưởng, không phải để cài từ đây"
+   ],
+   "notes": "Người viết chưa đọc kho mới và không nói gì về chất lượng của nó."
+  },
+  {
+   "title": "Thử lần đầu cho an toàn",
+   "section": "Dành cho người mới",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1",
+    "S3"
+   ],
+   "layout": "numbered-rows",
+   "tone": "light",
+   "bullets": [
+    "Đừng cài từ kho lưu trữ cho việc thật",
+    "Đọc USER-GUIDE để nắm quy trình",
+    "Muốn dùng: đánh giá kho mới như phần mềm khác",
+    "Thử ý tưởng bằng tay với hai tệp ngắn"
+   ],
+   "notes": "Hai tệp là PROJECT và ROADMAP cho một việc nhỏ. Không cần cài gì."
+  },
+  {
+   "title": "Câu hỏi của bài",
+   "section": "Tóm tắt",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S4",
+    "S7"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "dark",
+   "bullets": [
+    "Một phiên dài làm chất lượng tụt, chia việc ra sao?",
+    "Lưu trạng thái vào tệp, giao mỗi việc cho agent mới",
+    "Đọc kho đã dừng ở commit bdcaab2, chưa chạy"
+   ],
+   "notes": "Câu hỏi này đúng với mọi trợ lý viết mã, không riêng GSD."
+  },
+  {
+   "title": "Hồ sơ nhanh",
+   "section": "Hồ sơ nhanh",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S2",
+    "S4",
+    "S7",
+    "S9"
+   ],
+   "layout": "profile-card",
+   "tone": "light",
+   "bullets": [],
+   "notes": "Số tệp do người viết đếm. Sao thuộc kho cũ.",
+   "facts": [
+    {
+     "label": "Là gì",
+     "text": "Khung đặc tả và điều phối agent"
+    },
+    {
+     "label": "Trạng thái",
+     "text": "Đã lưu trữ, chuyển sang gsd-core"
+    },
+    {
+     "label": "Giấy phép",
+     "text": "MIT, © 2025 Lex Christopherson"
+    },
+    {
+     "label": "Phiên bản trong tệp",
+     "text": "1.50.0-canary.0"
+    },
+    {
+     "label": "Lệnh và agent",
+     "text": "67 tệp lệnh, 33 tệp agent"
+    },
+    {
+     "label": "Phổ biến",
+     "text": "64.005 sao, 5.442 fork (24/12/2026)"
+    }
+   ]
+  },
+  {
+   "title": "Vì sao còn đáng đọc",
+   "section": "Vì sao dự án cũ vẫn đáng đọc",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1",
+    "S4"
+   ],
+   "layout": "card-grid",
+   "tone": "dark",
+   "bullets": [
+    "Ý tưởng đặc tả và ngữ cảnh sạch còn đúng",
+    "Tài liệu kiến trúc và hướng dẫn chi tiết",
+    "Không ai sửa lỗi hay vá bảo mật nữa",
+    "Công cụ đi cùng vẫn thay đổi"
+   ],
+   "notes": "Đọc để học cách viết quy trình cho agent. Đừng cài cho việc thật."
+  },
+  {
+   "title": "Vì sao đặc tả giúp",
+   "section": "Vì sao đặc tả giúp, nói cho người mới",
+   "chapter": "Ý tưởng",
+   "sources": [
+    "S4"
+   ],
+   "layout": "numbered-rows",
+   "tone": "light",
+   "bullets": [
+    "Câu lệnh ngắn giấu hàng chục quyết định",
+    "Viết ra buộc bạn quyết khi sửa còn rẻ",
+    "Cho thước đo để kiểm từng dòng",
+    "Phiên mới đọc đặc tả, không đoán lại"
+   ],
+   "notes": "Đây là kiến thức nền. Việc một dòng thì không cần, việc nhiều ngày thì nên có."
+  },
+  {
+   "title": "Năm lớp xếp chồng",
+   "section": "Kiến trúc trong một hình",
+   "chapter": "Ý tưởng",
+   "sources": [
+    "S4"
+   ],
+   "layout": "lookup-table",
+   "tone": "dark",
+   "bullets": [
+    "Lệnh: thứ bạn gõ",
+    "Quy trình: đọc trạng thái, gọi agent",
+    "Agent: ngữ cảnh mới cho mỗi việc",
+    "Tệp .planning: trạng thái bằng Markdown và JSON"
+   ],
+   "notes": "Không cơ sở dữ liệu, không máy chủ. Người đọc được và git theo dõi được."
+  },
+  {
+   "title": "Mục nát ngữ cảnh",
+   "section": "Ngữ cảnh mới để chống “mục nát ngữ cảnh”",
+   "chapter": "Ý tưởng",
+   "sources": [
+    "S4"
+   ],
+   "layout": "explainer",
+   "tone": "light",
+   "bullets": [
+    "Mỗi agent: cửa sổ sạch",
+    "Điều phối: mỏng",
+    "Giá: đọc lại nền tảng"
+   ],
+   "notes": "Đây là lý do cốt lõi của thiết kế. Cái giá là thêm token.",
+   "body": "Tài liệu kiến trúc nêu nguyên tắc: mỗi agent được gọi nhận **cửa sổ ngữ cảnh sạch**, để tránh chất lượng tụt khi cửa sổ đầy lịch sử tích luỹ [S4]. Tệp điều phối phải **mỏng**: nạp ngữ cảnh, gọi agent, gom kết quả, cập nhật trạng thái [S4]. Theo suy luận của người viết, sửa năm phần trong một phiên thì phần thứ năm phải mang cả bốn phần trước; chia cho năm agent thì không, đổi lại mỗi agent phải **đọc lại nền tảng** và tốn thêm token [S4]."
+  },
+  {
+   "title": "Từ ý tưởng đến PR",
+   "section": "Một dự án đi qua sáu lệnh",
+   "chapter": "Ý tưởng",
+   "sources": [
+    "S3"
+   ],
+   "layout": "flow",
+   "tone": "dark",
+   "bullets": [
+    "new-project: hỏi và lập lộ trình",
+    "discuss-phase: chốt ý thích",
+    "plan-phase: nghiên cứu, kế hoạch",
+    "execute-phase: thực thi",
+    "verify-work rồi ship"
+   ],
+   "notes": "Bạn duyệt lộ trình trước khi có dòng mã nào, và kiểm chấp nhận trước khi mở PR."
+  },
+  {
+   "title": "Phiếu mẫu để tập",
+   "section": "Một phiếu giai đoạn mẫu",
+   "chapter": "Ý tưởng",
+   "sources": [
+    "S3"
+   ],
+   "layout": "lookup-table",
+   "tone": "light",
+   "bullets": [
+    "Mục tiêu: nhập danh bạ, xem lỗi rồi mới lưu",
+    "Không làm: đồng bộ hai chiều, nhập ảnh",
+    "Phải đúng: huỷ thì không lưu gì",
+    "Cách kiểm: tệp mẫu có ba dòng sai"
+   ],
+   "notes": "Đây là mẫu người viết dựng ra, không phải định dạng của GSD."
+  },
+  {
+   "title": "Đừng bỏ qua quyền",
+   "section": "Cảnh báo về quyền",
+   "chapter": "An toàn",
+   "sources": [
+    "S3"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "dark",
+   "bullets": [
+    "Ví dụ trong hướng dẫn chạy claude với --dangerously-skip-permissions",
+    "Đừng dùng trên máy có dữ liệu, khoá hay quyền đẩy mã",
+    "Muốn ít bị hỏi: dùng container bỏ được, không có khoá"
+   ],
+   "notes": "Đây là lời khuyên an toàn của người viết. Cờ đó cho trợ lý chạy lệnh mà không hỏi."
+  },
+  {
+   "title": "Hai hook chỉ cảnh báo",
+   "section": "Lớp canh tiêm lệnh",
+   "chapter": "An toàn",
+   "sources": [
+    "S5",
+    "S12"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "bullets": [
+    "Khi ghi: soát tệp ghi vào .planning",
+    "Khi ghi: cảnh báo, không chặn",
+    "Khi đọc: soát nội dung tệp đọc vào",
+    "Khi đọc: mẫu dò cố định, không bắt hết"
+   ],
+   "notes": "Nội dung đọc từ ngoài có thể ra lệnh cho trợ lý. Hạn chế quyền quan trọng hơn cảnh báo."
+  },
+  {
+   "title": "Cẩn thận với @latest",
+   "section": "Cài đặt và cập nhật trong kho cũ",
+   "chapter": "An toàn",
+   "sources": [
+    "S6",
+    "S8",
+    "S10"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Tài liệu cũ: npx get-shit-done-cc@latest",
+    "Hook kiểm bản mới bằng npm view",
+    "Kho đã dừng: kiểm ai phát hành gói",
+    "Đừng chạy chỉ vì tài liệu bảo"
+   ],
+   "notes": "Người viết chưa kiểm gói npm. Đây là thận trọng, không phải cáo buộc."
+  },
+  {
+   "title": "Đổi token lấy sự tập trung",
+   "section": "Token và chi phí",
+   "chapter": "An toàn",
+   "sources": [
+    "S4"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "bullets": [
+    "Tốn: mỗi agent đọc lại nền tảng",
+    "Tốn: nghiên cứu và kiểm kế hoạch thêm lượt",
+    "Được: ít lạc đề hơn",
+    "Được: ít phải làm lại"
+   ],
+   "notes": "Người viết không đo. Ghi hoá đơn một tuần trước và sau."
+  },
+  {
+   "title": "Nếu đã cài rồi",
+   "section": "Nếu bạn đã cài rồi",
+   "chapter": "An toàn",
+   "sources": [
+    "S3",
+    "S8"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Xem hook của GSD trong settings.json",
+    "Sao lưu rồi mới gỡ",
+    "Tài liệu có hai tên gói khác nhau",
+    "Không chắc ai phát hành: xoá tay"
+   ],
+   "notes": "Chạy npx là tải mã mới từ npm. Xoá tay ít rủi ro hơn khi không chắc."
+  },
+  {
+   "title": "Cam kết thuộc thời kho sống",
+   "section": "Bảo mật khi còn hoạt động",
+   "chapter": "An toàn",
+   "sources": [
+    "S11"
+   ],
+   "layout": "lookup-table",
+   "tone": "light",
+   "bullets": [
+    "Báo riêng: không mở issue công khai",
+    "Phản hồi: hứa trong 48 giờ",
+    "Phạm vi: chạy mã, lộ khoá, hỏng kế hoạch",
+    "Sau lưu trữ: đừng kỳ vọng xử lý"
+   ],
+   "notes": "Đọc chính sách bảo mật của kho tiếp nối trước khi dùng."
+  },
+  {
+   "title": "Bốn thói quen mang theo",
+   "section": "Học gì mang theo",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S3",
+    "S4"
+   ],
+   "layout": "card-grid",
+   "tone": "dark",
+   "bullets": [
+    "Ghi trước: ý định và lộ trình vào tệp",
+    "Ngữ cảnh mới: cho việc đủ lớn",
+    "Duyệt trước: kế hoạch rồi mới mã",
+    "Không tin: nội dung từ ngoài"
+   ],
+   "notes": "Làm được phần lớn bằng vài tệp Markdown và thói quen mở phiên mới."
+  },
+  {
+   "title": "Tự làm bằng tay",
+   "section": "Học gì mang theo",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S3"
+   ],
+   "layout": "flow",
+   "tone": "light",
+   "bullets": [
+    "Viết PROJECT ngắn",
+    "Viết ROADMAP theo giai đoạn",
+    "Duyệt trước khi giao",
+    "Một phiên mới mỗi giai đoạn",
+    "Kiểm rồi mới sang tiếp"
+   ],
+   "notes": "Đây là phiên bản tối giản người viết đề xuất, không cần cài khung nào."
+  },
+  {
+   "title": "Đọc theo thứ tự nào",
+   "section": "Đọc kho lưu trữ sao cho có ích",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S4",
+    "S10"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Kiến trúc trước",
+    "Một lệnh từ đầu đến cuối",
+    "Lịch sử sửa lỗi: chỗ hay hỏng",
+    "Chép ý tưởng, đừng chép mã"
+   ],
+   "notes": "Mã cũ gắn với phiên bản công cụ của thời đó."
+  },
+  {
+   "title": "Phản biện",
+   "section": "Phản biện",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1",
+    "S4"
+   ],
+   "layout": "card-grid",
+   "tone": "light",
+   "bullets": [
+    "Đã lưu trữ: không sửa, không vá",
+    "Agent song song tốn token",
+    "Hàng chục lệnh, khó cho người mới",
+    "Kho mới chưa được đọc"
+   ],
+   "notes": "Không có số đo chất lượng trong các tệp người viết đã đọc."
+  },
+  {
+   "title": "Đáng dùng hay không",
+   "section": "Khi nào đáng dùng",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1",
+    "S3"
+   ],
+   "layout": "lookup-table",
+   "tone": "dark",
+   "bullets": [
+    "Đọc để học: đáng",
+    "Cài cho sản phẩm: không",
+    "Dùng kho tiếp nối: đánh giá như mới",
+    "Người mới: tập bằng tay trước"
+   ],
+   "notes": "Đọc giấy phép, tệp cài đặt và hook của kho mới như một dự án lạ."
+  },
+  {
+   "title": "Điều cần nhớ",
+   "section": "Điều cần nhớ",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1",
+    "S3",
+    "S4"
+   ],
+   "layout": "numbered-rows",
+   "tone": "light",
+   "bullets": [
+    "Kho gsd-build đã lưu trữ",
+    "Ngữ cảnh mới giữ chất lượng",
+    "Đừng bỏ qua quyền trên máy thật",
+    "Đừng chạy @latest khi chưa biết ai phát hành"
+   ],
+   "notes": "Nếu chỉ mang theo một điều: đừng cài từ kho đã dừng."
+  },
+  {
+   "title": "Lưu ý",
+   "section": "Lưu ý",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S2",
+    "S9"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "dark",
+   "bullets": [
+    "Đọc tệp, chưa chạy, chưa đọc kho mới: không phải khuyến nghị cài đặt",
+    "Bản clone ở commit bdcaab2c752d, ngày 31/05/2026",
+    "MIT; số sao lấy ngày 24/12/2026"
+   ],
+   "notes": "Trạng thái kho có thể đã đổi sau ngày đọc."
+  },
+  {
+   "title": "Nguồn tham khảo",
+   "section": "Nguồn tham khảo",
+   "chapter": "Nguồn tham khảo",
+   "sources": [],
+   "layout": "references",
+   "tone": "dark",
+   "bullets": [
+    "S1: README.md",
+    "S2: LICENSE",
+    "S3: USER-GUIDE.md",
+    "S4: ARCHITECTURE.md",
+    "S5: gsd-prompt-guard.js",
+    "S6: check-update-worker.js",
+    "S7: package.json",
+    "S8: README.pt-BR.md",
+    "S9: GitHub API",
+    "S10: CHANGELOG.md",
+    "S11: SECURITY.md",
+    "S12: read-scanner.js"
+   ],
+   "notes": "Mỗi nguồn là liên kết tới đúng tệp ở commit đã ghim; bấm để mở và tự đối chiếu với điều bài nói. Số sao và fork lấy từ GitHub ở ngày đọc và thay đổi theo thời gian."
+  }
+ ]
+}
