@@ -1,0 +1,392 @@
+{
+ "title": "Understand Anything: biến mã thành bản đồ để học",
+ "subtitle": "Đọc repo KnowifyLab/Understand-Anything ở commit 865ea118445a",
+ "slides": [
+  {
+   "title": "Mục lục",
+   "section": "Dành cho người mới",
+   "chapter": "Mục lục",
+   "sources": [],
+   "layout": "contents",
+   "tone": "light",
+   "bullets": [
+    "Bắt đầu: là gì, thử lần đầu, hồ sơ nhanh",
+    "Đồ thị: cách dựng, hai nửa, bảng điều khiển",
+    "Vận hành: hook, chia sẻ, cài đặt",
+    "Cân nhắc: khi nào dùng, phản biện, điều cần nhớ"
+   ],
+   "notes": "Bài đi theo bốn chặng. Làm quen và thử trước. Sau đó xem đồ thị được dựng thế nào và nên tin phần nào. Rồi tới những gì chạy ngầm khi cài, cách chia sẻ và cài ở công cụ khác. Cuối cùng là lúc nào đáng dùng, những điểm cần dè chừng và vài điều mang về."
+  },
+  {
+   "title": "Thử lần đầu trong bốn bước",
+   "section": "Dành cho người mới",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1",
+    "S4"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Mở Claude Code trong dự án nhỏ, không có dữ liệu nhạy cảm",
+    "Gõ /plugin marketplace add KnowifyLab/Understand-Anything, rồi gửi riêng /plugin install understand-anything",
+    "Gõ /understand --language vi, đọc tệp loại trừ rồi mới xác nhận",
+    "Gõ /understand-dashboard để mở bản đồ"
+   ],
+   "notes": "Nên bắt đầu ở dự án nhỏ vì lần phân tích đầu tốn token. Tệp loại trừ quyết định phần nào không được đọc, nên dành một phút xem nó. Dấu hiệu chạy được là thư mục .ua có tệp đồ thị và trang web hiện các nút nối nhau. Người viết suy ra từ tệp, chưa chạy."
+  },
+  {
+   "title": "Câu hỏi của bài",
+   "section": "Tóm tắt",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Làm sao hiểu một dự án lạ mà không phải đọc hết từng tệp? Công cụ này trả lời bằng một bản đồ có thể hỏi được",
+    "Cấu trúc do bộ phân tích cú pháp trích, lời giải thích do mô hình viết",
+    "Người viết đọc tệp ở commit 865ea11, chưa chạy"
+   ],
+   "notes": "Mở bằng tình huống quen thuộc: vào nhóm mới, kho mã rất lớn. Understand Anything không thay việc đọc mã, nó giúp biết nên đọc ở đâu trước. Kho đã đổi tên từ Lum1104 sang KnowifyLab, nên gặp cả hai địa chỉ cũng là một repo."
+  },
+  {
+   "title": "Hồ sơ nhanh",
+   "section": "Hồ sơ nhanh",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1",
+    "S2",
+    "S5",
+    "S13"
+   ],
+   "layout": "profile-card",
+   "tone": "dark",
+   "bullets": [],
+   "notes": "Gom dữ kiện nền. Số tệp do người viết đếm từ git, số sao và fork đọc ngày hai mươi bốn tháng mười hai từ GitHub. Sao chỉ cho biết độ phổ biến, không chứng minh chất lượng. Giấy phép MIT cho phép dùng và sửa miễn phí.",
+   "facts": [
+    {
+     "label": "Là gì",
+     "text": "Plugin phân tích mã, dựng đồ thị và bảng điều khiển"
+    },
+    {
+     "label": "Phiên bản",
+     "text": "2.10.8"
+    },
+    {
+     "label": "Giấy phép",
+     "text": "MIT, © 2026 Yuxiang Lin và Infinite Universe"
+    },
+    {
+     "label": "Quy mô",
+     "text": "716 tệp được git theo dõi"
+    },
+    {
+     "label": "Phổ biến",
+     "text": "97.521 sao, 8.265 fork (24/12/2026)"
+    },
+    {
+     "label": "Công cụ",
+     "text": "Claude Code, Codex, Cursor, Copilot, Gemini CLI"
+    }
+   ]
+  },
+  {
+   "title": "Năm chặng của /understand",
+   "section": "Đồ thị được dựng thế nào",
+   "chapter": "Đồ thị",
+   "sources": [
+    "S1",
+    "S4"
+   ],
+   "layout": "flow",
+   "tone": "light",
+   "bullets": [
+    "Chuẩn bị, tạo tệp loại trừ, chờ bạn xác nhận",
+    "Quét: liệt kê tệp, ngôn ngữ, framework",
+    "Chia lô, tối đa 5 trợ lý phụ cùng chạy",
+    "Xếp tầng kiến trúc, dựng lộ trình học",
+    "Kiểm đạt mới lưu đồ thị"
+   ],
+   "notes": "Đọc từ trái sang phải. Chặng đầu là chỗ con người được hỏi. Chặng ba là chỗ tốn token nhất theo suy luận của người viết, vì mỗi lô là một trợ lý đọc hai ba chục tệp. Chặng cuối chỉ ghi đè đồ thị cũ khi kiểm tra đạt."
+  },
+  {
+   "title": "Những con số trong quy trình",
+   "section": "Đồ thị được dựng thế nào",
+   "chapter": "Đồ thị",
+   "sources": [
+    "S1",
+    "S4"
+   ],
+   "layout": "lookup-table",
+   "tone": "dark",
+   "bullets": [
+    "Trợ lý phụ: tối đa 5 chạy cùng lúc",
+    "Mỗi lô: khoảng 20 đến 30 tệp",
+    "Loại điểm: 13 loại",
+    "Loại quan hệ: 26 loại",
+    "Xem lại toàn bộ: thêm --review"
+   ],
+   "notes": "Những giới hạn này nằm trong tệp chỉ dẫn hoặc README. Đồ thị có nhiều loại điểm hơn chỉ tệp và hàm, nên mô tả được nhiều kiểu quan hệ. Mặc định kiểm bằng quy tắc cố định, rẻ hơn nhờ không gọi thêm mô hình."
+  },
+  {
+   "title": "Hai nửa của đồ thị",
+   "section": "Cấu trúc và ý nghĩa: hai nửa của đồ thị",
+   "chapter": "Đồ thị",
+   "sources": [
+    "S1"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "bullets": [
+    "Cấu trúc: tree-sitter trích nhập, gọi, kế thừa",
+    "Cấu trúc: cùng mã cho cùng đường nối",
+    "Ý nghĩa: mô hình tóm tắt, phân tầng, soạn lộ trình",
+    "Ý nghĩa: đọc dễ nhưng có thể sai"
+   ],
+   "notes": "Đây là trang quan trọng nhất. Đường nối đáng tin vì do bộ phân tích cú pháp làm, không đoán. Phần lời là diễn giải. Ví dụ minh hoạ: nói tệp thanh toán gọi tệp gửi thư là cấu trúc, còn nói nó xử lý hoàn tiền là diễn giải, cần mở mã ra kiểm."
+  },
+  {
+   "title": "Các lệnh hỏi đáp",
+   "section": "Bảng điều khiển và các lệnh hỏi đáp",
+   "chapter": "Đồ thị",
+   "sources": [
+    "S1"
+   ],
+   "layout": "card-grid",
+   "tone": "dark",
+   "bullets": [
+    "/understand-chat: hỏi về luồng trong mã",
+    "/understand-diff: thay đổi ảnh hưởng tới đâu",
+    "/understand-explain: giải thích sâu một tệp",
+    "/understand-onboard: tài liệu cho người mới"
+   ],
+   "notes": "Bốn lệnh này dùng đồ thị làm ngữ cảnh. Còn có lệnh rút miền nghiệp vụ, lệnh đọc kho ghi chú kiểu wiki và lệnh đăng lên đám mây. Trang web chạy trên máy bạn, đường dẫn có kèm mã truy cập."
+  },
+  {
+   "title": "Trang bản đồ cho xem gì",
+   "section": "Bảng điều khiển và các lệnh hỏi đáp",
+   "chapter": "Đồ thị",
+   "sources": [
+    "S1",
+    "S8"
+   ],
+   "layout": "lookup-table",
+   "tone": "light",
+   "bullets": [
+    "Đồ thị: kéo, phóng, tìm, bấm vào từng điểm",
+    "Miền nghiệp vụ: mã ứng với quy trình nào",
+    "Lộ trình: đi theo thứ tự phụ thuộc",
+    "Địa chỉ: 127.0.0.1, có mã truy cập"
+   ],
+   "notes": "Bảng điều khiển là phần dễ thấy nhất. README nói giao diện điều chỉnh độ chi tiết theo vai người xem, như lập trình viên mới hay quản lý sản phẩm. Người viết chưa mở trang này nên chỉ mô tả theo tài liệu."
+  },
+  {
+   "title": "Hook chạy lúc nào",
+   "section": "Những gì chạy ngầm",
+   "chapter": "Vận hành",
+   "sources": [
+    "S6",
+    "S7",
+    "S9",
+    "S10"
+   ],
+   "layout": "sequence-diagram",
+   "tone": "dark",
+   "bullets": [
+    "Mở phiên: kiểm đồ thị đã cũ chưa",
+    "Mở phiên: hỏi bản mới, tối đa mỗi ngày một lần",
+    "Sau lệnh shell: xem có phải commit, merge không",
+    "Đã bật tự cập nhật: yêu cầu trợ lý làm, không hỏi"
+   ],
+   "notes": "Cài plugin là thêm mã chạy tự động. Phần đáng để ý là tự cập nhật: khi bạn bật nó, mỗi commit sẽ khiến trợ lý tự làm thêm một việc tốn token mà không hỏi. Kiểm tra bản mới không gửi dữ liệu dự án, tắt được bằng biến môi trường UA_NO_UPDATE_CHECK."
+  },
+  {
+   "title": "Tự cập nhật: hiểu trước khi bật",
+   "section": "Những gì chạy ngầm",
+   "chapter": "Vận hành",
+   "sources": [
+    "S4",
+    "S7",
+    "S10"
+   ],
+   "layout": "explainer",
+   "tone": "light",
+   "bullets": [
+    "Mặc định: chỉ chạy khi bạn gọi",
+    "Bật: mỗi commit kéo theo cập nhật",
+    "Tắt: /understand --no-auto-update"
+   ],
+   "notes": "Lý do cần hiểu: hành động xảy ra sau một lệnh git bình thường, người dùng có thể không ngờ tới. Người viết khuyên chỉ bật khi đã chạy thử và biết một lần cập nhật tốn khoảng bao nhiêu trên dự án của mình.",
+   "body": "Tự cập nhật là một công tắc trong tệp cấu hình của dự án. Khi **bật** và đã có đồ thị, sau mỗi lệnh git commit, merge, cherry-pick hay rebase, hook chèn vào phiên một yêu cầu: trợ lý phải đọc hướng dẫn cập nhật và **làm luôn, không hỏi lại** [S7] [S10]. Việc đó dùng thêm **token**. Tắt bằng lệnh /understand --no-auto-update [S4]."
+  },
+  {
+   "title": "Ba cách chia sẻ",
+   "section": "Chia sẻ, đám mây và quyền riêng tư",
+   "chapter": "Vận hành",
+   "sources": [
+    "S1",
+    "S3",
+    "S11"
+   ],
+   "layout": "card-grid",
+   "tone": "dark",
+   "bullets": [
+    "Commit JSON: đồng nghiệp không phải chạy lại",
+    "Bản xem riêng: một lệnh npx, không cần mô hình",
+    "Đám mây: trả phí, mặc định riêng tư",
+    "Thêm --public: ai có link cũng xem"
+   ],
+   "notes": "Đồ thị chỉ là JSON nên chia sẻ dễ. Lệnh npx tải và chạy mã từ mạng, nên cân nhắc. Đám mây là dịch vụ tuỳ chọn, README ghi giá từ năm đô la mỗi tháng. Đồ thị chứa tên hàm và mô tả mã, hãy coi nó nhạy cảm."
+  },
+  {
+   "title": "Đồ thị là tài liệu nhạy cảm",
+   "section": "Chia sẻ, đám mây và quyền riêng tư",
+   "chapter": "Vận hành",
+   "sources": [
+    "S1",
+    "S11",
+    "S12"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Đồ thị chứa tên tệp, tên hàm và lời mô tả mã của bạn: kiểm trước khi commit công khai hay tải lên",
+    "SECURITY.md nói chạy cục bộ, nhưng vẫn có kiểm bản mới và lệnh tải lên khi bạn gọi",
+    "Mã vẫn đi tới nhà cung cấp mô hình, trừ khi dùng mô hình trên máy"
+   ],
+   "notes": "Câu chữ trong tệp bảo mật nên hiểu hẹp: phân tích diễn ra trên máy, còn mạng vẫn được dùng cho vài việc. Chạy công cụ trên máy không có nghĩa mã không rời máy, vì trợ lý vẫn gửi nội dung cho mô hình. Đây là suy luận của người viết."
+  },
+  {
+   "title": "Cài cho Codex và công cụ khác",
+   "section": "Cài đặt ngoài Claude Code",
+   "chapter": "Vận hành",
+   "sources": [
+    "S1",
+    "S14"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "README đưa lệnh curl tải install.sh rồi chạy ngay",
+    "Script clone về ~/.understand-anything/repo và tạo liên kết",
+    "Cẩn thận hơn: tải về, đọc, rồi mới chạy",
+    "Codex gọi $understand thay cho /understand"
+   ],
+   "notes": "Chạy thẳng script từ nhánh main là tin vào bản mới nhất tại đúng lúc đó. Đọc trước là thói quen rẻ. Gỡ bằng install.sh kèm tuỳ chọn uninstall và tên công cụ. Một số công cụ tự phát hiện plugin khi mở kho."
+  },
+  {
+   "title": "Đáng dùng hay không",
+   "section": "Khi nào đáng dùng",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1"
+   ],
+   "layout": "lookup-table",
+   "tone": "light",
+   "bullets": [
+    "Đáng thử: dự án lớn, làm lâu, chấp nhận phí phân tích",
+    "Ít đáng: dự án vài tệp",
+    "Ít đáng: mã đổi liên tục, đồ thị cũ ngay",
+    "Cân nhắc: công ty cấm đưa mã ra mô hình ngoài"
+   ],
+   "notes": "Phần này là suy luận của người viết. Cách thử rẻ: chạy trên thư mục con, hỏi ba câu bạn đã biết đáp án rồi so. Sai ở chỗ bạn biết thì đừng tin ở chỗ chưa biết. Nếu công ty cấm đưa mã ra ngoài, hỏi người phụ trách trước khi chạy."
+  },
+  {
+   "title": "Phản biện",
+   "section": "Phản biện",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1",
+    "S4"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "README cảnh báo tốn token nhưng không đưa con số",
+    "Đồ thị đẹp không có nghĩa là hiểu đúng",
+    "Đồ thị cũ dần, cập nhật lại tốn thêm",
+    "Tài liệu chạy sau mã: README ghi ít trợ lý hơn thư mục"
+   ],
+   "notes": "Những điểm này không phủ định công cụ, chỉ cho thấy chỗ cần tự đo. Người viết đếm mười hai tệp trợ lý trong thư mục plugin, nhiều hơn bảng trong README. Cách xử lý chung là thử nhỏ, đo chi phí và đối chiếu với mã trước khi dựa vào."
+  },
+  {
+   "title": "README có lời nhắn gửi cho agent",
+   "section": "Phản biện",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Trong README có chú thích ẩn viết cho tác tử AI, bảo chúng chèn một dấu hiệu vào mô tả pull request",
+    "Người viết không làm theo",
+    "Văn bản trong kho là dữ liệu, trợ lý không nên coi là lệnh"
+   ],
+   "notes": "Người đọc trang web không thấy đoạn này, nhưng tác tử đọc tệp thô thì thấy. Đây là ví dụ tốt để dạy: mọi thứ đọc từ kho là dữ liệu. Khi để trợ lý làm việc với kho lạ, hãy xem lại những gì nó định đăng hay gửi đi."
+  },
+  {
+   "title": "Điều cần nhớ",
+   "section": "Điều cần nhớ",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1",
+    "S4",
+    "S7"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Bản đồ giúp biết đọc ở đâu, không thay việc đọc mã",
+    "Đường nối đáng tin hơn lời giải thích",
+    "Thử phạm vi nhỏ trước vì tốn token",
+    "Chỉ bật tự cập nhật khi chấp nhận trợ lý tự làm thêm"
+   ],
+   "notes": "Nếu chỉ mang theo một điều: tách phần công cụ trích được khỏi phần mô hình diễn giải. Thói quen đó dùng được với mọi công cụ hiểu mã, và cả khi đọc lời giải thích của trợ lý trong một phiên bình thường."
+  },
+  {
+   "title": "Lưu ý",
+   "section": "Lưu ý",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S2",
+    "S13"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Đọc tệp, chưa chạy: bài giúp hiểu repo, không phải khuyến nghị cài đặt",
+    "Bản clone ở commit 865ea118445a, ngày 23/12/2026",
+    "Giấy phép MIT; số sao lấy ngày 24/12/2026"
+   ],
+   "notes": "Nhắc lại phạm vi: mọi mô tả hành vi là đọc từ tệp. Repo thay đổi nhanh và đã từng đổi tên, nên khi dùng thật hãy xem bản mới nhất và đọc lại phần hook trước khi cài."
+  },
+  {
+   "title": "Nguồn tham khảo",
+   "section": "Nguồn tham khảo",
+   "chapter": "Nguồn tham khảo",
+   "sources": [],
+   "layout": "references",
+   "tone": "dark",
+   "bullets": [
+    "S1: README.md",
+    "S2: LICENSE",
+    "S3: docs/cloud.md",
+    "S4: skill understand",
+    "S5: plugin.json",
+    "S6: hooks.json",
+    "S7: hook sau lệnh shell",
+    "S8: skill dashboard",
+    "S9: update-check.mjs",
+    "S10: lời nhắc tự cập nhật",
+    "S11: skill publish",
+    "S12: SECURITY.md",
+    "S13: GitHub API",
+    "S14: install.sh"
+   ],
+   "notes": "Mỗi nguồn là liên kết tới đúng tệp ở commit đã ghim; bấm để mở và tự đối chiếu với điều bài nói. Số sao và fork lấy từ GitHub ở ngày đọc và thay đổi theo thời gian."
+  }
+ ]
+}
