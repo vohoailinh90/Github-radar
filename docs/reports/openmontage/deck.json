@@ -3,7 +3,7 @@
  "pages": 22,
  "built": "2026-12-24",
  "brand_kit": null,
- "slides_json_sha256": "3dd66beab7c912042fec74f8608ffed2bc5bca0762b693ee261dd6758849e80a",
+ "slides_json_sha256": "d3a0761c545b0139cbbf40983f416041c0cad32ead849b6f8ca79a22663797e5",
  "source": {
   "repo": "https://github.com/OpenMontageInc/OpenMontage",
   "commit": "4daa0566053be270ee6109dee0b0c940bcce7301"
@@ -24,7 +24,7 @@
   "pptx_pages": 22
  },
  "artifacts": {
-  "openmontage.pptx": "646732d2ad1a37667b2e13f6ccf7e5f95497503253b6760496159b9e22cd78a2"
+  "openmontage.pptx": "bca3f884a8210d47ea4c7a2673b7474a28419b9e2426cfcb1ffccb3b4ac4fffd"
  },
  "status": "done"
 }
