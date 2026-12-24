@@ -1,0 +1,65 @@
+{
+ "snapshot_date": "2026-12-24",
+ "repo": "https://github.com/hugohe3/ppt-master",
+ "commit": "d9bcead838752b231c214eb954a8a62cfcc00876",
+ "branch": "main",
+ "commit_date": "2026-12-24",
+ "sources": [
+  {
+   "id": "S1",
+   "name": "hugohe3/ppt-master — README.md",
+   "url": "https://github.com/hugohe3/ppt-master/blob/HEAD/README.md",
+   "pinned_url": "https://github.com/hugohe3/ppt-master/blob/d9bcead838752b231c214eb954a8a62cfcc00876/README.md",
+   "commit": "d9bcead838752b231c214eb954a8a62cfcc00876"
+  },
+  {
+   "id": "S2",
+   "name": "hugohe3/ppt-master — LICENSE",
+   "url": "https://github.com/hugohe3/ppt-master/blob/HEAD/LICENSE",
+   "pinned_url": "https://github.com/hugohe3/ppt-master/blob/d9bcead838752b231c214eb954a8a62cfcc00876/LICENSE",
+   "commit": "d9bcead838752b231c214eb954a8a62cfcc00876"
+  },
+  {
+   "id": "S3",
+   "name": "hugohe3/ppt-master — SECURITY.md",
+   "url": "https://github.com/hugohe3/ppt-master/blob/HEAD/SECURITY.md",
+   "pinned_url": "https://github.com/hugohe3/ppt-master/blob/d9bcead838752b231c214eb954a8a62cfcc00876/SECURITY.md",
+   "commit": "d9bcead838752b231c214eb954a8a62cfcc00876"
+  },
+  {
+   "id": "S4",
+   "name": "hugohe3/ppt-master — skills/ppt-master/SKILL.md",
+   "url": "https://github.com/hugohe3/ppt-master/blob/HEAD/skills/ppt-master/SKILL.md",
+   "pinned_url": "https://github.com/hugohe3/ppt-master/blob/d9bcead838752b231c214eb954a8a62cfcc00876/skills/ppt-master/SKILL.md",
+   "commit": "d9bcead838752b231c214eb954a8a62cfcc00876"
+  },
+  {
+   "id": "S5",
+   "name": "hugohe3/ppt-master — skills/ppt-master/requirements.txt",
+   "url": "https://github.com/hugohe3/ppt-master/blob/HEAD/skills/ppt-master/requirements.txt",
+   "pinned_url": "https://github.com/hugohe3/ppt-master/blob/d9bcead838752b231c214eb954a8a62cfcc00876/skills/ppt-master/requirements.txt",
+   "commit": "d9bcead838752b231c214eb954a8a62cfcc00876"
+  },
+  {
+   "id": "S6",
+   "name": "hugohe3/ppt-master — skills/ppt-master/scripts/gemini_watermark_remover.py",
+   "url": "https://github.com/hugohe3/ppt-master/blob/HEAD/skills/ppt-master/scripts/gemini_watermark_remover.py",
+   "pinned_url": "https://github.com/hugohe3/ppt-master/blob/d9bcead838752b231c214eb954a8a62cfcc00876/skills/ppt-master/scripts/gemini_watermark_remover.py",
+   "commit": "d9bcead838752b231c214eb954a8a62cfcc00876"
+  },
+  {
+   "id": "S7",
+   "name": "hugohe3/ppt-master — skills/ppt-master/scripts/attribution_guard.py",
+   "url": "https://github.com/hugohe3/ppt-master/blob/HEAD/skills/ppt-master/scripts/attribution_guard.py",
+   "pinned_url": "https://github.com/hugohe3/ppt-master/blob/d9bcead838752b231c214eb954a8a62cfcc00876/skills/ppt-master/scripts/attribution_guard.py",
+   "commit": "d9bcead838752b231c214eb954a8a62cfcc00876"
+  },
+  {
+   "id": "S8",
+   "name": "hugohe3/ppt-master — GitHub API (86.691 sao, 6.660 fork, ngày 24/12/2026)",
+   "url": "https://github.com/hugohe3/ppt-master",
+   "pinned_url": "https://github.com/hugohe3/ppt-master",
+   "commit": "d9bcead838752b231c214eb954a8a62cfcc00876"
+  }
+ ]
+}

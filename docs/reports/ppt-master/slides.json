@@ -1,0 +1,393 @@
+{
+ "title": "PPT Master: agent làm file PowerPoint sửa được",
+ "subtitle": "Đọc repo hugohe3/ppt-master ở commit d9bcead83875",
+ "slides": [
+  {
+   "title": "Mục lục",
+   "section": "Dành cho người mới",
+   "chapter": "Mục lục",
+   "sources": [],
+   "layout": "contents",
+   "tone": "light",
+   "bullets": [
+    "Bắt đầu: là gì, thử lần đầu, hồ sơ",
+    "Cách làm: sửa được, hai chế độ, cài đặt",
+    "An toàn: dữ liệu, ảnh, giấy phép, bảo mật",
+    "Cân nhắc: kiểm deck, phản biện, có nên dùng"
+   ],
+   "notes": "Bài đi theo bốn chặng: hiểu công cụ, cách làm việc, an toàn và giấy phép, rồi cân nhắc."
+  },
+  {
+   "title": "Thử lần đầu trong bốn bước",
+   "section": "Dành cho người mới",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Tạo môi trường ảo Python riêng",
+    "Cài phụ thuộc từ requirements.txt",
+    "Đặt tài liệu không nhạy cảm vào projects",
+    "Xin 5 trang và duyệt dàn ý trước"
+   ],
+   "notes": "Dấu hiệu tốt: mở trong PowerPoint và sửa được từng khối chữ."
+  },
+  {
+   "title": "Câu hỏi của bài",
+   "section": "Tóm tắt",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1",
+    "S4"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Làm sao để slide do AI tạo vẫn sửa được trong PowerPoint?",
+    "Dựng đối tượng thật thay vì ảnh",
+    "Đọc tệp ở commit d9bcead, chưa chạy"
+   ],
+   "notes": "Đây là khác biệt chính so với công cụ trả về ảnh."
+  },
+  {
+   "title": "Hồ sơ nhanh",
+   "section": "Hồ sơ nhanh",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1",
+    "S2",
+    "S4",
+    "S8"
+   ],
+   "layout": "profile-card",
+   "tone": "dark",
+   "bullets": [],
+   "notes": "Gói chỉ chứa kỹ năng khoảng 23 MB ở trang Releases.",
+   "facts": [
+    {
+     "label": "Là gì",
+     "text": "Kỹ năng tạo PPTX sửa được cho agent"
+    },
+    {
+     "label": "Phiên bản",
+     "text": "8.1.0"
+    },
+    {
+     "label": "Giấy phép",
+     "text": "MIT, © 2025–2026 Hugo He"
+    },
+    {
+     "label": "Cần",
+     "text": "Python 3.10–3.14"
+    },
+    {
+     "label": "Quy mô",
+     "text": "13.317 tệp, khoảng 112 MB"
+    },
+    {
+     "label": "Phổ biến",
+     "text": "86.691 sao, 6.660 fork (24/12/2026)"
+    }
+   ]
+  },
+  {
+   "title": "Ba câu hỏi trước khi giao",
+   "section": "Một bộ slide tốt cần gì, trước cả công cụ",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1"
+   ],
+   "layout": "numbered-rows",
+   "tone": "light",
+   "bullets": [
+    "Ai xem bộ slide này",
+    "Họ cần quyết hay làm gì",
+    "Một câu muốn họ nhớ",
+    "Đọc riêng tiêu đề thành câu chuyện"
+   ],
+   "notes": "Công cụ dựng nhanh nhưng không quyết định bạn muốn nói gì."
+  },
+  {
+   "title": "Vì sao sửa được quan trọng",
+   "section": "Vì sao “sửa được” quan trọng",
+   "chapter": "Cách làm",
+   "sources": [
+    "S1"
+   ],
+   "layout": "explainer",
+   "tone": "dark",
+   "bullets": [
+    "Đổi một số: gõ là xong",
+    "Ảnh: phải dựng lại cả trang",
+    "SmartArt: cố ý bỏ qua"
+   ],
+   "notes": "Slide hiếm khi xong ở lần đầu.",
+   "body": "README mô tả chiều sâu **đối tượng gốc**: hình khối có núm chỉnh, biểu đồ và bảng gắn dữ liệu khi bật tuỳ chọn, công thức toán gốc, màu và phông theo chủ đề [S1]. Nó cũng nói thẳng **SmartArt** được cố ý bỏ qua [S1]. Theo suy luận của người viết, khác biệt lộ ra ở lần sửa thứ hai: với trang là ảnh, đổi một con số phải **dựng lại cả trang** và có thể ra bố cục khác; với đối tượng thật, bạn bấm vào và gõ [S1]."
+  },
+  {
+   "title": "Nhanh hay hướng dẫn",
+   "section": "Hai chế độ làm việc",
+   "chapter": "Cách làm",
+   "sources": [
+    "S1"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "bullets": [
+    "Nhanh: mặc định, tự chọn chi tiết",
+    "Nhanh: soạn và xuất một lượt",
+    "Hướng dẫn: chốt ràng buộc trước",
+    "Hướng dẫn: duyệt dàn ý trước khi soạn"
+   ],
+   "notes": "Việc cho khách hay lãnh đạo nên dùng chế độ Hướng dẫn."
+  },
+  {
+   "title": "Một yêu cầu tốt",
+   "section": "Hai chế độ làm việc",
+   "chapter": "Cách làm",
+   "sources": [
+    "S1"
+   ],
+   "layout": "flow",
+   "tone": "dark",
+   "bullets": [
+    "Nêu người xem và quyết định",
+    "Số trang, khuyến nghị ở đầu",
+    "Chỉ dùng số trong tệp",
+    "Thiếu thì ghi là thiếu",
+    "Xoá trang không giúp quyết"
+   ],
+   "notes": "Cho trợ lý đường thoát hợp lệ thay vì điền số đẹp."
+  },
+  {
+   "title": "Hình sửa được hay biểu đồ gốc",
+   "section": "Biểu đồ và bảng",
+   "chapter": "Cách làm",
+   "sources": [
+    "S1"
+   ],
+   "layout": "lookup-table",
+   "tone": "light",
+   "bullets": [
+    "Mặc định: hình khối sửa được",
+    "Tuỳ chọn native: biểu đồ PowerPoint",
+    "Edit Data: cập nhật số hằng tháng",
+    "Mọi số: đối chiếu với nguồn"
+   ],
+   "notes": "Biểu đồ đẹp làm người xem tin hơn, kể cả khi sai."
+  },
+  {
+   "title": "Ba đường cài",
+   "section": "Cài kỹ năng",
+   "chapter": "Cách làm",
+   "sources": [
+    "S1",
+    "S4",
+    "S7"
+   ],
+   "layout": "card-grid",
+   "tone": "dark",
+   "bullets": [
+    "git clone: cập nhật được",
+    "ZIP: không git pull",
+    "Plugin, npx: chỉ tệp kỹ năng",
+    "Kiểm ghi công: sửa là dừng"
+   ],
+   "notes": "Cả ba đường vẫn cần cài phụ thuộc Python."
+  },
+  {
+   "title": "Ghim bản đã dùng tốt",
+   "section": "Cập nhật",
+   "chapter": "Cách làm",
+   "sources": [
+    "S1"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Giữ bản clone ở commit đã dùng tốt, chỉ nâng khi có lý do",
+    "update_repo.py kéo bản mới nhất và cài lại",
+    "Đọc ghi chú phát hành trước khi nâng"
+   ],
+   "notes": "Khuyến nghị thận trọng của người viết."
+  },
+  {
+   "title": "Dữ liệu đi đâu",
+   "section": "Dữ liệu đi đâu",
+   "chapter": "An toàn",
+   "sources": [
+    "S1",
+    "S5"
+   ],
+   "layout": "lookup-table",
+   "tone": "dark",
+   "bullets": [
+    "Trên máy: dựng và xuất",
+    "Mô hình AI: nhận nội dung tài liệu",
+    "Dịch vụ bạn bật: ảnh, giọng đọc",
+    "Trung gian: thêm một bên thấy dữ liệu"
+   ],
+   "notes": "Với dữ liệu công ty, dùng nhà cung cấp đã được duyệt."
+  },
+  {
+   "title": "Đừng xoá dấu mờ",
+   "section": "Ảnh và bản quyền",
+   "chapter": "An toàn",
+   "sources": [
+    "S1",
+    "S6"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Kho có kịch bản xoá dấu mờ ảnh Gemini: người viết khuyên không dùng",
+    "Dấu giúp biết ảnh do máy tạo",
+    "Kiểm giấy phép từng ảnh trước khi công bố"
+   ],
+   "notes": "Xoá dấu có thể trái điều khoản dịch vụ."
+  },
+  {
+   "title": "MIT và AGPL",
+   "section": "Giấy phép cần chú ý",
+   "chapter": "An toàn",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "dark",
+   "bullets": [
+    "Mã dự án: MIT",
+    "Mã dự án: biểu tượng có giấy phép riêng",
+    "PyMuPDF: AGPL-3.0, cho nguồn PDF",
+    "PyMuPDF: đọc kỹ trước khi phân phối lại"
+   ],
+   "notes": "Công ty đóng gói thành sản phẩm cần pháp lý xem."
+  },
+  {
+   "title": "Bảo mật",
+   "section": "Bảo mật",
+   "chapter": "An toàn",
+   "sources": [
+    "S3"
+   ],
+   "layout": "lookup-table",
+   "tone": "light",
+   "bullets": [
+    "Báo lỗi: riêng qua email",
+    "Phản hồi: xác nhận 72 giờ, hướng xử lý 7 ngày",
+    "Bản vá: chỉ cho bản mới nhất",
+    "Tài liệu lạ: giữ bước duyệt quyền"
+   ],
+   "notes": "Tài liệu từ ngoài có thể chứa câu ra lệnh cho agent."
+  },
+  {
+   "title": "Kiểm trước khi gửi",
+   "section": "Kiểm deck trước khi gửi",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Mở trong PowerPoint thật, chiếu thử",
+    "Dò số, tên, ngày với nguồn",
+    "Đọc ghi chú người nói",
+    "Mở trên máy khác xem phông"
+   ],
+   "notes": "Danh sách này người viết đề xuất."
+  },
+  {
+   "title": "Phản biện",
+   "section": "Phản biện",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1"
+   ],
+   "layout": "card-grid",
+   "tone": "light",
+   "bullets": [
+    "Cài đặt: cần quen Python",
+    "Mô hình: quyết định chất lượng",
+    "Token: deck dài tốn",
+    "Quảng bá: tác giả và tài trợ"
+   ],
+   "notes": "Tuyên bố về độ trung thực định dạng chưa được người viết kiểm."
+  },
+  {
+   "title": "Đáng dùng hay không",
+   "section": "Khi nào đáng dùng",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1"
+   ],
+   "layout": "lookup-table",
+   "tone": "dark",
+   "bullets": [
+    "Tài liệu thành slide thường xuyên: đáng thử",
+    "Ba trang một lần: không cần",
+    "Cấm đưa tài liệu ra ngoài: không",
+    "Thử công bằng: so thời gian tới bản gửi được"
+   ],
+   "notes": "Tính cả thời gian kiểm số."
+  },
+  {
+   "title": "Điều cần nhớ",
+   "section": "Điều cần nhớ",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1",
+    "S6"
+   ],
+   "layout": "numbered-rows",
+   "tone": "light",
+   "bullets": [
+    "Được lớn nhất: sửa được từng đối tượng",
+    "Việc quan trọng: duyệt dàn ý trước",
+    "Chọn kỹ nhà cung cấp mô hình",
+    "Đừng xoá dấu mờ, đừng tin số chưa dò"
+   ],
+   "notes": "Bốn điều này đúng với mọi công cụ làm slide bằng AI."
+  },
+  {
+   "title": "Lưu ý",
+   "section": "Lưu ý",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1",
+    "S2",
+    "S8"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "dark",
+   "bullets": [
+    "Đọc tệp, chưa chạy: không phải khuyến nghị cài đặt",
+    "Bản clone ở commit d9bcead83875, ngày 24/12/2026",
+    "MIT, có phụ thuộc AGPL tuỳ chọn; số sao lấy ngày 24/12/2026"
+   ],
+   "notes": "Dự án đổi rất nhanh, hãy đọc bản mới nhất."
+  },
+  {
+   "title": "Nguồn tham khảo",
+   "section": "Nguồn tham khảo",
+   "chapter": "Nguồn tham khảo",
+   "sources": [],
+   "layout": "references",
+   "tone": "dark",
+   "bullets": [
+    "S1: README.md",
+    "S2: LICENSE",
+    "S3: SECURITY.md",
+    "S4: SKILL.md",
+    "S5: requirements.txt",
+    "S6: watermark_remover.py",
+    "S7: attribution_guard.py",
+    "S8: GitHub API"
+   ],
+   "notes": "Mỗi nguồn là liên kết tới đúng tệp ở commit đã ghim; bấm để mở và tự đối chiếu với điều bài nói. Số sao và fork lấy từ GitHub ở ngày đọc và thay đổi theo thời gian."
+  }
+ ]
+}
