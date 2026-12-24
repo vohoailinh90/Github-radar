@@ -64,3 +64,4 @@ The five "beginner format" reports (ecc, rea, agent-reach, ui-ux-pro-max-skill, 
 | [ppt-master](ppt-master/report.md) | [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | `d9bcead` (2026-12-24); 22-page deck; dedicated report, the repo is also one of the 30 in top30-claude-plugins |
 | [humanizer](humanizer/report.md) | [blader/humanizer](https://github.com/blader/humanizer) | `772ddef` (2026-12-20); 22-page deck; dedicated report, the repo is also one of the 30 in top30-claude-plugins |
 | [i-have-adhd](i-have-adhd/report.md) | [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | `658a9d0` (2026-12-10); 22-page deck; dedicated report, the repo is also one of the 30 in top30-claude-plugins |
+| [marketingskills](marketingskills/report.md) | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `52e78c7` (2026-12-21); 23-page deck; dedicated report, the repo is also one of the 30 in top30-claude-plugins |
