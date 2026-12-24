@@ -3,7 +3,7 @@
  "pages": 23,
  "built": "2026-12-24",
  "brand_kit": null,
- "slides_json_sha256": "601c5926e482550ddc9a2a3d67ada7c37bde2a8019660be62703a441dd37c16a",
+ "slides_json_sha256": "47d45f1b54ad6b6a5b945921cc494341cbd61f72de81420c4a9ec70507ea0385",
  "source": {
   "repo": "https://github.com/heygen-com/hyperframes",
   "commit": "78b699d7e796bc679f8b03d189af2df3194028ce"
@@ -24,7 +24,7 @@
   "pptx_pages": 23
  },
  "artifacts": {
-  "hyperframes.pptx": "f06d7401e21c327ca45ec4a32589eec5daa1ed2a0af9c861c81f8b2576a11767"
+  "hyperframes.pptx": "8107ebee01b1dc739a26e0e6ba528e0d87960666f6c4248ca2233b3329aa8ae1"
  },
  "status": "done"
 }
