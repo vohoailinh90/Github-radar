@@ -1,9 +1,9 @@
 {
- "canvas": "https://moda.app/canvas/3f2d05a4-a64a-44ab-ad4b-2a06ba37f596?source=agent",
+ "canvas": "https://moda.app/canvas/4af40d68-c935-41d8-b5ef-1463f0a74ff2?source=agent",
  "pages": 23,
  "built": "2026-12-24",
  "brand_kit": null,
- "slides_json_sha256": "9d0f64e07e3642596d2f73367c495d1d0b3d3a961c1bc6b81730b17566532d79",
+ "slides_json_sha256": "f9a75dd0aa7fe89cfcad863ab5a5138f5d8c650f6cbec6c217f0d513613bc5c8",
  "source": {
   "repo": "https://github.com/coreyhaines31/marketingskills",
   "commit": "52e78c716af775e50b80f72025413872aa0b09b5"
@@ -24,7 +24,7 @@
   "pptx_pages": 23
  },
  "artifacts": {
-  "marketingskills.pptx": "5d5bfad1ff6cfd3a5f2de542563a62a0cb22b40589af01226405eeec7d5f0506"
+  "marketingskills.pptx": "423f05a0e02baa8e13a6c022c96fc7b1af3baa1bfb9b3575f568c6aa153b07ea"
  },
  "status": "done"
 }

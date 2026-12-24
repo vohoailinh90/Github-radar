@@ -8,6 +8,8 @@ date: 2026-12-24
 
 ## Dành cho người mới
 
+**Vài từ dùng trong bài:** agent là trợ lý AI có thể tự làm một số việc trên máy bạn, như đọc tệp hay chạy lệnh. Kỹ năng (skill) là một tệp chỉ dẫn để trợ lý đọc và làm theo.
+
 Trợ lý lập trình viết mã giỏi nhưng khi bạn hỏi “trang này sao không ai mua”, câu trả lời thường chung chung. Marketing Skills là một kho các tệp chỉ dẫn, mỗi tệp một việc tiếp thị, để agent làm có bài bản hơn [S1].
 
 - **Là gì:** 53 thư mục kỹ năng (người viết đếm) cùng các hướng dẫn nối công cụ và kịch bản dòng lệnh [S1] [S4] [S5].
@@ -75,7 +77,7 @@ Cách chọn kỹ năng đầu tiên (suy luận): nhìn việc đang tắc. Có
 
 ## Một kỹ năng trông thế nào
 
-Lấy `cold-email`, viết thư lạnh giữa doanh nghiệp. Nó bảo đọc tệp bối cảnh trước, hỏi người nhận, mục tiêu, giá trị, bằng chứng và tín hiệu nghiên cứu, rồi viết như đồng nghiệp ngang hàng; thư đầu nhắm 35–50 chữ, tối đa 75 [S7]. Nó dẫn một thống kê của một bên thứ ba cho con số đó; người viết không kiểm [S7]. Mô tả còn dặn gửi từ tên miền phụ và kiểm danh sách trước [S7].
+Lấy `cold-email`, viết thư chào hàng cho doanh nghiệp chưa quen. Nó bảo đọc tệp bối cảnh trước, hỏi người nhận, mục tiêu, giá trị, bằng chứng và tín hiệu nghiên cứu, rồi viết như đồng nghiệp ngang hàng; thư đầu nhắm 35–50 chữ, tối đa 75 [S7]. Nó dẫn một thống kê của một bên thứ ba cho con số đó; người viết không kiểm [S7]. Mô tả còn dặn gửi từ tên miền phụ và kiểm danh sách trước [S7].
 
 **Suy luận:** đây là kiến thức nghề được nén lại, có ích để làm nháp. Nhưng “quy tắc hay” trong tiếp thị phụ thuộc ngành, thị trường và thời điểm. Con số trong tệp là điểm xuất phát để thử, không phải luật.
 
@@ -83,7 +85,13 @@ Một điểm đáng học ngay cả khi không dùng kho: mỗi kỹ năng nên
 
 ## Nối công cụ và khoá
 
-`tools/SETUP.md` hướng dẫn nối tài khoản theo cách khá thận trọng: chỉ nối công cụ được chọn, mỗi lần một cái, không tạo ứng dụng hay xin quyền thừa; khoá lưu trong trình quản lý bí mật hoặc tệp `.env.marketing` tạo với quyền chỉ mình đọc, không in tệp đã điền ra và không dán vào khung trò chuyện; bước đầu là đọc, có phòng thử trước [S4].
+“Khoá” ở đây là mã bí mật cho phép công cụ vào tài khoản của bạn. Tệp `tools/SETUP.md` dặn [S4]:
+
+- Chỉ nối công cụ bạn chọn, mỗi lần một cái.
+- Không xin quyền thừa.
+- Cất khoá trong trình quản lý bí mật, hoặc tệp `.env.marketing` chỉ mình bạn đọc được.
+- Không in khoá ra và không dán vào khung chat.
+- Bắt đầu bằng việc chỉ xem, ở môi trường thử.
 
 Kho có nhiều kịch bản Node một tệp, không cần cài thư viện, gọi các nền tảng như quảng cáo, phân tích và gửi thư; có `--dry-run` để xem yêu cầu mà không gửi, khoá được che [S5].
 
@@ -104,7 +112,7 @@ Sự khác nhau giữa đọc và ghi nên rõ với bạn trước khi cấp qu
 
 README có mục đối tác trả phí, tệp `partners.json` ghi 8 đối tác đang hoạt động [S1] [S6]. Tài liệu quy tắc nói tiền mua sự hiện diện có công bố, không mua khuyến nghị; công cụ của tác giả bị buộc công bố chặt hơn đối tác [S9].
 
-Đó là cam kết đáng ghi nhận, nhưng người viết không kiểm nó được giữ đến đâu. **Suy luận:** khi kỹ năng đề xuất một công cụ, hãy tra xem nó có dấu ◆ không và so một lựa chọn khác.
+Đó là cam kết đáng ghi nhận, nhưng người viết không kiểm nó được giữ đến đâu. **Suy luận:** khi kỹ năng đề xuất một công cụ, hãy kiểm tra nó có trong danh sách đối tác trả phí không (kho đánh dấu ◆), và so với một lựa chọn khác.
 
 ## Cài đặt
 
