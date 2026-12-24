@@ -1,0 +1,79 @@
+{
+ "snapshot_date": "2026-12-24",
+ "repo": "https://github.com/thedotmack/claude-mem",
+ "commit": "1bbfe6fc5c05fc91106749d792babe6aed7ac441",
+ "branch": "main",
+ "commit_date": "2026-12-24",
+ "sources": [
+  {
+   "id": "S1",
+   "name": "thedotmack/claude-mem — README.md",
+   "url": "https://github.com/thedotmack/claude-mem/blob/HEAD/README.md",
+   "pinned_url": "https://github.com/thedotmack/claude-mem/blob/1bbfe6fc5c05fc91106749d792babe6aed7ac441/README.md",
+   "commit": "1bbfe6fc5c05fc91106749d792babe6aed7ac441"
+  },
+  {
+   "id": "S2",
+   "name": "thedotmack/claude-mem — LICENSE",
+   "url": "https://github.com/thedotmack/claude-mem/blob/HEAD/LICENSE",
+   "pinned_url": "https://github.com/thedotmack/claude-mem/blob/1bbfe6fc5c05fc91106749d792babe6aed7ac441/LICENSE",
+   "commit": "1bbfe6fc5c05fc91106749d792babe6aed7ac441"
+  },
+  {
+   "id": "S3",
+   "name": "thedotmack/claude-mem — NOTICE",
+   "url": "https://github.com/thedotmack/claude-mem/blob/HEAD/NOTICE",
+   "pinned_url": "https://github.com/thedotmack/claude-mem/blob/1bbfe6fc5c05fc91106749d792babe6aed7ac441/NOTICE",
+   "commit": "1bbfe6fc5c05fc91106749d792babe6aed7ac441"
+  },
+  {
+   "id": "S4",
+   "name": "thedotmack/claude-mem — docs/public/configuration.mdx",
+   "url": "https://github.com/thedotmack/claude-mem/blob/HEAD/docs/public/configuration.mdx",
+   "pinned_url": "https://github.com/thedotmack/claude-mem/blob/1bbfe6fc5c05fc91106749d792babe6aed7ac441/docs/public/configuration.mdx",
+   "commit": "1bbfe6fc5c05fc91106749d792babe6aed7ac441"
+  },
+  {
+   "id": "S5",
+   "name": "thedotmack/claude-mem — plugin/hooks/hooks.json",
+   "url": "https://github.com/thedotmack/claude-mem/blob/HEAD/plugin/hooks/hooks.json",
+   "pinned_url": "https://github.com/thedotmack/claude-mem/blob/1bbfe6fc5c05fc91106749d792babe6aed7ac441/plugin/hooks/hooks.json",
+   "commit": "1bbfe6fc5c05fc91106749d792babe6aed7ac441"
+  },
+  {
+   "id": "S6",
+   "name": "thedotmack/claude-mem — docs/public/file-read-gate.mdx",
+   "url": "https://github.com/thedotmack/claude-mem/blob/HEAD/docs/public/file-read-gate.mdx",
+   "pinned_url": "https://github.com/thedotmack/claude-mem/blob/1bbfe6fc5c05fc91106749d792babe6aed7ac441/docs/public/file-read-gate.mdx",
+   "commit": "1bbfe6fc5c05fc91106749d792babe6aed7ac441"
+  },
+  {
+   "id": "S7",
+   "name": "thedotmack/claude-mem — docs/public/telemetry.mdx",
+   "url": "https://github.com/thedotmack/claude-mem/blob/HEAD/docs/public/telemetry.mdx",
+   "pinned_url": "https://github.com/thedotmack/claude-mem/blob/1bbfe6fc5c05fc91106749d792babe6aed7ac441/docs/public/telemetry.mdx",
+   "commit": "1bbfe6fc5c05fc91106749d792babe6aed7ac441"
+  },
+  {
+   "id": "S8",
+   "name": "thedotmack/claude-mem — package.json",
+   "url": "https://github.com/thedotmack/claude-mem/blob/HEAD/package.json",
+   "pinned_url": "https://github.com/thedotmack/claude-mem/blob/1bbfe6fc5c05fc91106749d792babe6aed7ac441/package.json",
+   "commit": "1bbfe6fc5c05fc91106749d792babe6aed7ac441"
+  },
+  {
+   "id": "S9",
+   "name": "thedotmack/claude-mem — GitHub API (124.011 sao, 10.944 fork ngày 24/12/2026)",
+   "url": "https://github.com/thedotmack/claude-mem",
+   "pinned_url": "https://github.com/thedotmack/claude-mem",
+   "commit": "1bbfe6fc5c05fc91106749d792babe6aed7ac441"
+  },
+  {
+   "id": "S10",
+   "name": "thedotmack/claude-mem — docs/public/auto-update.mdx",
+   "url": "https://github.com/thedotmack/claude-mem/blob/HEAD/docs/public/auto-update.mdx",
+   "pinned_url": "https://github.com/thedotmack/claude-mem/blob/1bbfe6fc5c05fc91106749d792babe6aed7ac441/docs/public/auto-update.mdx",
+   "commit": "1bbfe6fc5c05fc91106749d792babe6aed7ac441"
+  }
+ ]
+}

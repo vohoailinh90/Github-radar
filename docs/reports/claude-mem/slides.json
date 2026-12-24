@@ -1,0 +1,400 @@
+{
+ "title": "Claude-Mem: trí nhớ giữa các phiên và cái giá",
+ "subtitle": "Đọc repo thedotmack/claude-mem ở commit 1bbfe6fc5c05",
+ "slides": [
+  {
+   "title": "Mục lục",
+   "section": "Dành cho người mới",
+   "chapter": "Mục lục",
+   "sources": [],
+   "layout": "contents",
+   "tone": "light",
+   "bullets": [
+    "Bắt đầu: là gì, thử lần đầu, hồ sơ nhanh",
+    "Cách làm: ghi chú, tìm lại, cổng đọc tệp",
+    "Dữ liệu: chi phí, nơi lưu, mặc định bật sẵn",
+    "Cân nhắc: phản biện, khi nào dùng, điều cần nhớ"
+   ],
+   "notes": "Bài đi theo bốn chặng. Làm quen và thử, rồi xem công cụ ghi và tìm lại ra sao. Phần ba là dữ liệu và những mặc định cần biết. Cuối cùng là phản biện và lúc nào đáng dùng."
+  },
+  {
+   "title": "Thử lần đầu trong bốn bước",
+   "section": "Dành cho người mới",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Chọn một dự án không có dữ liệu nhạy cảm",
+    "Chạy npx claude-mem install và chọn trợ lý",
+    "Tắt thống kê nếu muốn: claude-mem telemetry disable",
+    "Mở phiên mới và hỏi phiên trước đã quyết gì"
+   ],
+   "notes": "Ghi nhớ bắt đầu có từ phiên thứ hai, nên đừng thất vọng ở phiên đầu. Người viết chưa chạy, các bước lấy từ README."
+  },
+  {
+   "title": "Câu hỏi của bài",
+   "section": "Tóm tắt",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Trợ lý quên mỗi phiên: thêm trí nhớ thì được gì, và phải trao gì?",
+    "Một trợ lý thứ hai ghi chú trong lúc trợ lý chính làm",
+    "Người viết đọc tệp ở commit 1bbfe6f, chưa chạy"
+   ],
+   "notes": "Mở bằng cảm giác quen: phiên mới, lại giải thích từ đầu. Công cụ hứa giải quyết, nhưng phải đặt một thành phần đọc mọi thao tác vào máy."
+  },
+  {
+   "title": "Hồ sơ nhanh",
+   "section": "Hồ sơ nhanh",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1",
+    "S2",
+    "S3",
+    "S8",
+    "S9"
+   ],
+   "layout": "profile-card",
+   "tone": "dark",
+   "bullets": [],
+   "notes": "Số tệp do người viết đếm, số sao đọc ngày hai mươi bốn tháng mười hai. Sao chỉ nói độ phổ biến.",
+   "facts": [
+    {
+     "label": "Là gì",
+     "text": "Bộ nhớ dài hạn cho trợ lý viết mã"
+    },
+    {
+     "label": "Phiên bản",
+     "text": "17.20.2"
+    },
+    {
+     "label": "Giấy phép",
+     "text": "Apache 2.0, © 2026 Alex Newman"
+    },
+    {
+     "label": "Công nghệ",
+     "text": "Node.js, Bun, SQLite"
+    },
+    {
+     "label": "Quy mô",
+     "text": "5.087 tệp được git theo dõi"
+    },
+    {
+     "label": "Phổ biến",
+     "text": "124.011 sao, 10.944 fork (24/12/2026)"
+    }
+   ]
+  },
+  {
+   "title": "Từ thao tác đến trí nhớ",
+   "section": "Cách nó làm việc",
+   "chapter": "Cách làm",
+   "sources": [
+    "S1",
+    "S5"
+   ],
+   "layout": "flow",
+   "tone": "light",
+   "bullets": [
+    "Trợ lý đọc, sửa, chạy",
+    "Hook chuyển cho worker",
+    "Người ghi chú tóm lại",
+    "Lưu vào SQLite",
+    "Phiên sau đọc mục lục"
+   ],
+   "notes": "Đọc từ trái sang phải. Hook gắn vào khởi động phiên, câu hỏi, công cụ, dừng và kết thúc. Phiên sau nhận mục lục gọn, chỉ mở chi tiết khi cần."
+  },
+  {
+   "title": "Tìm lại theo ba lớp",
+   "section": "Tìm lại theo ba lớp",
+   "chapter": "Cách làm",
+   "sources": [
+    "S1"
+   ],
+   "layout": "lookup-table",
+   "tone": "dark",
+   "bullets": [
+    "search: danh sách gọn, 50–100 token mỗi dòng",
+    "timeline: chuyện trước và sau",
+    "get_observations: chi tiết, 500–1.000 token mỗi mục",
+    "Lưu ý: không phải số đo tiết kiệm đầu cuối"
+   ],
+   "notes": "README nói thẳng rằng tỷ lệ này không đo độ nhớ đúng hay tiết kiệm toàn phiên. Ghi nhận sự trung thực đó, và đừng suy ra quá."
+  },
+  {
+   "title": "Cổng đọc tệp bật sẵn",
+   "section": "Chặn đọc cả tệp",
+   "chapter": "Cách làm",
+   "sources": [
+    "S6"
+   ],
+   "layout": "explainer",
+   "tone": "light",
+   "bullets": [
+    "Khi nào: tệp mã từ 32 KB, chưa đổi",
+    "Thay bằng: dòng thời gian ghi chú",
+    "Lối ra: đọc từng đoạn hoặc tắt"
+   ],
+   "notes": "Người dùng có thể thấy trợ lý không đọc tệp mà chỉ xem ghi chú. Nếu công việc cần đọc mã thật, hãy tắt cổng.",
+   "body": "Khi trợ lý định đọc **nguyên một tệp mã** đã có ghi chú, công cụ có thể chặn và đưa **dòng thời gian ghi chú** thay cho nội dung [S6]. Chỉ xảy ra với phiên chính của Claude Code, tệp trong dự án, ít nhất 32 KB và không đổi từ lần ghi mới nhất. **Đọc một đoạn** thì luôn được. Công cụ có thể tự tải tree-sitter về máy và chỉ chạy bản khớp mã băm đã ghim [S6]."
+  },
+  {
+   "title": "Trí nhớ có giá",
+   "section": "Người ghi chú tiêu gì",
+   "chapter": "Dữ liệu",
+   "sources": [
+    "S4"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "dark",
+   "bullets": [
+    "Mặc định: Claude mô hình haiku",
+    "Mặc định: theo gói thuê bao",
+    "Đổi được: Codex, Gemini, OpenRouter",
+    "Đổi được: máy chủ tương thích OpenAI"
+   ],
+   "notes": "Mỗi phiên có thêm lượt gọi mô hình. Một số tính năng vẫn tiêu hạn mức Claude dù chọn nhà cung cấp khác. Hãy tự đo mức tiêu trên dự án của mình."
+  },
+  {
+   "title": "Dữ liệu ở đâu",
+   "section": "Dữ liệu ở đâu, đi đâu",
+   "chapter": "Dữ liệu",
+   "sources": [
+    "S1",
+    "S4"
+   ],
+   "layout": "lookup-table",
+   "tone": "light",
+   "bullets": [
+    "Trên máy: thư mục ~/.claude-mem",
+    "Tới mô hình: nội dung phiên để ghi chú",
+    "Đám mây: tuỳ chọn, 12 đô mỗi tháng sau dùng thử",
+    "Ảnh chụp: giữ lại theo mặc định"
+   ],
+   "notes": "Sổ ghi chú là bản tóm tắt công việc nằm sẵn trên đĩa. Coi nó nhạy cảm như mã nguồn, đó là suy luận của người viết."
+  },
+  {
+   "title": "Thẻ private không tự biết bí mật",
+   "section": "Dữ liệu ở đâu, đi đâu",
+   "chapter": "Dữ liệu",
+   "sources": [
+    "S1"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "dark",
+   "bullets": [
+    "Đoạn <private> bị loại khi tự ghi, nhưng lưu tay ở worker máy thì giữ nguyên chữ đã gửi",
+    "Chỉ che phần bạn nhớ đánh dấu",
+    "Không tự nhận ra mật khẩu"
+   ],
+   "notes": "Đừng dựa vào thẻ này cho bí mật quan trọng. Cách chắc hơn là không để bí mật vào phiên."
+  },
+  {
+   "title": "Hai mặc định bật sẵn",
+   "section": "Thống kê và tự cập nhật",
+   "chapter": "Dữ liệu",
+   "sources": [
+    "S1",
+    "S7",
+    "S10"
+   ],
+   "layout": "card-grid",
+   "tone": "light",
+   "bullets": [
+    "Thống kê: ẩn danh qua PostHog, tắt bằng một lệnh",
+    "DO_NOT_TRACK: được tôn trọng",
+    "Tự cập nhật: mỗi ngày kiểm một lần",
+    "Tắt: đặt một khoá trong tệp settings.json"
+   ],
+   "notes": "Với công cụ đọc mọi thao tác, tự cập nhật nghĩa là tin cả bản tương lai. Trong công ty nên tắt và ghim phiên bản."
+  },
+  {
+   "title": "Cài đặt cần để ý",
+   "section": "Cài đặt và gỡ",
+   "chapter": "Dữ liệu",
+   "sources": [
+    "S1"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Cài bằng npx claude-mem install hoặc plugin",
+    "npm install -g chỉ cài thư viện, không gắn hook",
+    "Cần Node.js; Bun được tự cài",
+    "Lệnh tải script rồi chạy thẳng: đọc trước"
+   ],
+   "notes": "Lệnh tải và chạy thẳng dành cho OpenClaw. Với mọi lệnh kiểu đó, tải về đọc rồi mới chạy."
+  },
+  {
+   "title": "Ghé sổ mỗi tuần",
+   "section": "Đọc lại sổ ghi chú",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1"
+   ],
+   "layout": "flow",
+   "tone": "light",
+   "bullets": [
+    "Chạy start rồi status",
+    "Mở trang xem trên máy",
+    "Đọc ghi chú mới",
+    "Tìm bí mật lọt vào",
+    "Sửa kết luận đã cũ"
+   ],
+   "notes": "Trí nhớ không ai kiểm thì lỗi sống rất lâu. Ba việc này là đề xuất của người viết."
+  },
+  {
+   "title": "Tệp ghi chú hay Claude-Mem",
+   "section": "So với cách không cần công cụ",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "dark",
+   "bullets": [
+    "Tệp tay: không hook, không tiến trình nền",
+    "Tệp tay: cả nhóm xem qua git",
+    "Claude-Mem: tự ghi, không phải nhớ",
+    "Claude-Mem: tìm lại theo ba lớp"
+   ],
+   "notes": "Công cụ đáng khi việc phải nhớ ghi chính là việc bạn không làm đều được. Đây là suy luận, không phải phép đo."
+  },
+  {
+   "title": "Một tuần thử trên dữ liệu giả",
+   "section": "Một tuần dùng thử minh hoạ",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1",
+    "S6"
+   ],
+   "layout": "flow",
+   "tone": "light",
+   "bullets": [
+    "Sao dự án, chỉ dữ liệu giả",
+    "Tắt thống kê và tự cập nhật",
+    "Phiên hai đã có mục lục",
+    "Sửa ghi chú nói quá",
+    "Tắt cổng khi cần đọc mã"
+   ],
+   "notes": "Ví dụ dựng từ tài liệu, không phải kết quả chạy. Người phát triển đặt ra ba câu hỏi trước khi thử, rồi trả lời sau một tuần."
+  },
+  {
+   "title": "Năm dòng quy tắc cho nhóm",
+   "section": "Nếu định đưa vào nhóm",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1",
+    "S7"
+   ],
+   "layout": "lookup-table",
+   "tone": "dark",
+   "bullets": [
+    "Phiên bản: ai quyết định nâng cấp",
+    "Thống kê: đặt giống nhau mọi máy",
+    "Cấm vào phiên: khoá, dữ liệu khách hàng",
+    "Giữ và xoá: thời hạn, khi người rời nhóm",
+    "Đồng bộ: cần người phụ trách dữ liệu đồng ý"
+   ],
+   "notes": "Viết ra năm dòng này trước khi cài cho cả nhóm. Chưa sẵn sàng viết thì cũng chưa nên cài. Đây là đề xuất của người viết."
+  },
+  {
+   "title": "Phản biện",
+   "section": "Phản biện",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1",
+    "S5"
+   ],
+   "layout": "numbered-rows",
+   "tone": "light",
+   "bullets": [
+    "Ghi chú sai quay lại như sự thật",
+    "Mã đổi nhưng kết luận cũ còn đó",
+    "Hook, tiến trình nền, tự cập nhật: bề mặt rộng",
+    "Chữ lạ có thể lọt vào trí nhớ"
+   ],
+   "notes": "Mấy điểm này áp dụng cho mọi bộ nhớ của agent, không riêng công cụ này. Cách giảm rủi ro là đọc lại và giữ phạm vi nhỏ."
+  },
+  {
+   "title": "Đáng dùng hay không",
+   "section": "Khi nào đáng dùng",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1"
+   ],
+   "layout": "lookup-table",
+   "tone": "dark",
+   "bullets": [
+    "Đáng thử: dự án dài, làm một mình",
+    "Đáng thử: chịu đọc lại ghi chú",
+    "Không đáng: việc ngắn, rời rạc",
+    "Không đáng: dữ liệu bị ràng buộc bảo mật"
+   ],
+   "notes": "Thử một tuần trên dự án phụ rồi đếm ghi chú sai. Dùng chung trong nhóm thì thống nhất ai được đọc và giữ bao lâu."
+  },
+  {
+   "title": "Điều cần nhớ",
+   "section": "Điều cần nhớ",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1",
+    "S4"
+   ],
+   "layout": "numbered-rows",
+   "tone": "light",
+   "bullets": [
+    "Trí nhớ có giá: thêm lượt gọi mô hình",
+    "Thống kê và tự cập nhật bật sẵn",
+    "Cổng đọc tệp bật sẵn",
+    "Đọc lại ghi chú, đừng tin mù"
+   ],
+   "notes": "Nếu chỉ mang theo một điều: biết nó đang bật sẵn những gì trước khi cài."
+  },
+  {
+   "title": "Lưu ý",
+   "section": "Lưu ý",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S2",
+    "S9"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "dark",
+   "bullets": [
+    "Đọc tệp, chưa chạy: không phải khuyến nghị cài đặt",
+    "Bản clone ở commit 1bbfe6fc5c05, ngày 24/12/2026",
+    "Apache 2.0; số sao lấy ngày 24/12/2026"
+   ],
+   "notes": "Kho thay đổi rất nhanh và còn tự cập nhật trên máy người dùng, nên hãy đọc bản mới nhất trước khi cài."
+  },
+  {
+   "title": "Nguồn tham khảo",
+   "section": "Nguồn tham khảo",
+   "chapter": "Nguồn tham khảo",
+   "sources": [],
+   "layout": "references",
+   "tone": "dark",
+   "bullets": [
+    "S1: README.md",
+    "S2: LICENSE",
+    "S3: NOTICE",
+    "S4: configuration.mdx",
+    "S5: hooks.json",
+    "S6: file-read-gate.mdx",
+    "S7: telemetry.mdx",
+    "S8: package.json",
+    "S9: GitHub API",
+    "S10: auto-update.mdx"
+   ],
+   "notes": "Mỗi nguồn là liên kết tới đúng tệp ở commit đã ghim; bấm để mở và tự đối chiếu với điều bài nói. Số sao và fork lấy từ GitHub ở ngày đọc và thay đổi theo thời gian."
+  }
+ ]
+}
