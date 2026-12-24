@@ -1,0 +1,30 @@
+{
+ "canvas": "https://moda.app/canvas/50dd1bdb-4934-4aa4-911e-96dfbc496855?source=agent",
+ "pages": 22,
+ "built": "2026-12-24",
+ "brand_kit": null,
+ "slides_json_sha256": "fa78ad4165e9e1f5da60cc715eeaf983d63a918b725b999ca4aef7f346c8e910",
+ "source": {
+  "repo": "https://github.com/JuliusBrussee/caveman",
+  "commit": "95227c7c981aa64e97c2398cb3d704e2612fe4b7"
+ },
+ "design": "Github-radar R20 / 1920x1080 / Arial + Bricolage Grotesque / cream, ink, blue, amber, teal, red (deck-style of Multiple-report)",
+ "drawn_text_differences": [
+  "Footer reads 'Github-radar · R20 · NN/22' instead of the Multiple-report label.",
+  "Progress dots of the gen.py footer are not drawn."
+ ],
+ "export_caveats": [
+  "Moda's export stamps a small moda.app badge on every page.",
+  "Fonts are referenced by name, not embedded.",
+  "Moda has no Arial: the canvas is drawn in Inter; the exported PPTX was post-processed with python-pptx to Arial and given the speaker notes of slides.json."
+ ],
+ "verification": {
+  "gate": "check_lesson.py R20 OK (warnings only)",
+  "canvas_pages_screenshotted": "none; checked by rendering the exported PPTX with LibreOffice",
+  "pptx_pages": 22
+ },
+ "artifacts": {
+  "caveman.pptx": "2c408e80e0d7e11da3eef2b49855ed1ed5bb24170cb4353a03d9be5b40499be2"
+ },
+ "status": "done"
+}
