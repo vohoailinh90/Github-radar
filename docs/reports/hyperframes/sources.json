@@ -1,0 +1,79 @@
+{
+ "snapshot_date": "2026-12-24",
+ "repo": "https://github.com/heygen-com/hyperframes",
+ "commit": "78b699d7e796bc679f8b03d189af2df3194028ce",
+ "branch": "main",
+ "commit_date": "2026-12-24",
+ "sources": [
+  {
+   "id": "S1",
+   "name": "heygen-com/hyperframes — README.md",
+   "url": "https://github.com/heygen-com/hyperframes/blob/HEAD/README.md",
+   "pinned_url": "https://github.com/heygen-com/hyperframes/blob/78b699d7e796bc679f8b03d189af2df3194028ce/README.md",
+   "commit": "78b699d7e796bc679f8b03d189af2df3194028ce"
+  },
+  {
+   "id": "S2",
+   "name": "heygen-com/hyperframes — LICENSE",
+   "url": "https://github.com/heygen-com/hyperframes/blob/HEAD/LICENSE",
+   "pinned_url": "https://github.com/heygen-com/hyperframes/blob/78b699d7e796bc679f8b03d189af2df3194028ce/LICENSE",
+   "commit": "78b699d7e796bc679f8b03d189af2df3194028ce"
+  },
+  {
+   "id": "S3",
+   "name": "heygen-com/hyperframes — docs/faq.mdx",
+   "url": "https://github.com/heygen-com/hyperframes/blob/HEAD/docs/faq.mdx",
+   "pinned_url": "https://github.com/heygen-com/hyperframes/blob/78b699d7e796bc679f8b03d189af2df3194028ce/docs/faq.mdx",
+   "commit": "78b699d7e796bc679f8b03d189af2df3194028ce"
+  },
+  {
+   "id": "S4",
+   "name": "heygen-com/hyperframes — docs/quickstart.mdx",
+   "url": "https://github.com/heygen-com/hyperframes/blob/HEAD/docs/quickstart.mdx",
+   "pinned_url": "https://github.com/heygen-com/hyperframes/blob/78b699d7e796bc679f8b03d189af2df3194028ce/docs/quickstart.mdx",
+   "commit": "78b699d7e796bc679f8b03d189af2df3194028ce"
+  },
+  {
+   "id": "S5",
+   "name": "heygen-com/hyperframes — skills/hyperframes/SKILL.md",
+   "url": "https://github.com/heygen-com/hyperframes/blob/HEAD/skills/hyperframes/SKILL.md",
+   "pinned_url": "https://github.com/heygen-com/hyperframes/blob/78b699d7e796bc679f8b03d189af2df3194028ce/skills/hyperframes/SKILL.md",
+   "commit": "78b699d7e796bc679f8b03d189af2df3194028ce"
+  },
+  {
+   "id": "S6",
+   "name": "heygen-com/hyperframes — skills/media-use/SKILL.md",
+   "url": "https://github.com/heygen-com/hyperframes/blob/HEAD/skills/media-use/SKILL.md",
+   "pinned_url": "https://github.com/heygen-com/hyperframes/blob/78b699d7e796bc679f8b03d189af2df3194028ce/skills/media-use/SKILL.md",
+   "commit": "78b699d7e796bc679f8b03d189af2df3194028ce"
+  },
+  {
+   "id": "S7",
+   "name": "heygen-com/hyperframes — docs/privacy.mdx",
+   "url": "https://github.com/heygen-com/hyperframes/blob/HEAD/docs/privacy.mdx",
+   "pinned_url": "https://github.com/heygen-com/hyperframes/blob/78b699d7e796bc679f8b03d189af2df3194028ce/docs/privacy.mdx",
+   "commit": "78b699d7e796bc679f8b03d189af2df3194028ce"
+  },
+  {
+   "id": "S8",
+   "name": "heygen-com/hyperframes — skills/reverse-any-video/SKILL.md",
+   "url": "https://github.com/heygen-com/hyperframes/blob/HEAD/skills/reverse-any-video/SKILL.md",
+   "pinned_url": "https://github.com/heygen-com/hyperframes/blob/78b699d7e796bc679f8b03d189af2df3194028ce/skills/reverse-any-video/SKILL.md",
+   "commit": "78b699d7e796bc679f8b03d189af2df3194028ce"
+  },
+  {
+   "id": "S9",
+   "name": "heygen-com/hyperframes — GitHub API (113.253 sao, 10.683 fork, ngày 24/12/2026)",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "pinned_url": "https://github.com/heygen-com/hyperframes",
+   "commit": "78b699d7e796bc679f8b03d189af2df3194028ce"
+  },
+  {
+   "id": "S10",
+   "name": "heygen-com/hyperframes — SECURITY.md",
+   "url": "https://github.com/heygen-com/hyperframes/blob/HEAD/SECURITY.md",
+   "pinned_url": "https://github.com/heygen-com/hyperframes/blob/78b699d7e796bc679f8b03d189af2df3194028ce/SECURITY.md",
+   "commit": "78b699d7e796bc679f8b03d189af2df3194028ce"
+  }
+ ]
+}

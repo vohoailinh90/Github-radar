@@ -1,0 +1,420 @@
+{
+ "title": "HyperFrames: làm video từ HTML cùng trợ lý AI",
+ "subtitle": "Đọc repo heygen-com/hyperframes ở commit 78b699d7e796",
+ "slides": [
+  {
+   "title": "Mục lục",
+   "section": "Dành cho người mới",
+   "chapter": "Mục lục",
+   "sources": [],
+   "layout": "contents",
+   "tone": "light",
+   "bullets": [
+    "Bắt đầu: là gì, thử lần đầu, hồ sơ",
+    "Cách nó chạy: video bằng HTML, bốn cách dùng, vòng làm việc",
+    "Tiền, dữ liệu, quyền: gói trả phí, dữ liệu gửi đi, người thật và bản quyền",
+    "Cân nhắc: cài đặt, phản biện, có nên dùng"
+   ],
+   "notes": "Bài đi theo bốn chặng: làm quen, hiểu cách nó chạy, biết điều phải trả giá, rồi cân nhắc."
+  },
+  {
+   "title": "HyperFrames làm được gì",
+   "section": "Dành cho người mới",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1",
+    "S5"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "dark",
+   "bullets": [
+    "Bạn mô tả video, trợ lý viết một trang web, máy chụp trang thành phim",
+    "Kỹ năng là tệp chỉ dẫn để trợ lý AI đọc và làm theo",
+    "Muốn đổi chữ thì sửa trang rồi dựng lại"
+   ],
+   "notes": "Người viết chưa cài hay chạy."
+  },
+  {
+   "title": "Thử lần đầu trong bốn bước",
+   "section": "Dành cho người mới",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1"
+   ],
+   "layout": "numbered-rows",
+   "tone": "light",
+   "bullets": [
+    "Cài hai phần mềm miễn phí: Node.js và FFmpeg",
+    "Gõ: npx hyperframes init my-video",
+    "Vào thư mục, gõ: npx hyperframes preview",
+    "Gõ: npx hyperframes render để ra tệp MP4",
+    "Không muốn gõ lệnh: dùng Studio trên trình duyệt"
+   ],
+   "notes": "Cửa sổ lệnh là nơi gõ yêu cầu bằng chữ cho máy."
+  },
+  {
+   "title": "Được gì và cần để ý gì",
+   "section": "Tóm tắt",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1",
+    "S3",
+    "S7"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "dark",
+   "bullets": [
+    "Bạn giữ cả dự án, nên sửa được từng phần của video",
+    "Một phần tiện ích cần tài khoản hoặc trả tiền",
+    "Công cụ gửi dữ liệu sử dụng về hãng, và tắt được"
+   ],
+   "notes": "Ba điều này được nói kỹ ở các chương sau."
+  },
+  {
+   "title": "Hồ sơ nhanh",
+   "section": "Hồ sơ nhanh",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1",
+    "S2",
+    "S9"
+   ],
+   "layout": "profile-card",
+   "tone": "light",
+   "bullets": [],
+   "notes": "Số sao không đo chất lượng video.",
+   "facts": [
+    {
+     "label": "Là gì",
+     "text": "Khung biến trang web thành video"
+    },
+    {
+     "label": "Của ai",
+     "text": "Công ty HeyGen"
+    },
+    {
+     "label": "Giấy phép",
+     "text": "Apache 2.0: được dùng và sửa"
+    },
+    {
+     "label": "Cần gì",
+     "text": "Node.js 22.19 trở lên và FFmpeg"
+    },
+    {
+     "label": "Kỹ năng",
+     "text": "10 kỹ năng cho trợ lý AI"
+    },
+    {
+     "label": "Phổ biến",
+     "text": "113.253 sao trên GitHub (24/12/2026)"
+    }
+   ]
+  },
+  {
+   "title": "Vài từ cần biết",
+   "section": "Vài từ cần biết trước",
+   "chapter": "Cách nó chạy",
+   "sources": [
+    "S1"
+   ],
+   "layout": "lookup-table",
+   "tone": "dark",
+   "bullets": [
+    "HTML: ngôn ngữ để viết trang web",
+    "Khung hình: một ảnh đứng yên trong video",
+    "Render: dựng các khung thành tệp video",
+    "CLI: công cụ dùng bằng cách gõ lệnh",
+    "FFmpeg: phần mềm ghép ảnh và tiếng",
+    "Tín dụng: đơn vị tính tiền của dịch vụ"
+   ],
+   "notes": "Giải thích của người viết."
+  },
+  {
+   "title": "Video viết như trang web",
+   "section": "Video viết bằng HTML",
+   "chapter": "Cách nó chạy",
+   "sources": [
+    "S1",
+    "S5"
+   ],
+   "layout": "explainer",
+   "tone": "light",
+   "bullets": [
+    "Khung chính: tệp index.html",
+    "Thời gian: ghi bằng giây",
+    "Kết quả: dựng lại vẫn giống"
+   ],
+   "notes": "Cùng đầu vào thì ra cùng khung hình.",
+   "body": "Mỗi thứ trên màn hình, như tiêu đề hay bản nhạc, được ghi **lúc bắt đầu** và **độ dài** bằng giây ngay trong trang [S1] [S5]. Khi dựng, một trình duyệt chạy ngầm đưa trang đến đúng từng thời điểm và chụp lại, rồi phần mềm FFmpeg ghép thành phim [S1]. Vì không quay màn hình, máy nhanh hay chậm không làm video giật khác nhau [S1]. Trang là chữ nên **trợ lý sửa được** từng dòng."
+  },
+  {
+   "title": "Bốn cách dùng",
+   "section": "Bốn cách dùng",
+   "chapter": "Cách nó chạy",
+   "sources": [
+    "S1",
+    "S3"
+   ],
+   "layout": "card-grid",
+   "tone": "dark",
+   "bullets": [
+    "Trình duyệt: không cài, đăng nhập HeyGen",
+    "Ứng dụng: cài trên máy, sửa bằng lời",
+    "Trợ lý lập trình: dự án nằm trên máy bạn",
+    "Khung chat: bản thử, dựng trên máy chủ"
+   ],
+   "notes": "Chọn đường nào là chọn nơi giữ tệp."
+  },
+  {
+   "title": "Vòng làm một video",
+   "section": "Vòng làm việc",
+   "chapter": "Cách nó chạy",
+   "sources": [
+    "S1",
+    "S5"
+   ],
+   "layout": "flow",
+   "tone": "light",
+   "bullets": [
+    "Trợ lý viết trang",
+    "Máy soát lỗi",
+    "Xem thử trong trình duyệt",
+    "Bạn góp ý",
+    "Dựng ra tệp MP4"
+   ],
+   "notes": "Xem trước rồi mới dựng."
+  },
+  {
+   "title": "Làm được những gì",
+   "section": "Làm được gì",
+   "chapter": "Cách nó chạy",
+   "sources": [
+    "S1"
+   ],
+   "layout": "lookup-table",
+   "tone": "dark",
+   "bullets": [
+    "Mạng xã hội: cảnh bạn quay, thêm phụ đề",
+    "Giới thiệu sản phẩm: từ trang web",
+    "Giải thích: từ chủ đề hoặc kịch bản",
+    "Số liệu: biểu đồ và bản đồ động",
+    "Thuyết trình: bộ slide có chế độ người nói"
+   ],
+   "notes": "Theo bảng trong README."
+  },
+  {
+   "title": "Yêu cầu mơ hồ và yêu cầu rõ",
+   "section": "Một ví dụ: yêu cầu mơ hồ và yêu cầu rõ",
+   "chapter": "Cách nó chạy",
+   "sources": [
+    "S4"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "bullets": [
+    "Mơ hồ: làm video đẹp cho quán",
+    "Mơ hồ: trợ lý phải đoán giá và ngày",
+    "Rõ: 15 giây, cho khách quen, ba ý",
+    "Rõ: chữ chính xác, xem trước rồi dựng"
+   ],
+   "notes": "Ví dụ do người viết đặt ra."
+  },
+  {
+   "title": "Miễn phí và trả tiền",
+   "section": "Miễn phí và trả tiền",
+   "chapter": "Tiền, dữ liệu, quyền",
+   "sources": [
+    "S1",
+    "S3"
+   ],
+   "layout": "card-grid",
+   "tone": "dark",
+   "bullets": [
+    "Dựng video: miễn phí trên máy của bạn",
+    "Tài khoản: không cần để dựng trên máy",
+    "Gói Pro: 25 USD mỗi tháng",
+    "Tín dụng: giọng và clip AI có thể tốn"
+   ],
+   "notes": "Giá đọc ngày 24/12/2026, có thể đổi."
+  },
+  {
+   "title": "Đặt trần tín dụng trước",
+   "section": "Miễn phí và trả tiền",
+   "chapter": "Tiền, dữ liệu, quyền",
+   "sources": [
+    "S6"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Trợ lý được dặn không tự nói giá, nên hãy đặt mức trần trước",
+    "Nói rõ số tín dụng tối đa được tiêu",
+    "Lệnh trả tiền vượt trần sẽ bị từ chối"
+   ],
+   "notes": "Tín dụng là đơn vị tính tiền của dịch vụ."
+  },
+  {
+   "title": "Dữ liệu gửi về HeyGen",
+   "section": "Dữ liệu sử dụng gửi đi",
+   "chapter": "Tiền, dữ liệu, quyền",
+   "sources": [
+    "S7"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Tên lệnh, kết quả và cấu hình máy được gửi",
+    "Hãng nói không gửi câu bạn gõ hay video",
+    "Đăng nhập rồi thì dữ liệu gắn với tài khoản",
+    "Máy đặt giờ Việt Nam: bật sẵn (suy luận)"
+   ],
+   "notes": "Ở EU và Anh mặc định tắt."
+  },
+  {
+   "title": "Cách tắt gửi dữ liệu",
+   "section": "Dữ liệu sử dụng gửi đi",
+   "chapter": "Tiền, dữ liệu, quyền",
+   "sources": [
+    "S5",
+    "S7"
+   ],
+   "layout": "lookup-table",
+   "tone": "light",
+   "bullets": [
+    "Gõ lệnh: npx hyperframes telemetry disable",
+    "Hoặc thiết lập: HYPERFRAMES_NO_TELEMETRY=1",
+    "Hoặc thiết lập chung: DO_NOT_TRACK=1",
+    "Trợ lý hỏi gửi ghi chú: trả lời không"
+   ],
+   "notes": "Kiểm bằng telemetry status."
+  },
+  {
+   "title": "Người thật và bản quyền",
+   "section": "Bản quyền và người thật",
+   "chapter": "Tiền, dữ liệu, quyền",
+   "sources": [
+    "S3",
+    "S6",
+    "S8"
+   ],
+   "layout": "card-grid",
+   "tone": "dark",
+   "bullets": [
+    "Dựng lại: chỉ video bạn có quyền dùng",
+    "Nhạc, phông: mỗi thứ một giấy phép riêng",
+    "Gợi ý: xin đồng ý trước khi giả giọng, mặt",
+    "Gợi ý: nói rõ video do AI tạo"
+   ],
+   "notes": "Không phải tư vấn pháp lý."
+  },
+  {
+   "title": "Cài kỹ năng cho trợ lý",
+   "section": "Cài đặt",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1"
+   ],
+   "layout": "lookup-table",
+   "tone": "light",
+   "bullets": [
+    "Cài có chọn: npx skills add, chọn Core Skills",
+    "Để trợ lý tự cài, không chỉ định: cài cả 10",
+    "Muốn chỉ bộ chính: npx hyperframes skills update",
+    "Kỹ năng cộng đồng: đọc kỹ trước khi dùng"
+   ],
+   "notes": "Kỹ năng là lời dặn trợ lý sẽ làm theo."
+  },
+  {
+   "title": "Phản biện",
+   "section": "Phản biện",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1",
+    "S3",
+    "S10"
+   ],
+   "layout": "card-grid",
+   "tone": "dark",
+   "bullets": [
+    "Lợi ích hãng: nhiều thứ hay cần trả phí",
+    "Gu thẩm mỹ: mã không chọn được ý hay",
+    "Máy móc: máy yếu dựng sẽ chậm",
+    "Đổi nhanh: chưa tới phiên bản 1.0"
+   ],
+   "notes": "Số liệu quảng bá do hãng viết."
+  },
+  {
+   "title": "Đáng dùng hay không",
+   "section": "Khi nào đáng dùng",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "bullets": [
+    "Đáng thử: video lặp lại cùng một khuôn",
+    "Đáng thử: bạn đã quen dùng trợ lý AI",
+    "Không cần: cả năm chỉ làm một video",
+    "Không cần: phim cần diễn xuất thật"
+   ],
+   "notes": "Đây là suy luận."
+  },
+  {
+   "title": "Điều cần nhớ",
+   "section": "Điều cần nhớ",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1",
+    "S6",
+    "S7"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Video là trang web được chụp từng khung",
+    "Đặt trần tín dụng trước khi tạo nội dung AI",
+    "Tắt gửi dữ liệu bằng một lệnh",
+    "Chỉ dùng thứ bạn có quyền dùng"
+   ],
+   "notes": "Bốn điều này giữ bạn an toàn."
+  },
+  {
+   "title": "Lưu ý",
+   "section": "Lưu ý",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S9"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Người viết chỉ đọc tài liệu, chưa cài và chưa dựng video nào",
+    "Bản được đọc là bản ngày 24/12/2026",
+    "Giá và điều khoản có thể đã đổi, hãy xem trang chính thức"
+   ],
+   "notes": "Không phải tư vấn pháp lý."
+  },
+  {
+   "title": "Nguồn tham khảo",
+   "section": "Nguồn tham khảo",
+   "chapter": "Nguồn tham khảo",
+   "sources": [],
+   "layout": "references",
+   "tone": "dark",
+   "bullets": [
+    "S1: README.md",
+    "S2: LICENSE",
+    "S3: Trang hỏi đáp",
+    "S4: Video đầu tiên",
+    "S5: Chỉ dẫn chính cho trợ lý",
+    "S6: Chỉ dẫn hình và tiếng",
+    "S7: Quyền riêng tư",
+    "S8: Chỉ dẫn làm phỏng video",
+    "S9: GitHub API",
+    "S10: SECURITY.md"
+   ],
+   "notes": "Mỗi nguồn là liên kết tới đúng tệp ở commit đã ghim; bấm để mở và tự đối chiếu với điều bài nói. Số sao và fork lấy từ GitHub ở ngày đọc và thay đổi theo thời gian."
+  }
+ ]
+}
