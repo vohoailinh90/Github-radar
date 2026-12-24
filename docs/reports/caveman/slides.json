@@ -1,0 +1,398 @@
+{
+ "title": "Caveman: cho agent nói ít và đọc ít hơn",
+ "subtitle": "Đọc repo JuliusBrussee/caveman ở commit 95227c7c981a",
+ "slides": [
+  {
+   "title": "Mục lục",
+   "section": "Dành cho người mới",
+   "chapter": "Mục lục",
+   "sources": [],
+   "layout": "contents",
+   "tone": "light",
+   "bullets": [
+    "Bắt đầu: là gì, thử lần đầu, hồ sơ nhanh",
+    "Con số: nói ít, đọc ít, khi nào lỗ",
+    "Dữ liệu: cài đặt, thống kê, bản gốc",
+    "Cân nhắc: đo thử, phản biện, khi nào dùng"
+   ],
+   "notes": "Bài đi theo bốn chặng. Làm quen trước, rồi con số tiết kiệm và cả chỗ nó làm tốn hơn. Phần ba là dữ liệu đi đâu. Cuối cùng là cách tự đo và lúc nào đáng dùng."
+  },
+  {
+   "title": "Thử lần đầu trong bốn bước",
+   "section": "Dành cho người mới",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Chỉ cài kỹ năng: npx skills add JuliusBrussee/caveman -g",
+    "Gõ /caveman, quay lại bằng stop caveman",
+    "Hỏi vài câu quen rồi so token",
+    "Gỡ bằng npx skills remove cùng tên"
+   ],
+   "notes": "Đây là đường ít xâm lấn nhất, không có proxy. Người viết chưa chạy."
+  },
+  {
+   "title": "Câu hỏi của bài",
+   "section": "Tóm tắt",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1",
+    "S4"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Bắt agent nói cụt có thật sự giảm tiền không?",
+    "Kỹ năng chỉ đổi cách trả lời, không nén đầu vào",
+    "Đọc tệp ở commit 95227c7, chưa đo"
+   ],
+   "notes": "Mở bằng câu dài dòng quen thuộc của trợ lý. Ngắn đi thì dễ đọc, nhưng tiền có giảm không là chuyện khác."
+  },
+  {
+   "title": "Hồ sơ nhanh",
+   "section": "Hồ sơ nhanh",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1",
+    "S2",
+    "S5",
+    "S7",
+    "S8"
+   ],
+   "layout": "profile-card",
+   "tone": "dark",
+   "bullets": [],
+   "notes": "Dịch vụ đám mây là phần thương mại riêng, không nằm trong kho. Số sao đọc ngày hai mươi bốn tháng mười hai.",
+   "facts": [
+    {
+     "label": "Là gì",
+     "text": "Kỹ năng và bộ công cụ tiết kiệm token"
+    },
+    {
+     "label": "Phiên bản",
+     "text": "5.1.0"
+    },
+    {
+     "label": "Giấy phép",
+     "text": "Apache 2.0, © 2026 Julius Brussee"
+    },
+    {
+     "label": "Yêu cầu",
+     "text": "Node.js 22.13+ (bản đầy đủ), 18+ (kỹ năng)"
+    },
+    {
+     "label": "Quy mô",
+     "text": "1.945 tệp được git theo dõi"
+    },
+    {
+     "label": "Phổ biến",
+     "text": "128.549 sao, 7.526 fork (24/12/2026)"
+    }
+   ]
+  },
+  {
+   "title": "Nói ít khác đọc ít",
+   "section": "Hai việc khác nhau: nói ít và đọc ít",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1",
+    "S4"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "bullets": [
+    "Nói ít: quy tắc viết đưa vào ngữ cảnh",
+    "Nói ít: mã, lệnh, số giữ nguyên",
+    "Đọc ít: lớp chạy trên máy bạn",
+    "Đọc ít: gọn log, JSON, kết quả công cụ"
+   ],
+   "notes": "Đây là chỗ người mới hay lẫn. Muốn giảm thứ trợ lý đọc thì kỹ năng nói ít không đủ."
+  },
+  {
+   "title": "Cùng một lời sửa",
+   "section": "Giọng cụt trông như thế nào",
+   "chapter": "Con số",
+   "sources": [
+    "S1"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Thường: giải thích dài vì sao vẽ lại",
+    "Thường: 63 token trong ví dụ của dự án",
+    "Cụt: tham chiếu mới, bọc useMemo",
+    "Cụt: 20 token, mã giữ nguyên"
+   ],
+   "notes": "Đây là ví dụ được chọn để minh hoạ. Đừng suy ra câu nào cũng ngắn đi ba lần."
+  },
+  {
+   "title": "Mười câu hỏi, một lần chạy",
+   "section": "Con số, và con số nói thẳng",
+   "chapter": "Con số",
+   "sources": [
+    "S1",
+    "S4"
+   ],
+   "layout": "lookup-table",
+   "tone": "light",
+   "bullets": [
+    "Không chỉ dẫn: 6.983 token",
+    "Answer concisely: 4.334 token",
+    "/caveman: 4.119 token",
+    "/ultracave: 2.693 token"
+   ],
+   "notes": "Chỉ một câu dặn ngắn gọn đã cắt gần bốn phần mười. Phần thêm của caveman nhỏ hơn quảng cáo nhiều."
+  },
+  {
+   "title": "Đọc bảng này ra sao",
+   "section": "Con số, và con số nói thẳng",
+   "chapter": "Con số",
+   "sources": [
+    "S1",
+    "S4"
+   ],
+   "layout": "explainer",
+   "tone": "dark",
+   "bullets": [
+    "Thêm ở trung vị: 3%",
+    "Bản cực gọn: 35%",
+    "Mẫu: 10 câu"
+   ],
+   "notes": "So với câu dặn ngắn gọn chứ đừng so với không dặn gì. Chênh giữa hai mức này mới là phần công cụ đóng góp.",
+   "body": "Mốc công bằng là câu **Answer concisely**, vì ai cũng tự viết được. So với mốc đó, chính dự án ghi `/caveman` chỉ cắt thêm **3%** ở trung vị, `/ultracave` **35%** [S4]. Mười câu, chạy một lần, đo độ dài chứ không đo chất lượng, trên bộ quy tắc cũ hơn bản hiện tại [S4]. Riêng phần đọc ít, README nêu chi phí phiên giảm **42,9%** trên 32 bài việc; đó là số của dự án, chưa ai trong bài này kiểm lại [S1]."
+  },
+  {
+   "title": "Bốn loại token",
+   "section": "Đọc một hoá đơn token",
+   "chapter": "Con số",
+   "sources": [
+    "S1",
+    "S4"
+   ],
+   "layout": "lookup-table",
+   "tone": "light",
+   "bullets": [
+    "Đầu vào mới: chữ mô hình chưa thấy",
+    "Ghi đệm: cất lại, giá cao hơn",
+    "Đọc đệm: dùng lại, rất rẻ",
+    "Đầu ra: thường đắt nhất mỗi token"
+   ],
+   "notes": "Xem tỷ trọng từng loại trên trang thanh toán trong một tuần rồi mới chọn công cụ. Kỹ năng nói ít chỉ chạm đầu ra."
+  },
+  {
+   "title": "Khi nào nó làm tốn hơn",
+   "section": "Khi nào nó làm tốn hơn",
+   "chapter": "Con số",
+   "sources": [
+    "S4"
+   ],
+   "layout": "card-grid",
+   "tone": "dark",
+   "bullets": [
+    "Hỏi đáp cụt sẵn: quy tắc tốn hơn phần bớt",
+    "Tính theo lượt: câu ngắn vẫn một lượt",
+    "Chèn lại quy tắc: nuốt mất phần lợi",
+    "Phiên agent: tiền chủ yếu ở đầu vào"
+   ],
+   "notes": "Một dự án tự viết ra chỗ mình thua là điều hiếm và đáng khen. Hãy đọc trang đó trước trang quảng cáo."
+  },
+  {
+   "title": "Cài sao cho chắc tay",
+   "section": "Cài đặt: cân nhắc trước khi dán lệnh",
+   "chapter": "Dữ liệu",
+   "sources": [
+    "S1"
+   ],
+   "layout": "flow",
+   "tone": "light",
+   "bullets": [
+    "Bắt đầu từ riêng kỹ năng",
+    "Muốn bản đầy đủ: đọc kịch bản trước",
+    "Xem thay đổi nó đề xuất",
+    "Nhớ caveman status",
+    "Biết cách tắt từng phần"
+   ],
+   "notes": "Lệnh tải từ mạng rồi chạy thẳng nghĩa là tin trước khi đọc. Người viết khuyên tải về, đọc rồi mới chạy."
+  },
+  {
+   "title": "Bốn đường dữ liệu",
+   "section": "Dữ liệu đi đâu",
+   "chapter": "Dữ liệu",
+   "sources": [
+    "S1",
+    "S3"
+   ],
+   "layout": "lookup-table",
+   "tone": "dark",
+   "bullets": [
+    "Riêng kỹ năng: tại máy, trừ lệnh nén tệp",
+    "CLI: gửi thống kê mặc định, kèm địa chỉ IP",
+    "Auto: gửi câu yêu cầu và phần đính kèm",
+    "Mô hình Cloud: cả yêu cầu đi qua dịch vụ"
+   ],
+   "notes": "Tắt thống kê bằng caveman telemetry off hoặc DO_NOT_TRACK bằng một. Tắt chọn mô hình tự động bằng caveman off routing."
+  },
+  {
+   "title": "Bản gốc cũng là dữ liệu",
+   "section": "Lớp đứng giữa và bản gốc",
+   "chapter": "Dữ liệu",
+   "sources": [
+    "S3"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Kho đệm giữ kết quả công cụ nguyên văn, nhạy cảm như chính đầu ra đó",
+    "Biết nó nằm ở đâu, ai đọc được",
+    "Biết cách xoá trước khi cần"
+   ],
+   "notes": "Câu này tài liệu nói cho thành phần middleware. Người viết suy luận nên áp cho mọi kho đệm của công cụ."
+  },
+  {
+   "title": "Nén CLAUDE.md",
+   "section": "Nén tệp ghi nhớ: cái hay và cái phải giữ",
+   "chapter": "Dữ liệu",
+   "sources": [
+    "S1",
+    "S4",
+    "S6"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Bản nén ghi đè tệp gốc",
+    "Sao lưu nằm ở thư mục dữ liệu riêng",
+    "Nội dung tệp được gửi tới nhà cung cấp",
+    "Đưa vào git rồi đọc khác biệt"
+   ],
+   "notes": "Tệp chỉ dẫn điều khiển mọi phiên sau. Một chữ không rơi mất có thể đảo nghĩa cả câu."
+  },
+  {
+   "title": "Tự đo với năm câu",
+   "section": "Một buổi đo thử",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S4"
+   ],
+   "layout": "flow",
+   "tone": "light",
+   "bullets": [
+    "Chọn năm câu có đáp án",
+    "Hỏi ba kiểu chỉ dẫn",
+    "Ghi token vào và ra",
+    "Chấm đáp án",
+    "Không hơn thì giữ câu dặn"
+   ],
+   "notes": "Ba kiểu là không dặn, dặn ngắn gọn, và bật caveman. Cách đo do người viết đề xuất."
+  },
+  {
+   "title": "Caveman và Headroom",
+   "section": "Với Headroom thì khác gì",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1"
+   ],
+   "layout": "lookup-table",
+   "tone": "dark",
+   "bullets": [
+    "Headroom: bắt đầu từ thứ agent đọc",
+    "Caveman: bắt đầu từ cách agent nói",
+    "Đừng chồng hai proxy khi chưa đo",
+    "Bài này không so hiệu năng"
+   ],
+   "notes": "Hai báo cáo cùng nhóm nhưng không trùng nhau. Chồng hai lớp thì khó biết lớp nào làm sai."
+  },
+  {
+   "title": "Phản biện",
+   "section": "Phản biện",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1",
+    "S4"
+   ],
+   "layout": "numbered-rows",
+   "tone": "light",
+   "bullets": [
+    "Số do dự án đo, nhiều mẫu nhỏ",
+    "Phép đo Auto mới chạy một nửa",
+    "Phạm vi phình từ kỹ năng thành nền tảng",
+    "Phần miễn phí do một người duy trì"
+   ],
+   "notes": "Mỗi phần thêm là thêm chỗ cần tin. Người dùng kỹ năng không bắt buộc dùng phần còn lại."
+  },
+  {
+   "title": "Đáng dùng hay không",
+   "section": "Khi nào đáng dùng",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S4"
+   ],
+   "layout": "card-grid",
+   "tone": "dark",
+   "bullets": [
+    "Đáng thử: trả theo token, trợ lý dài dòng",
+    "Ít đáng: tính theo lượt yêu cầu",
+    "Ít đáng: đang học, cần giải thích",
+    "Bản đầy đủ: chỉ khi đã đo và hiểu"
+   ],
+   "notes": "Người mới học nên giữ giải thích dài. Tiết kiệm vài nghìn token không đáng bằng hiểu được bài."
+  },
+  {
+   "title": "Điều cần nhớ",
+   "section": "Điều cần nhớ",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S3",
+    "S4"
+   ],
+   "layout": "numbered-rows",
+   "tone": "light",
+   "bullets": [
+    "Kỹ năng không giảm đầu vào",
+    "Câu dặn ngắn gọn được phần lớn lợi ích",
+    "CLI gửi thống kê: caveman telemetry off",
+    "Đo tổng tiền, tốn hơn thì tắt"
+   ],
+   "notes": "Nếu chỉ mang theo một điều: hãy thử câu dặn ngắn gọn trước khi cài bất cứ thứ gì."
+  },
+  {
+   "title": "Lưu ý",
+   "section": "Lưu ý",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S2",
+    "S8"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "dark",
+   "bullets": [
+    "Đọc tệp, chưa chạy, chưa đo: không phải khuyến nghị cài đặt",
+    "Bản clone ở commit 95227c7c981a, ngày 22/12/2026",
+    "Chưa mở các bài nghiên cứu bên ngoài mà kho dẫn"
+   ],
+   "notes": "Kho thay đổi nhanh, số trong README có thể đã khác khi bạn đọc."
+  },
+  {
+   "title": "Nguồn tham khảo",
+   "section": "Nguồn tham khảo",
+   "chapter": "Nguồn tham khảo",
+   "sources": [],
+   "layout": "references",
+   "tone": "dark",
+   "bullets": [
+    "S1: README.md",
+    "S2: LICENSE",
+    "S3: SECURITY.md",
+    "S4: HONEST-NUMBERS.md",
+    "S5: LICENSING.md",
+    "S6: caveman-compress",
+    "S7: package.json",
+    "S8: GitHub API"
+   ],
+   "notes": "Mỗi nguồn là liên kết tới đúng tệp ở commit đã ghim; bấm để mở và tự đối chiếu với điều bài nói. Số sao và fork lấy từ GitHub ở ngày đọc và thay đổi theo thời gian."
+  }
+ ]
+}

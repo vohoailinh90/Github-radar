@@ -1,0 +1,65 @@
+{
+ "snapshot_date": "2026-12-24",
+ "repo": "https://github.com/headroomlabs-ai/headroom",
+ "commit": "28b03933cebde35596cd806410e61ea5d577f54a",
+ "branch": "main",
+ "commit_date": "2026-12-22",
+ "sources": [
+  {
+   "id": "S1",
+   "name": "headroomlabs-ai/headroom — README.md",
+   "url": "https://github.com/headroomlabs-ai/headroom/blob/HEAD/README.md",
+   "pinned_url": "https://github.com/headroomlabs-ai/headroom/blob/28b03933cebde35596cd806410e61ea5d577f54a/README.md",
+   "commit": "28b03933cebde35596cd806410e61ea5d577f54a"
+  },
+  {
+   "id": "S2",
+   "name": "headroomlabs-ai/headroom — LICENSE",
+   "url": "https://github.com/headroomlabs-ai/headroom/blob/HEAD/LICENSE",
+   "pinned_url": "https://github.com/headroomlabs-ai/headroom/blob/28b03933cebde35596cd806410e61ea5d577f54a/LICENSE",
+   "commit": "28b03933cebde35596cd806410e61ea5d577f54a"
+  },
+  {
+   "id": "S3",
+   "name": "headroomlabs-ai/headroom — docs/content/docs/limitations.mdx",
+   "url": "https://github.com/headroomlabs-ai/headroom/blob/HEAD/docs/content/docs/limitations.mdx",
+   "pinned_url": "https://github.com/headroomlabs-ai/headroom/blob/28b03933cebde35596cd806410e61ea5d577f54a/docs/content/docs/limitations.mdx",
+   "commit": "28b03933cebde35596cd806410e61ea5d577f54a"
+  },
+  {
+   "id": "S4",
+   "name": "headroomlabs-ai/headroom — SECURITY.md",
+   "url": "https://github.com/headroomlabs-ai/headroom/blob/HEAD/SECURITY.md",
+   "pinned_url": "https://github.com/headroomlabs-ai/headroom/blob/28b03933cebde35596cd806410e61ea5d577f54a/SECURITY.md",
+   "commit": "28b03933cebde35596cd806410e61ea5d577f54a"
+  },
+  {
+   "id": "S5",
+   "name": "headroomlabs-ai/headroom — NOTICE",
+   "url": "https://github.com/headroomlabs-ai/headroom/blob/HEAD/NOTICE",
+   "pinned_url": "https://github.com/headroomlabs-ai/headroom/blob/28b03933cebde35596cd806410e61ea5d577f54a/NOTICE",
+   "commit": "28b03933cebde35596cd806410e61ea5d577f54a"
+  },
+  {
+   "id": "S6",
+   "name": "headroomlabs-ai/headroom — pyproject.toml",
+   "url": "https://github.com/headroomlabs-ai/headroom/blob/HEAD/pyproject.toml",
+   "pinned_url": "https://github.com/headroomlabs-ai/headroom/blob/28b03933cebde35596cd806410e61ea5d577f54a/pyproject.toml",
+   "commit": "28b03933cebde35596cd806410e61ea5d577f54a"
+  },
+  {
+   "id": "S7",
+   "name": "headroomlabs-ai/headroom — GitHub API (82.538 sao, 6.556 fork ngày 24/12/2026)",
+   "url": "https://github.com/headroomlabs-ai/headroom",
+   "pinned_url": "https://github.com/headroomlabs-ai/headroom",
+   "commit": "28b03933cebde35596cd806410e61ea5d577f54a"
+  },
+  {
+   "id": "S8",
+   "name": "headroomlabs-ai/headroom — docs/content/docs/ccr.mdx",
+   "url": "https://github.com/headroomlabs-ai/headroom/blob/HEAD/docs/content/docs/ccr.mdx",
+   "pinned_url": "https://github.com/headroomlabs-ai/headroom/blob/28b03933cebde35596cd806410e61ea5d577f54a/docs/content/docs/ccr.mdx",
+   "commit": "28b03933cebde35596cd806410e61ea5d577f54a"
+  }
+ ]
+}

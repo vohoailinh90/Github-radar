@@ -1,0 +1,30 @@
+{
+ "canvas": "https://moda.app/canvas/5116b0f8-556a-44a1-9633-5e8d48926d07?source=agent",
+ "pages": 22,
+ "built": "2026-12-24",
+ "brand_kit": null,
+ "slides_json_sha256": "6dea1b3f55572b4ff4e75cb10327b8cff54a8c0e531c8ff95a0c85371696799a",
+ "source": {
+  "repo": "https://github.com/thedotmack/claude-mem",
+  "commit": "1bbfe6fc5c05fc91106749d792babe6aed7ac441"
+ },
+ "design": "Github-radar R18 / 1920x1080 / Arial + Bricolage Grotesque / cream, ink, blue, amber, teal, red (deck-style of Multiple-report)",
+ "drawn_text_differences": [
+  "Footer reads 'Github-radar · R18 · NN/22' instead of the Multiple-report label.",
+  "Progress dots of the gen.py footer are not drawn."
+ ],
+ "export_caveats": [
+  "Moda's export stamps a small moda.app badge on every page.",
+  "Fonts are referenced by name, not embedded.",
+  "Moda has no Arial: the canvas is drawn in Inter; the exported PPTX was post-processed with python-pptx to Arial and given the speaker notes of slides.json."
+ ],
+ "verification": {
+  "gate": "check_lesson.py R18 OK (warnings only)",
+  "canvas_pages_screenshotted": "none; checked by rendering the exported PPTX with LibreOffice",
+  "pptx_pages": 22
+ },
+ "artifacts": {
+  "claude-mem.pptx": "2c71e292ba012e589a2f790ec8e8b7d388f10a9b99006a403cb701762fe1e3c1"
+ },
+ "status": "done"
+}
