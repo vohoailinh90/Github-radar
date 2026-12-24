@@ -62,3 +62,4 @@ The five "beginner format" reports (ecc, rea, agent-reach, ui-ux-pro-max-skill, 
 | [taste-skill](taste-skill/report.md) | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | `bada7b7` (2026-12-17); 23-page deck; dedicated report, the repo is also one of the 30 in top30-claude-plugins |
 | [diagram-design](diagram-design/report.md) | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | `aadb033` (2026-12-22); 22-page deck; dedicated report, the repo is also one of the 30 in top30-claude-plugins |
 | [ppt-master](ppt-master/report.md) | [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | `d9bcead` (2026-12-24); 22-page deck; dedicated report, the repo is also one of the 30 in top30-claude-plugins |
+| [humanizer](humanizer/report.md) | [blader/humanizer](https://github.com/blader/humanizer) | `772ddef` (2026-12-20); 22-page deck; dedicated report, the repo is also one of the 30 in top30-claude-plugins |
