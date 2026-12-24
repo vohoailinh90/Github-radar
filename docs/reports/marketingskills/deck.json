@@ -1,0 +1,30 @@
+{
+ "canvas": "https://moda.app/canvas/4af40d68-c935-41d8-b5ef-1463f0a74ff2?source=agent",
+ "pages": 23,
+ "built": "2026-12-24",
+ "brand_kit": null,
+ "slides_json_sha256": "f9a75dd0aa7fe89cfcad863ab5a5138f5d8c650f6cbec6c217f0d513613bc5c8",
+ "source": {
+  "repo": "https://github.com/coreyhaines31/marketingskills",
+  "commit": "52e78c716af775e50b80f72025413872aa0b09b5"
+ },
+ "design": "Github-radar R29 / 1920x1080 / Arial + Bricolage Grotesque / cream, ink, blue, amber, teal, red (deck-style of Multiple-report)",
+ "drawn_text_differences": [
+  "Footer reads 'Github-radar · R29 · NN/23' instead of the Multiple-report label.",
+  "Progress dots of the gen.py footer are not drawn."
+ ],
+ "export_caveats": [
+  "Moda's export stamps a small moda.app badge on every page.",
+  "Fonts are referenced by name, not embedded.",
+  "Moda has no Arial: the canvas is drawn in Inter; the exported PPTX was post-processed with python-pptx to Arial and given the speaker notes of slides.json."
+ ],
+ "verification": {
+  "gate": "check_lesson.py R29 OK (warnings only)",
+  "canvas_pages_screenshotted": "none; checked by rendering the exported PPTX with LibreOffice",
+  "pptx_pages": 23
+ },
+ "artifacts": {
+  "marketingskills.pptx": "423f05a0e02baa8e13a6c022c96fc7b1af3baa1bfb9b3575f568c6aa153b07ea"
+ },
+ "status": "done"
+}

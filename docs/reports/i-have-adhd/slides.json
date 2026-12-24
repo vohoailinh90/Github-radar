@@ -1,0 +1,392 @@
+{
+ "title": "i-have-adhd: bắt trợ lý nói việc trước",
+ "subtitle": "Đọc repo ayghri/i-have-adhd ở commit 658a9d0ff51e",
+ "slides": [
+  {
+   "title": "Mục lục",
+   "section": "Dành cho người mới",
+   "chapter": "Mục lục",
+   "sources": [],
+   "layout": "contents",
+   "tone": "light",
+   "bullets": [
+    "Bắt đầu: là gì, thử lần đầu, hồ sơ",
+    "Quy tắc: vì sao cần, mười quy tắc, khi nào được phá lệ",
+    "Cơ chế và thử nghiệm: chế độ luôn bật, kết quả tự chấm, áp dụng cho mình",
+    "Cân nhắc: chỉnh sửa, phản biện, có nên dùng"
+   ],
+   "notes": "Bài đi theo bốn chặng: làm quen, quy tắc, cơ chế và bằng chứng, rồi cân nhắc."
+  },
+  {
+   "title": "Thử lần đầu trong bốn bước",
+   "section": "Dành cho người mới",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S2",
+    "S6"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Đọc tệp quy tắc SKILL.md (liên kết ở slide nguồn)",
+    "Cài theo hướng dẫn trong INSTALL.md",
+    "Gõ /i-have-adhd rồi hỏi một việc nhiều bước",
+    "Muốn tắt, gõ: stop adhd mode"
+   ],
+   "notes": "Không cài được thì chỉ cần dặn: cho bước đầu tiên trước."
+  },
+  {
+   "title": "Gọi tay, giữ cả phiên",
+   "section": "Tóm tắt",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S2",
+    "S4"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Bạn gọi kỹ năng này một lần, trợ lý theo nó đến hết cuộc trò chuyện",
+    "Kỹ năng là một tệp chỉ dẫn để trợ lý AI đọc và làm theo",
+    "Đây không phải công cụ y tế"
+   ],
+   "notes": "Muốn luôn bật thì tạo một tệp đánh dấu."
+  },
+  {
+   "title": "Hồ sơ nhanh",
+   "section": "Hồ sơ nhanh",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1",
+    "S2",
+    "S3",
+    "S8"
+   ],
+   "layout": "profile-card",
+   "tone": "dark",
+   "bullets": [],
+   "notes": "Số sao đổi theo ngày.",
+   "facts": [
+    {
+     "label": "Là gì",
+     "text": "Tệp chỉ dẫn đổi cách trợ lý trình bày câu trả lời"
+    },
+    {
+     "label": "Cách gọi",
+     "text": "Gõ lệnh, hoặc đặt chế độ luôn bật"
+    },
+    {
+     "label": "Giấy phép",
+     "text": "MIT: được dùng và sửa miễn phí"
+    },
+    {
+     "label": "Giúp gì",
+     "text": "Thấy ngay việc cần làm"
+    },
+    {
+     "label": "Không làm",
+     "text": "Không làm câu trả lời đúng hơn"
+    },
+    {
+     "label": "Phổ biến",
+     "text": "67.644 sao trên GitHub (24/12/2026)"
+    }
+   ]
+  },
+  {
+   "title": "Vấn đề nó nhắm tới",
+   "section": "Vấn đề nó nhắm tới",
+   "chapter": "Quy tắc",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "layout": "explainer",
+   "tone": "light",
+   "bullets": [
+    "Trí nhớ làm việc: hẹp",
+    "Bắt đầu: khó nhất",
+    "Tiến bộ: phải nhìn thấy"
+   ],
+   "notes": "Người viết không kiểm cuốn sách gốc.",
+   "body": "Tệp kỹ năng nêu năm điều về cách người đọc **ADHD** tiếp nhận: trí nhớ làm việc hẹp; biết đáp án chưa phải là làm; **bắt đầu** là bước khó nhất; ước lượng mơ hồ nghe như nhau; tiến bộ không nhìn thấy thì như không có [S2]. README ghi nó dựa lỏng theo cuốn *The Adult ADHD Tool Kit*, áp vào cách **mô hình trả lời**, không phải cách người sắp xếp ngày sống [S1]."
+  },
+  {
+   "title": "Năm quy tắc đầu",
+   "section": "Mười quy tắc",
+   "chapter": "Quy tắc",
+   "sources": [
+    "S1"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Mở đầu bằng việc cần làm",
+    "Việc nhiều bước thì đánh số",
+    "Kết bằng một bước cụ thể",
+    "Dẹp chuyện ngoài lề",
+    "Mỗi lượt nhắc lại đang ở đâu"
+   ],
+   "notes": "Đây là nửa đầu của danh sách."
+  },
+  {
+   "title": "Năm quy tắc sau",
+   "section": "Mười quy tắc",
+   "chapter": "Quy tắc",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "layout": "lookup-table",
+   "tone": "light",
+   "bullets": [
+    "Thời gian: ước lượng bằng con số",
+    "Tiến bộ: cho thấy việc đã xong",
+    "Lỗi: nói bình thản",
+    "Danh sách: tối đa 5 mục",
+    "Gọn: không mở bài, không tóm lại, không câu kết"
+   ],
+   "notes": "Giới hạn 5 mục chỉ là cách trình bày."
+  },
+  {
+   "title": "Ba điều làm nên khác biệt",
+   "section": "Mười quy tắc",
+   "chapter": "Quy tắc",
+   "sources": [
+    "S2"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Mở bằng việc làm được ngay, khỏi phải lọc",
+    "Đánh số để dừng giữa chừng vẫn quay lại được",
+    "Kết bằng một bước làm được trong hai phút"
+   ],
+   "notes": "Nhận định về mức khác biệt là suy luận."
+  },
+  {
+   "title": "Trước và sau",
+   "section": "Một ví dụ trước và sau",
+   "chapter": "Quy tắc",
+   "sources": [
+    "S1"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "bullets": [
+    "Trước: khen câu hỏi, kể bối cảnh",
+    "Trước: ba hướng và lời chúc",
+    "Sau: sửa tệp ở dòng 42",
+    "Sau: ba bước, dán dòng lỗi"
+   ],
+   "notes": "Ví dụ lấy từ README."
+  },
+  {
+   "title": "Khi nào phá lệ",
+   "section": "Khi nào phá lệ",
+   "chapter": "Quy tắc",
+   "sources": [
+    "S2"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Bạn xin giải thích thì nó giải thích đủ",
+    "Sắp xoá hay ghi đè thứ khó lấy lại: hỏi trước",
+    "Ba lượt vẫn lỗi: soát lại giả định",
+    "Yêu cầu mơ hồ: hỏi một câu ngắn"
+   ],
+   "notes": "An toàn thắng ngắn gọn."
+  },
+  {
+   "title": "Phép thử hai dòng",
+   "section": "Kiểm trước khi gửi",
+   "chapter": "Quy tắc",
+   "sources": [
+    "S2"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Chỉ đọc dòng đầu và dòng cuối: biết việc tiếp theo chưa?",
+    "Biết chuyện vừa xảy ra chưa?",
+    "Giữ lời rào đón khi thật sự không chắc"
+   ],
+   "notes": "Dùng được cho email của chính bạn."
+  },
+  {
+   "title": "Chế độ luôn bật chạy ra sao",
+   "section": "Hook luôn bật",
+   "chapter": "Cơ chế và thử nghiệm",
+   "sources": [
+    "S4",
+    "S7"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Mở phiên, chương trình nhỏ (hook) tìm tệp đánh dấu",
+    "Không có tệp: dừng, không làm gì",
+    "Có tệp: đọc bộ quy tắc và đưa cho trợ lý"
+   ],
+   "notes": "Người viết không thấy lệnh mạng trong tệp này."
+  },
+  {
+   "title": "Dự án tự chấm",
+   "section": "Đánh giá kèm kho",
+   "chapter": "Cơ chế và thử nghiệm",
+   "sources": [
+    "S5"
+   ],
+   "layout": "lookup-table",
+   "tone": "light",
+   "bullets": [
+    "Cách thử: 14 tình huống, mỗi cái 3 lượt",
+    "Điểm trung bình: tăng từ 4,045 lên 4,473",
+    "Lỗi nặng: giảm từ 7 còn 3",
+    "Kết luận: còn lỗi nặng nên chưa đạt chuẩn"
+   ],
+   "notes": "Giám khảo là cùng một mô hình."
+  },
+  {
+   "title": "Tin nhắn cho đồng nghiệp",
+   "section": "Dùng cho chính mình",
+   "chapter": "Cơ chế và thử nghiệm",
+   "sources": [
+    "S1"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Việc cần họ làm",
+    "Hạn lúc nào",
+    "Chỉ phần cần xem",
+    "Cách trả lời nếu không được"
+   ],
+   "notes": "Đây là suy luận, không phải lời khuyên trị liệu."
+  },
+  {
+   "title": "Fork rồi sửa",
+   "section": "Chỉnh theo ý mình",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Gỡ bản gốc trước khi cài bản fork vì trùng tên",
+    "Đọc lại để quy tắc không chỏi nhau",
+    "Ghi lại vì sao đổi"
+   ],
+   "notes": "Ví dụ: cho phép 7 mục."
+  },
+  {
+   "title": "Với tiếng Việt",
+   "section": "Với tiếng Việt",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S2"
+   ],
+   "layout": "lookup-table",
+   "tone": "dark",
+   "bullets": [
+    "Quy tắc: được viết bằng tiếng Anh",
+    "Khi hỏi tiếng Việt: suy luận là vẫn áp được",
+    "Câu khách sáo tiếng Việt: có thể vẫn lọt",
+    "Khắc phục: nhắc thẳng trong câu hỏi"
+   ],
+   "notes": "Người viết chưa thử."
+  },
+  {
+   "title": "Phản biện",
+   "section": "Phản biện",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S5"
+   ],
+   "layout": "card-grid",
+   "tone": "light",
+   "bullets": [
+    "Bối cảnh: trả lời ngắn dễ thiếu phần giải thích",
+    "Con người: ADHD mỗi người một khác",
+    "Số phút: ước lượng có thể bịa",
+    "Cái tên: dễ tưởng là công cụ y tế"
+   ],
+   "notes": "Bằng chứng nhỏ và do dự án tự chạy."
+  },
+  {
+   "title": "Đáng dùng hay không",
+   "section": "Khi nào đáng dùng",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "dark",
+   "bullets": [
+    "Đáng thử: câu trả lời dài, khó bắt tay làm",
+    "Đáng thử: việc nhiều bước hay bị ngắt",
+    "Không cần: bạn đang học chủ đề mới",
+    "Không cần: lúc đó cứ xin giải thích"
+   ],
+   "notes": "Đây là suy luận."
+  },
+  {
+   "title": "Điều cần nhớ",
+   "section": "Điều cần nhớ",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S2",
+    "S4"
+   ],
+   "layout": "numbered-rows",
+   "tone": "light",
+   "bullets": [
+    "Việc cần làm ở dòng đầu",
+    "Nguy hiểm thì hỏi trước",
+    "Luôn bật là tuỳ chọn",
+    "Không phải công cụ y tế"
+   ],
+   "notes": "Bốn điều đủ để dùng."
+  },
+  {
+   "title": "Lưu ý",
+   "section": "Lưu ý",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S3",
+    "S8",
+    "S9"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "dark",
+   "bullets": [
+    "Không phải lời khuyên y tế: khó khăn kéo dài thì gặp chuyên gia",
+    "Người viết chỉ đọc bản ngày 10/12/2026, chưa chạy thử",
+    "Không cài cũng được: dặn trợ lý cho bước đầu tiên trước"
+   ],
+   "notes": "Đừng đăng lỗ hổng công khai."
+  },
+  {
+   "title": "Nguồn tham khảo",
+   "section": "Nguồn tham khảo",
+   "chapter": "Nguồn tham khảo",
+   "sources": [],
+   "layout": "references",
+   "tone": "dark",
+   "bullets": [
+    "S1: README.md",
+    "S2: SKILL.md",
+    "S3: LICENSE",
+    "S4: always-on.mjs",
+    "S5: evals/RESULTS.md",
+    "S6: INSTALL.md",
+    "S7: hooks.json",
+    "S8: GitHub API",
+    "S9: SECURITY.md"
+   ],
+   "notes": "Mỗi nguồn là liên kết tới đúng tệp ở commit đã ghim; bấm để mở và tự đối chiếu với điều bài nói. Số sao và fork lấy từ GitHub ở ngày đọc và thay đổi theo thời gian."
+  }
+ ]
+}

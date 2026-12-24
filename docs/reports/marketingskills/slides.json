@@ -1,0 +1,415 @@
+{
+ "title": "Marketing Skills: bộ kỹ năng tiếp thị cho agent",
+ "subtitle": "Đọc repo coreyhaines31/marketingskills ở commit 52e78c716af7",
+ "slides": [
+  {
+   "title": "Mục lục",
+   "section": "Dành cho người mới",
+   "chapter": "Mục lục",
+   "sources": [],
+   "layout": "contents",
+   "tone": "light",
+   "bullets": [
+    "Bắt đầu: là gì, thử lần đầu, hồ sơ",
+    "Bên trong: hồ sơ sản phẩm, sáu nhóm việc, ví dụ một kỹ năng",
+    "Cài và giữ an toàn: mã truy cập, luật gửi thư, tài trợ, cài đặt",
+    "Cân nhắc: kiểm đề xuất, phản biện, có nên dùng"
+   ],
+   "notes": "Bài đi theo bốn chặng: làm quen, xem bên trong, nhận rủi ro, rồi cân nhắc."
+  },
+  {
+   "title": "Thử lần đầu trong bốn bước",
+   "section": "Dành cho người mới",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Cài riêng kỹ năng copywriting",
+    "Mở một trang không có dữ liệu khách",
+    "Xin ba tiêu đề, chỉ dùng sự thật trên trang",
+    "Chưa nối tài khoản, chưa gửi gì"
+   ],
+   "notes": "Dấu hiệu tốt: nó hỏi thêm về khách hàng."
+  },
+  {
+   "title": "Nền là bối cảnh sản phẩm",
+   "section": "Tóm tắt",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1",
+    "S3"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Trợ lý đọc bản mô tả sản phẩm của bạn trước rồi mới khuyên",
+    "Kỹ năng là một tệp chỉ dẫn để trợ lý AI đọc và làm theo",
+    "Mỗi tệp lo một việc tiếp thị"
+   ],
+   "notes": "Người viết chưa cài hay chạy."
+  },
+  {
+   "title": "Hồ sơ nhanh",
+   "section": "Hồ sơ nhanh",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1",
+    "S2",
+    "S6",
+    "S8"
+   ],
+   "layout": "profile-card",
+   "tone": "dark",
+   "bullets": [],
+   "notes": "Số đếm do người viết thực hiện.",
+   "facts": [
+    {
+     "label": "Là gì",
+     "text": "Bộ tệp chỉ dẫn tiếp thị cho trợ lý AI"
+    },
+    {
+     "label": "Số kỹ năng",
+     "text": "53 (người viết đếm)"
+    },
+    {
+     "label": "Cho ai",
+     "text": "Đội nhỏ tự làm tiếp thị"
+    },
+    {
+     "label": "Giấy phép",
+     "text": "MIT: được dùng và sửa miễn phí"
+    },
+    {
+     "label": "Tài trợ",
+     "text": "8 đối tác trả phí, có công bố"
+    },
+    {
+     "label": "Phổ biến",
+     "text": "68.237 sao trên GitHub (24/12/2026)"
+    }
+   ]
+  },
+  {
+   "title": "Vài từ cần biết",
+   "section": "Vài từ cần biết trước",
+   "chapter": "Bên trong",
+   "sources": [
+    "S1"
+   ],
+   "layout": "lookup-table",
+   "tone": "light",
+   "bullets": [
+    "Chuyển đổi: người xem đăng ký, mua, đặt lịch",
+    "SEO: làm cho trang dễ được tìm thấy",
+    "Định vị: cho ai, khác gì lựa chọn kia",
+    "Thử A/B: hai nhóm xem hai bản rồi so",
+    "Khách lý tưởng: nhóm được lợi nhất"
+   ],
+   "notes": "Giải thích của người viết."
+  },
+  {
+   "title": "Tệp bối cảnh sản phẩm",
+   "section": "Tệp bối cảnh sản phẩm",
+   "chapter": "Bên trong",
+   "sources": [
+    "S3"
+   ],
+   "layout": "explainer",
+   "tone": "dark",
+   "bullets": [
+    "Nội dung: sản phẩm, khách, định vị",
+    "Nơi lưu: trong thư mục .agents",
+    "Cẩn thận: giả định khác lời khách"
+   ],
+   "notes": "Đừng đưa dữ liệu cá nhân khách vào tệp.",
+   "body": "Kỹ năng nền giúp bạn viết một tài liệu ngắn về sản phẩm, **khách lý tưởng**, định vị, đối thủ, lời khách hay nói và giọng thương hiệu [S3]. Nó có thể tự phác bản đầu từ mã và trang giới thiệu, rồi bạn **sửa**; sửa lớn thì tăng phiên bản và ghi nhật ký [S3]. Theo suy luận của người viết, bản tự phác nói điều bạn **định làm**, chưa chắc điều khách nghĩ, nên hãy đánh dấu câu nào là giả định."
+  },
+  {
+   "title": "Sáu nhóm việc",
+   "section": "Có những gì",
+   "chapter": "Bên trong",
+   "sources": [
+    "S1"
+   ],
+   "layout": "lookup-table",
+   "tone": "light",
+   "bullets": [
+    "Không ai tìm thấy trang: seo-audit",
+    "Vào mà không mua: cro, signup",
+    "Cần viết chữ: copywriting, emails",
+    "Quảng cáo, đo số: ads, analytics",
+    "Giá và ra mắt: pricing, launch",
+    "Chưa biết khách là ai: customer-research"
+   ],
+   "notes": "Đừng cài hết cùng lúc."
+  },
+  {
+   "title": "Viết thư chào hàng (cold-email)",
+   "section": "Một kỹ năng trông thế nào",
+   "chapter": "Bên trong",
+   "sources": [
+    "S7"
+   ],
+   "layout": "flow",
+   "tone": "dark",
+   "bullets": [
+    "Đọc hồ sơ sản phẩm",
+    "Hỏi người nhận là ai",
+    "Nêu lợi ích và bằng chứng",
+    "Thư đầu chỉ 35–50 chữ",
+    "Bạn đọc, duyệt rồi mới gửi"
+   ],
+   "notes": "Bước duyệt là khuyến nghị của người viết."
+  },
+  {
+   "title": "Con số là điểm xuất phát",
+   "section": "Một kỹ năng trông thế nào",
+   "chapter": "Bên trong",
+   "sources": [
+    "S7"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Con số trong tệp để thử, không phải luật cho mọi ngành",
+    "Thống kê dẫn từ bên thứ ba",
+    "Người viết không kiểm"
+   ],
+   "notes": "Thử trên danh sách nhỏ trước."
+  },
+  {
+   "title": "Nối công cụ cẩn thận",
+   "section": "Nối công cụ và khoá",
+   "chapter": "Cài và giữ an toàn",
+   "sources": [
+    "S4",
+    "S5"
+   ],
+   "layout": "card-grid",
+   "tone": "dark",
+   "bullets": [
+    "Từng cái: chỉ nối công cụ bạn đã chọn",
+    "Khoá: mã bí mật vào tài khoản, không dán vào chat",
+    "Môi trường thử: tập trước, chưa đụng dữ liệu thật",
+    "Chạy thử (dry-run): xem lệnh mà chưa gửi"
+   ],
+   "notes": "Đây là hướng dẫn của kho."
+  },
+  {
+   "title": "Chặn việc không rút lại được",
+   "section": "Nối công cụ và khoá",
+   "chapter": "Cài và giữ an toàn",
+   "sources": [
+    "S5"
+   ],
+   "layout": "numbered-rows",
+   "tone": "light",
+   "bullets": [
+    "Chỉ cấp khoá cho phép xem, chưa cho sửa",
+    "Chạy thử không gửi thật rồi tự kiểm",
+    "Người duyệt mọi lệnh gửi và chi tiền",
+    "Đặt mức chi tối đa ngay trên trang quảng cáo"
+   ],
+   "notes": "Thư đã đi không gọi lại được."
+  },
+  {
+   "title": "Xem khác sửa",
+   "section": "Nối công cụ và khoá",
+   "chapter": "Cài và giữ an toàn",
+   "sources": [
+    "S4"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "dark",
+   "bullets": [
+    "Trợ lý chỉ được xem: sai thì hiểu nhầm số; được sửa: có thể gửi nhầm cả danh sách",
+    "Cấp quyền thấp nhất đủ dùng, có ngày hết hạn",
+    "Thu hồi khoá khi thử xong"
+   ],
+   "notes": "Ghi lại khoá nào cấp cho việc gì."
+  },
+  {
+   "title": "Thư và dữ liệu",
+   "section": "Luật thư và dữ liệu khách",
+   "chapter": "Cài và giữ an toàn",
+   "sources": [
+    "S1"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "bullets": [
+    "Thư: người nhận phải có cách từ chối",
+    "Thư: kiểm luật ở nơi người nhận sống",
+    "Dữ liệu: chỉ đưa vào khi công ty cho phép",
+    "Dữ liệu: xoá phần không cần thiết"
+   ],
+   "notes": "Không phải tư vấn pháp lý."
+  },
+  {
+   "title": "Tài trợ có công bố",
+   "section": "Tài trợ và tính độc lập",
+   "chapter": "Cài và giữ an toàn",
+   "sources": [
+    "S6",
+    "S9"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "dark",
+   "bullets": [
+    "Kho nói tiền tài trợ không mua được lời khuyên, người viết chưa kiểm được",
+    "Có 8 đối tác trả phí đang hoạt động",
+    "Trước khi chọn công cụ, xem nó có phải đối tác không"
+   ],
+   "notes": "Hãy so với một lựa chọn khác."
+  },
+  {
+   "title": "Cài đặt",
+   "section": "Cài đặt",
+   "chapter": "Cài và giữ an toàn",
+   "sources": [
+    "S1",
+    "S10"
+   ],
+   "layout": "lookup-table",
+   "tone": "light",
+   "bullets": [
+    "Cách nhanh: chạy lệnh npx skills add",
+    "Claude Code: cài như một plugin",
+    "Nâng từ bản 1.x: lệnh xoá rất mạnh, nhờ người rành",
+    "Ổn định: xem bảng phiên bản trước khi nâng"
+   ],
+   "notes": "Lệnh rm -rf xoá hẳn, không hoàn tác."
+  },
+  {
+   "title": "Đo một thay đổi",
+   "section": "Đo kết quả cho đàng hoàng",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1"
+   ],
+   "layout": "flow",
+   "tone": "dark",
+   "bullets": [
+    "Ghi số hiện tại",
+    "Đổi một thứ",
+    "Chờ đủ lâu",
+    "So sánh",
+    "Ghi cả lần thua"
+   ],
+   "notes": "Đừng tuyên bố thắng sau vài ngày."
+  },
+  {
+   "title": "Bốn câu hỏi",
+   "section": "Kiểm một đề xuất trước khi làm",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1"
+   ],
+   "layout": "numbered-rows",
+   "tone": "light",
+   "bullets": [
+    "Dựa trên dữ liệu nào của mình",
+    "Sai thì mất gì, gỡ được không",
+    "Đo bằng số nào, bao lâu",
+    "Có hứa điều không giữ được không"
+   ],
+   "notes": "Không trả lời được thì chỉ thử nhỏ."
+  },
+  {
+   "title": "Phản biện",
+   "section": "Phản biện",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S5",
+    "S7",
+    "S9",
+    "S10"
+   ],
+   "layout": "card-grid",
+   "tone": "dark",
+   "bullets": [
+    "Nhiều: khó biết kỹ năng nào đáng tin",
+    "Mẹo tiếp thị: lỗi thời rất nhanh",
+    "Số liệu: lấy từ bên thứ ba, chưa kiểm",
+    "Đối tác trả phí: có thể làm lệch lựa chọn"
+   ],
+   "notes": "Kịch bản gọi API thật tăng rủi ro."
+  },
+  {
+   "title": "Đáng dùng hay không",
+   "section": "Khi nào đáng dùng",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "bullets": [
+    "Đáng thử: đội nhỏ tự làm tiếp thị",
+    "Đáng thử: bạn đo được một thay đổi",
+    "Không cần: đã có người làm chuyên",
+    "Không cần: ngành phải duyệt từng câu"
+   ],
+   "notes": "Đây là suy luận."
+  },
+  {
+   "title": "Điều cần nhớ",
+   "section": "Điều cần nhớ",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S3",
+    "S5"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Viết và tự sửa tệp bối cảnh",
+    "Cài từng kỹ năng",
+    "Khoá chỉ đọc, người duyệt việc gửi",
+    "Số liệu là giả thuyết"
+   ],
+   "notes": "Bốn điều này giữ bạn an toàn."
+  },
+  {
+   "title": "Lưu ý",
+   "section": "Lưu ý",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S2",
+    "S8"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Người viết chỉ đọc tài liệu, chưa chạy và chưa nối tài khoản nào",
+    "Bản được đọc là bản ngày 21/12/2026",
+    "Đây không phải khuyến nghị mua hay dùng đối tác nào"
+   ],
+   "notes": "Không phải tư vấn pháp lý."
+  },
+  {
+   "title": "Nguồn tham khảo",
+   "section": "Nguồn tham khảo",
+   "chapter": "Nguồn tham khảo",
+   "sources": [],
+   "layout": "references",
+   "tone": "dark",
+   "bullets": [
+    "S1: README.md",
+    "S2: LICENSE",
+    "S3: product-marketing",
+    "S4: tools/SETUP.md",
+    "S5: tools/clis",
+    "S6: partners.json",
+    "S7: cold-email",
+    "S8: GitHub API",
+    "S9: PARTNERS.md",
+    "S10: VERSIONS.md"
+   ],
+   "notes": "Mỗi nguồn là liên kết tới đúng tệp ở commit đã ghim; bấm để mở và tự đối chiếu với điều bài nói. Số sao và fork lấy từ GitHub ở ngày đọc và thay đổi theo thời gian."
+  }
+ ]
+}

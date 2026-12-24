@@ -1,0 +1,79 @@
+{
+ "snapshot_date": "2026-12-24",
+ "repo": "https://github.com/coreyhaines31/marketingskills",
+ "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+ "branch": "main",
+ "commit_date": "2026-12-21",
+ "sources": [
+  {
+   "id": "S1",
+   "name": "coreyhaines31/marketingskills — README.md",
+   "url": "https://github.com/coreyhaines31/marketingskills/blob/HEAD/README.md",
+   "pinned_url": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/README.md",
+   "commit": "52e78c716af775e50b80f72025413872aa0b09b5"
+  },
+  {
+   "id": "S2",
+   "name": "coreyhaines31/marketingskills — LICENSE",
+   "url": "https://github.com/coreyhaines31/marketingskills/blob/HEAD/LICENSE",
+   "pinned_url": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/LICENSE",
+   "commit": "52e78c716af775e50b80f72025413872aa0b09b5"
+  },
+  {
+   "id": "S3",
+   "name": "coreyhaines31/marketingskills — skills/product-marketing/SKILL.md",
+   "url": "https://github.com/coreyhaines31/marketingskills/blob/HEAD/skills/product-marketing/SKILL.md",
+   "pinned_url": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/product-marketing/SKILL.md",
+   "commit": "52e78c716af775e50b80f72025413872aa0b09b5"
+  },
+  {
+   "id": "S4",
+   "name": "coreyhaines31/marketingskills — tools/SETUP.md",
+   "url": "https://github.com/coreyhaines31/marketingskills/blob/HEAD/tools/SETUP.md",
+   "pinned_url": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/tools/SETUP.md",
+   "commit": "52e78c716af775e50b80f72025413872aa0b09b5"
+  },
+  {
+   "id": "S5",
+   "name": "coreyhaines31/marketingskills — tools/clis/README.md",
+   "url": "https://github.com/coreyhaines31/marketingskills/blob/HEAD/tools/clis/README.md",
+   "pinned_url": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/tools/clis/README.md",
+   "commit": "52e78c716af775e50b80f72025413872aa0b09b5"
+  },
+  {
+   "id": "S6",
+   "name": "coreyhaines31/marketingskills — partners.json",
+   "url": "https://github.com/coreyhaines31/marketingskills/blob/HEAD/partners.json",
+   "pinned_url": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/partners.json",
+   "commit": "52e78c716af775e50b80f72025413872aa0b09b5"
+  },
+  {
+   "id": "S7",
+   "name": "coreyhaines31/marketingskills — skills/cold-email/SKILL.md",
+   "url": "https://github.com/coreyhaines31/marketingskills/blob/HEAD/skills/cold-email/SKILL.md",
+   "pinned_url": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/cold-email/SKILL.md",
+   "commit": "52e78c716af775e50b80f72025413872aa0b09b5"
+  },
+  {
+   "id": "S8",
+   "name": "coreyhaines31/marketingskills — GitHub API (68.237 sao, 10.226 fork, ngày 24/12/2026)",
+   "url": "https://github.com/coreyhaines31/marketingskills",
+   "pinned_url": "https://github.com/coreyhaines31/marketingskills",
+   "commit": "52e78c716af775e50b80f72025413872aa0b09b5"
+  },
+  {
+   "id": "S9",
+   "name": "coreyhaines31/marketingskills — tools/PARTNERS.md",
+   "url": "https://github.com/coreyhaines31/marketingskills/blob/HEAD/tools/PARTNERS.md",
+   "pinned_url": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/tools/PARTNERS.md",
+   "commit": "52e78c716af775e50b80f72025413872aa0b09b5"
+  },
+  {
+   "id": "S10",
+   "name": "coreyhaines31/marketingskills — VERSIONS.md",
+   "url": "https://github.com/coreyhaines31/marketingskills/blob/HEAD/VERSIONS.md",
+   "pinned_url": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/VERSIONS.md",
+   "commit": "52e78c716af775e50b80f72025413872aa0b09b5"
+  }
+ ]
+}

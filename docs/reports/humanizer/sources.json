@@ -1,0 +1,44 @@
+{
+ "snapshot_date": "2026-12-24",
+ "repo": "https://github.com/blader/humanizer",
+ "commit": "772ddef05eaca885ea74a24eb3ff56c96a200a3b",
+ "branch": "main",
+ "commit_date": "2026-12-20",
+ "sources": [
+  {
+   "id": "S1",
+   "name": "blader/humanizer — README.md",
+   "url": "https://github.com/blader/humanizer/blob/HEAD/README.md",
+   "pinned_url": "https://github.com/blader/humanizer/blob/772ddef05eaca885ea74a24eb3ff56c96a200a3b/README.md",
+   "commit": "772ddef05eaca885ea74a24eb3ff56c96a200a3b"
+  },
+  {
+   "id": "S2",
+   "name": "blader/humanizer — SKILL.md",
+   "url": "https://github.com/blader/humanizer/blob/HEAD/SKILL.md",
+   "pinned_url": "https://github.com/blader/humanizer/blob/772ddef05eaca885ea74a24eb3ff56c96a200a3b/SKILL.md",
+   "commit": "772ddef05eaca885ea74a24eb3ff56c96a200a3b"
+  },
+  {
+   "id": "S3",
+   "name": "blader/humanizer — LICENSE",
+   "url": "https://github.com/blader/humanizer/blob/HEAD/LICENSE",
+   "pinned_url": "https://github.com/blader/humanizer/blob/772ddef05eaca885ea74a24eb3ff56c96a200a3b/LICENSE",
+   "commit": "772ddef05eaca885ea74a24eb3ff56c96a200a3b"
+  },
+  {
+   "id": "S4",
+   "name": "blader/humanizer — CHANGELOG.md",
+   "url": "https://github.com/blader/humanizer/blob/HEAD/CHANGELOG.md",
+   "pinned_url": "https://github.com/blader/humanizer/blob/772ddef05eaca885ea74a24eb3ff56c96a200a3b/CHANGELOG.md",
+   "commit": "772ddef05eaca885ea74a24eb3ff56c96a200a3b"
+  },
+  {
+   "id": "S5",
+   "name": "blader/humanizer — GitHub API (84.090 sao, 6.704 fork, ngày 24/12/2026)",
+   "url": "https://github.com/blader/humanizer",
+   "pinned_url": "https://github.com/blader/humanizer",
+   "commit": "772ddef05eaca885ea74a24eb3ff56c96a200a3b"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "canvas": "https://moda.app/canvas/2b333ae0-0bd4-439a-bd02-31c404e71550?source=agent",
+ "pages": 22,
+ "built": "2026-12-24",
+ "brand_kit": null,
+ "slides_json_sha256": "65b87cb05c32af0944df1c4d789ffc0aa9c97fb6b62bc1dcb97546169c86ed36",
+ "source": {
+  "repo": "https://github.com/ayghri/i-have-adhd",
+  "commit": "658a9d0ff51e087300d864d8fa3569426337f997"
+ },
+ "design": "Github-radar R28 / 1920x1080 / Arial + Bricolage Grotesque / cream, ink, blue, amber, teal, red (deck-style of Multiple-report)",
+ "drawn_text_differences": [
+  "Footer reads 'Github-radar · R28 · NN/22' instead of the Multiple-report label.",
+  "Progress dots of the gen.py footer are not drawn."
+ ],
+ "export_caveats": [
+  "Moda's export stamps a small moda.app badge on every page.",
+  "Fonts are referenced by name, not embedded.",
+  "Moda has no Arial: the canvas is drawn in Inter; the exported PPTX was post-processed with python-pptx to Arial and given the speaker notes of slides.json."
+ ],
+ "verification": {
+  "gate": "check_lesson.py R28 OK (warnings only)",
+  "canvas_pages_screenshotted": "none; checked by rendering the exported PPTX with LibreOffice",
+  "pptx_pages": 22
+ },
+ "artifacts": {
+  "i-have-adhd.pptx": "c4aac291f5f2cf2da2e273b6a1c216a67f07187cb988a77af54f42b56b1ae080"
+ },
+ "status": "done"
+}

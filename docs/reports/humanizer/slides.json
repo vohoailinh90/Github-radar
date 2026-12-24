@@ -1,0 +1,386 @@
+{
+ "title": "Humanizer: sửa văn tiếng Anh nghe như máy",
+ "subtitle": "Đọc repo blader/humanizer ở commit 772ddef05eac",
+ "slides": [
+  {
+   "title": "Mục lục",
+   "section": "Dành cho người mới",
+   "chapter": "Mục lục",
+   "sources": [],
+   "layout": "contents",
+   "tone": "light",
+   "bullets": [
+    "Bắt đầu: là gì, thử lần đầu, hồ sơ",
+    "Dấu hiệu: vì sao văn máy dễ bị nhận ra, sáu nhóm lỗi, giữ giọng riêng",
+    "Giữ sự thật và cách dùng: giữ gì, rủi ro thêm chi tiết, cách cài và dùng",
+    "Cân nhắc: bằng chứng, tiếng Việt, có nên dùng"
+   ],
+   "notes": "Bài đi theo bốn chặng: hiểu công cụ, nhận dấu hiệu, giữ sự thật đúng, rồi cân nhắc."
+  },
+  {
+   "title": "Thử lần đầu trong bốn bước",
+   "section": "Dành cho người mới",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Chọn đoạn tiếng Anh không mật",
+    "Chép SKILL.md hoặc cài bằng npx",
+    "Xin bản viết lại kèm các chỗ sửa",
+    "Đối chiếu số, tên và câu kết"
+   ],
+   "notes": "Dấu hiệu tốt: ngắn hơn mà không đổi sự thật."
+  },
+  {
+   "title": "Ý chính",
+   "section": "Tóm tắt",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S2"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Humanizer dặn trợ lý sửa văn tiếng Anh nghe như máy mà giữ nguyên ý",
+    "Kỹ năng là một tệp chỉ dẫn để trợ lý AI đọc và làm theo",
+    "Đoạn đã ổn thì nó để yên"
+   ],
+   "notes": "Agent là trợ lý AI tự làm được một số việc."
+  },
+  {
+   "title": "Hồ sơ nhanh",
+   "section": "Hồ sơ nhanh",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1",
+    "S2",
+    "S3",
+    "S5"
+   ],
+   "layout": "profile-card",
+   "tone": "dark",
+   "bullets": [],
+   "notes": "Sao nhiều không phải bằng chứng chất lượng.",
+   "facts": [
+    {
+     "label": "Là gì",
+     "text": "Tệp chỉ dẫn sửa văn tiếng Anh nghe như máy"
+    },
+    {
+     "label": "Dùng cho",
+     "text": "Thư, ghi chú, bài viết tiếng Anh"
+    },
+    {
+     "label": "Giấy phép",
+     "text": "MIT: được dùng và sửa miễn phí"
+    },
+    {
+     "label": "Ngôn ngữ",
+     "text": "Chỉ tiếng Anh"
+    },
+    {
+     "label": "Phiên bản",
+     "text": "5.0.2"
+    },
+    {
+     "label": "Phổ biến",
+     "text": "84.090 sao trên GitHub (24/12/2026)"
+    }
+   ]
+  },
+  {
+   "title": "Vì sao dễ nhận ra",
+   "section": "Vì sao văn máy dễ nhận ra",
+   "chapter": "Dấu hiệu",
+   "sources": [
+    "S2"
+   ],
+   "layout": "explainer",
+   "tone": "light",
+   "bullets": [
+    "Lời khen mở đầu: thừa",
+    "Đúng ba ý: nghe như khuôn",
+    "Câu chốt sâu sắc: rỗng"
+   ],
+   "notes": "Phần này diễn giải cho người mới.",
+   "body": "Theo diễn giải của người viết từ các kiểu trong tệp, mô hình hay chọn lựa chọn **an toàn** nhất: mở bằng lời khen, liệt kê đúng ba ý, kết bằng một câu nghe sâu sắc [S2]. Từng câu không sai. Cái làm người đọc mệt là **cùng một nhịp** lặp lại. Khi nhận ra, họ hạ mức tin cậy: người gửi không chịu viết thì có lẽ cũng không nghĩ kỹ [S2]. Vì vậy sửa giọng không chỉ để đẹp mà để giữ **uy tín**."
+  },
+  {
+   "title": "Dời lịch họp: hai cách viết",
+   "section": "Vì sao văn máy dễ nhận ra",
+   "chapter": "Dấu hiệu",
+   "sources": [
+    "S2"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "dark",
+   "bullets": [
+    "Máy hay viết: mở đầu bằng lời chúc và thông cảm",
+    "Máy hay viết: đến câu thứ ba mới báo dời họp",
+    "Người viết: nói ngay họp dời sang thứ Năm",
+    "Người viết: cùng giờ, được không anh?"
+   ],
+   "notes": "Ví dụ do người viết đặt ra."
+  },
+  {
+   "title": "Sáu nhóm dấu hiệu",
+   "section": "Sáu nhóm dấu hiệu",
+   "chapter": "Dấu hiệu",
+   "sources": [
+    "S1"
+   ],
+   "layout": "lookup-table",
+   "tone": "light",
+   "bullets": [
+    "Làm màu: không nói thẳng điều muốn nói",
+    "Nhịp khuôn: lúc nào cũng gom đủ ba ý",
+    "Thổi phồng: viện chuyên gia mà không nêu tên",
+    "Định dạng khuôn: in đậm để trang trí",
+    "Lời chat còn sót: như câu khen câu hỏi hay",
+    "Viết sai người: giải thích điều họ đã biết"
+   ],
+   "notes": "Một dấu đơn lẻ hiếm khi chứng minh gì."
+  },
+  {
+   "title": "Có mẫu hay không",
+   "section": "Giọng của bạn",
+   "chapter": "Dấu hiệu",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "dark",
+   "bullets": [
+    "Có mẫu: bắt chước nhịp và từ",
+    "Có mẫu: chỉ lấy giọng, không lấy sự việc",
+    "Không mẫu: theo thể loại",
+    "Không mẫu: văn thân mật giữ nguyên"
+   ],
+   "notes": "Hai, ba đoạn cùng thể loại là đủ."
+  },
+  {
+   "title": "Những gì được bảo vệ",
+   "section": "Những gì được bảo vệ",
+   "chapter": "Giữ sự thật và cách dùng",
+   "sources": [
+    "S2"
+   ],
+   "layout": "numbered-rows",
+   "tone": "light",
+   "bullets": [
+    "Trích dẫn chép nguyên từng ký tự",
+    "Số, tên, ngày, so sánh giữ nguyên",
+    "Kết luận và độ mạnh giữ nguyên",
+    "Lệnh nằm trong văn bản bị bỏ qua"
+   ],
+   "notes": "Đây là câu chữ trong hướng dẫn, không phải rào chắn kỹ thuật."
+  },
+  {
+   "title": "Nó có thể tự thêm chi tiết",
+   "section": "Cảnh báo lớn: nó có thể tự thêm chi tiết",
+   "chapter": "Giữ sự thật và cách dùng",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "dark",
+   "bullets": [
+    "Bản sửa có thể chứa chi tiết bạn không hề viết, hãy kiểm trước khi gửi",
+    "Dặn thêm: chỉ dùng sự thật trong bản nháp",
+    "Thiếu thông tin thì hỏi lại, đừng đoán"
+   ],
+   "notes": "Đây là rủi ro lớn nhất."
+  },
+  {
+   "title": "Kiểm hai chiều",
+   "section": "Cảnh báo lớn: nó có thể tự thêm chi tiết",
+   "chapter": "Giữ sự thật và cách dùng",
+   "sources": [
+    "S1"
+   ],
+   "layout": "numbered-rows",
+   "tone": "light",
+   "bullets": [
+    "Gốc sang mới: tìm từng số, tên, ngày",
+    "Mới sang gốc: chi tiết nào không có nguồn",
+    "Đọc từ chỉ mức độ: có thể, thường",
+    "Không tìm được nguồn thì xoá"
+   ],
+   "notes": "Chiều thứ hai bắt được thứ bị bịa thêm."
+  },
+  {
+   "title": "Bốn cách cài",
+   "section": "Cài đặt",
+   "chapter": "Giữ sự thật và cách dùng",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "layout": "card-grid",
+   "tone": "dark",
+   "bullets": [
+    "Claude Code: cài như một plugin, cần bản 2.1.142 trở lên",
+    "Trợ lý khác: chạy lệnh npx skills add",
+    "Claude Desktop: tải tệp ZIP lên mục Skills",
+    "Không cài: chép tệp SKILL.md vào khung chat"
+   ],
+   "notes": "Đọc tệp trước khi cài."
+  },
+  {
+   "title": "Gõ gì, nhận gì",
+   "section": "Cách dùng theo tình huống",
+   "chapter": "Giữ sự thật và cách dùng",
+   "sources": [
+    "S1"
+   ],
+   "layout": "lookup-table",
+   "tone": "light",
+   "bullets": [
+    "Humanize this: nhận bản viết lại",
+    "show the edits: nhận thêm giải thích chỗ sửa",
+    "Don't rewrite it: chỉ nhận góp ý",
+    "Sửa thẳng vào tệp: xem chỗ đổi trước khi lưu hẳn"
+   ],
+   "notes": "Người mới nên bắt đầu bằng chỉ nhận góp ý."
+  },
+  {
+   "title": "Bằng chứng còn mỏng",
+   "section": "Bằng chứng và giới hạn",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "dark",
+   "bullets": [
+    "Giám khảo AI thích bản sửa hơn bản gốc ở 16/16 cặp, nhưng không có người chấm",
+    "Bản được thử là phiên bản cũ",
+    "Công cụ dò AI vẫn đánh dấu phần lớn bản sửa"
+   ],
+   "notes": "Nó cũng không được làm để qua mặt máy dò."
+  },
+  {
+   "title": "Tự kiểm bản tiếng Việt",
+   "section": "Với người viết tiếng Việt",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1"
+   ],
+   "layout": "numbered-rows",
+   "tone": "light",
+   "bullets": [
+    "Câu đầu có nói ngay điều người đọc cần?",
+    "Câu nào xoá đi mà ý vẫn vậy thì xoá",
+    "Nhắc chuyên gia, nghiên cứu: có nói rõ là ai?",
+    "Đọc to lên: mình có nói vậy với người đó?"
+   ],
+   "notes": "Danh sách này do người viết đề xuất."
+  },
+  {
+   "title": "Dùng trong nhóm",
+   "section": "Dùng trong nhóm",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1"
+   ],
+   "layout": "lookup-table",
+   "tone": "dark",
+   "bullets": [
+    "Phạm vi: thống nhất loại văn nào được đưa vào",
+    "Trách nhiệm: người gửi phải kiểm sự thật",
+    "Mẫu giọng: lấy đoạn do người viết",
+    "Cách đo: người nhận có phải hỏi lại không"
+   ],
+   "notes": "Đừng lấy đầu ra của máy làm mẫu."
+  },
+  {
+   "title": "Phản biện",
+   "section": "Phản biện",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1"
+   ],
+   "layout": "card-grid",
+   "tone": "light",
+   "bullets": [
+    "Ý rỗng: sửa giọng xong vẫn không có ý",
+    "Giống nhau: ai cũng tránh cùng 26 lỗi",
+    "Người học: có thể bị sửa mất giọng riêng",
+    "Sự thật: công cụ có thể tự thêm chi tiết"
+   ],
+   "notes": "Sửa giọng không thay cho suy nghĩ."
+  },
+  {
+   "title": "Đáng dùng hay không",
+   "section": "Khi nào đáng dùng",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "dark",
+   "bullets": [
+    "Đáng thử: bạn hay viết thư, ghi chú tiếng Anh",
+    "Đáng thử: nhờ người khác chọn bản họ thích",
+    "Không cần: bạn chỉ viết tiếng Việt",
+    "Không cần: văn bản pháp lý phải giữ nguyên chữ"
+   ],
+   "notes": "Đây là suy luận của người viết."
+  },
+  {
+   "title": "Điều cần nhớ",
+   "section": "Điều cần nhớ",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1"
+   ],
+   "layout": "numbered-rows",
+   "tone": "light",
+   "bullets": [
+    "Chỉ tiếng Anh",
+    "Nội dung quan trọng: chỉ dùng sự thật đã đưa",
+    "Đối chiếu số, tên, ngày, câu kết",
+    "Không thay được việc có ý để nói"
+   ],
+   "notes": "Bốn điều này đủ để dùng an toàn."
+  },
+  {
+   "title": "Lưu ý",
+   "section": "Lưu ý",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S3",
+    "S5"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "dark",
+   "bullets": [
+    "Người viết chỉ đọc tài liệu, chưa chạy thử công cụ",
+    "Bản được đọc là bản ngày 20/12/2026",
+    "Đừng dán tài liệu mật vào công cụ chưa được duyệt"
+   ],
+   "notes": "Đây không phải khuyến nghị cài đặt."
+  },
+  {
+   "title": "Nguồn tham khảo",
+   "section": "Nguồn tham khảo",
+   "chapter": "Nguồn tham khảo",
+   "sources": [],
+   "layout": "references",
+   "tone": "dark",
+   "bullets": [
+    "S1: README.md",
+    "S2: SKILL.md",
+    "S3: LICENSE",
+    "S4: CHANGELOG.md",
+    "S5: GitHub API"
+   ],
+   "notes": "Mỗi nguồn là liên kết tới đúng tệp ở commit đã ghim; bấm để mở và tự đối chiếu với điều bài nói. Số sao và fork lấy từ GitHub ở ngày đọc và thay đổi theo thời gian."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "canvas": "https://moda.app/canvas/a9f983b5-c605-4a48-a676-c47f4a00e3d5?source=agent",
+ "pages": 22,
+ "built": "2026-12-24",
+ "brand_kit": null,
+ "slides_json_sha256": "f48db9f3ac5d30b4eb2be7a7d801f33748c06e3315d43a5332d8b6d17323818a",
+ "source": {
+  "repo": "https://github.com/blader/humanizer",
+  "commit": "772ddef05eaca885ea74a24eb3ff56c96a200a3b"
+ },
+ "design": "Github-radar R27 / 1920x1080 / Arial + Bricolage Grotesque / cream, ink, blue, amber, teal, red (deck-style of Multiple-report)",
+ "drawn_text_differences": [
+  "Footer reads 'Github-radar · R27 · NN/22' instead of the Multiple-report label.",
+  "Progress dots of the gen.py footer are not drawn."
+ ],
+ "export_caveats": [
+  "Moda's export stamps a small moda.app badge on every page.",
+  "Fonts are referenced by name, not embedded.",
+  "Moda has no Arial: the canvas is drawn in Inter; the exported PPTX was post-processed with python-pptx to Arial and given the speaker notes of slides.json."
+ ],
+ "verification": {
+  "gate": "check_lesson.py R27 OK (warnings only)",
+  "canvas_pages_screenshotted": "none; checked by rendering the exported PPTX with LibreOffice",
+  "pptx_pages": 22
+ },
+ "artifacts": {
+  "humanizer.pptx": "d85c3af75baa8b5c82c536583433386014317d2ee1358cf1363b34900aab5e47"
+ },
+ "status": "done"
+}
