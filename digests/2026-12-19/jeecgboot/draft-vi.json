@@ -1,0 +1,318 @@
+{
+  "draft": {
+    "analogy": "Giống như việc xây nhà bằng một bộ khung bê tông cốt thép có sẵn hệ thống điện nước, bạn chỉ cần trang trí và thiết kế các phòng khác biệt thay vì trộn hồ từ đầu.",
+    "caveats": [
+      "Yêu cầu cấu hình Docker và các công cụ đi kèm",
+      "Cần hiểu biết về Java và hệ sinh thái Spring Boot để mở rộng sâu"
+    ],
+    "facebook": {
+      "caption": "Xây dựng hệ thống doanh nghiệp bằng AI và Low-Code với JeecgBoot!",
+      "hashtags": [
+        "JeecgBoot",
+        "LowCode",
+        "AI",
+        "Java",
+        "OpenSource"
+      ]
+    },
+    "glossary": [
+      {
+        "meaning": "Phương pháp phát triển phần mềm giảm thiểu việc viết mã thủ công.",
+        "term": "Low-Code"
+      },
+      {
+        "meaning": "Retrieval-Augmented Generation, kỹ thuật tăng cường sinh văn bản bằng truy xuất tri thức.",
+        "term": "RAG"
+      }
+    ],
+    "guide": {
+      "next": [
+        "Khám phá tài liệu phát triển",
+        "Thử nghiệm tính năng AI Skills và sinh mã nguồn"
+      ],
+      "outcome": "Bạn sẽ có một hệ thống JeecgBoot chạy trên Docker với giao diện trang chủ frontend và API backend sẵn sàng hoạt động.",
+      "requirements": [
+        {
+          "detail": "",
+          "evidence": "README",
+          "item": "Docker",
+          "link_ref": null
+        },
+        {
+          "detail": "",
+          "evidence": "README",
+          "item": "docker-compose",
+          "link_ref": null
+        },
+        {
+          "detail": "",
+          "evidence": "README",
+          "item": "Maven",
+          "link_ref": null
+        },
+        {
+          "detail": "",
+          "evidence": "README",
+          "item": "pnpm",
+          "link_ref": null
+        }
+      ],
+      "steps": [
+        {
+          "commands": [
+            "git clone https://github.com/jeecgboot/JeecgBoot.git"
+          ],
+          "do": [
+            "Mở terminal và chạy lệnh clone kho lưu trữ."
+          ],
+          "evidence": "README",
+          "expect": "Thư mục JeecgBoot được tải xuống thành công.",
+          "if_fails": "",
+          "link_ref": null,
+          "snippet_ref": null,
+          "title": "Clone kho lưu trữ",
+          "why": "Lấy mã nguồn dự án JeecgBoot từ GitHub về máy cục bộ."
+        },
+        {
+          "commands": [
+            "cd JeecgBoot"
+          ],
+          "do": [
+            "Chạy lệnh cd để vào thư mục dự án."
+          ],
+          "evidence": "README",
+          "expect": "Terminal đang ở thư mục JeecgBoot.",
+          "if_fails": "",
+          "link_ref": null,
+          "snippet_ref": null,
+          "title": "Di chuyển vào thư mục",
+          "why": "Chuyển hướng terminal vào thư mục dự án để thực hiện các bước tiếp theo."
+        },
+        {
+          "commands": [
+            "./start-docker-compose.sh"
+          ],
+          "do": [
+            "Chạy script khởi động tương ứng với hệ điều hành của bạn."
+          ],
+          "evidence": "README",
+          "expect": "Các container Docker khởi động hoàn tất.",
+          "if_fails": "",
+          "link_ref": null,
+          "snippet_ref": null,
+          "title": "Khởi động Docker Compose",
+          "why": "Khởi chạy toàn bộ hệ thống bằng Docker."
+        }
+      ],
+      "troubleshooting": [],
+      "verify": "Truy cập frontend tại localhost và backend API tại localhost:8080/jeecg-boot với tài khoản admin / 123456."
+    },
+    "hook": "Xây dựng hệ thống doanh nghiệp phức tạp bằng AI và Low-Code một cách nhanh chóng!",
+    "how_it_works": {
+      "components": [
+        {
+          "evidence": "README",
+          "icon": "bot",
+          "name": "AI Application Platform",
+          "role": "Nền tảng ứng dụng AI, quản lý mô hình và chatbot"
+        },
+        {
+          "evidence": "README",
+          "icon": "code",
+          "name": "Code Generator",
+          "role": "Trình sinh mã nguồn tự động cho frontend và backend"
+        },
+        {
+          "evidence": "README",
+          "icon": "layers",
+          "name": "Online Development",
+          "role": "Phát triển low-code trực tuyến với Online Form và Report"
+        },
+        {
+          "evidence": "README",
+          "icon": "settings",
+          "name": "System Management",
+          "role": "Quản lý hệ thống, phân quyền, người dùng và đa thuê dụng"
+        }
+      ],
+      "flow": [
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "steps": [
+        {
+          "evidence": "README",
+          "text": "Sử dụng ngôn ngữ tự nhiên để AI tự động tạo bảng, mã CRUD và phân quyền.",
+          "title": "AI Skills và Low-Code"
+        },
+        {
+          "evidence": "README",
+          "text": "Cung cấp sẵn các module phân quyền RBAC, đa thuê dụng, workflow và báo cáo.",
+          "title": "Cơ sở hạ tầng doanh nghiệp"
+        },
+        {
+          "evidence": "README",
+          "text": "Hỗ trợ RAG, trợ lý chat AI, quản lý mô hình và kiến trúc luồng công việc.",
+          "title": "Nền tảng AI tích hợp"
+        }
+      ]
+    },
+    "learn": [
+      "Cách kết hợp AI với các nền tảng low-code doanh nghiệp",
+      "Kiến trúc phân tách frontend và backend với Spring Boot và Vue3",
+      "Xây dựng hệ thống với các module doanh nghiệp sẵn có"
+    ],
+    "one_liner": "Một nền tảng AI low-code miễn phí và mã nguồn mở với khả năng quản lý quyền, đa thuê dụng, AI knowledge base và sinh mã nguồn tự động.",
+    "problem": "Phát triển các hệ thống kinh doanh doanh nghiệp từ đầu thường tốn nhiều thời gian cho các tính năng lặp đi lặp lại như quản lý phân quyền, đa thuê dụng và quy trình làm việc. Các nhà phát triển và doanh nghiệp thiếu một cơ sở mã nguồn mở mạnh mẽ kết hợp AI để tự động hóa phần CRUD trong khi vẫn giữ khả năng mở rộng mã nguồn Java.",
+    "title": "JeecgBoot - Nền tảng AI Low-Code nguồn mở",
+    "who_for": [
+      "Nhà phát triển Java",
+      "Doanh nghiệp xây dựng hệ thống ERP/OA",
+      "Kỹ sư AI ứng dụng"
+    ]
+  },
+  "facts": {
+    "bucket": "solutions",
+    "forks": 16214,
+    "full_name": "jeecgboot/JeecgBoot",
+    "language": "Java",
+    "license": "Apache-2.0",
+    "links": [
+      [
+        "github.com",
+        "https://github.com/jeecgboot/JeecgBoot.git"
+      ],
+      [
+        "localhost",
+        "http://localhost"
+      ],
+      [
+        "开发环境搭建",
+        "https://help.jeecg.com/java/setup/tools"
+      ],
+      [
+        "IDEA启动前后端单体模式",
+        "https://help.jeecg.com/java/setup/idea/startup"
+      ],
+      [
+        "Docker一键启动单体模式",
+        "https://help.jeecg.com/java/docker/quick"
+      ],
+      [
+        "IDEA启动前后端微服务方式",
+        "https://help.jeecg.com/java/springcloud/switchcloud/monomer"
+      ],
+      [
+        "Docker一键启动微服务方式",
+        "https://help.jeecg.com/java/docker/quickcloud"
+      ],
+      [
+        "www.bilibili.com",
+        "https://www.bilibili.com/video/BV1zmd7YFE4w"
+      ],
+      [
+        "github.com",
+        "https://github.com/jeecgboot/JeecgBoot/blob/master/LICENSE"
+      ],
+      [
+        "jeecg.com",
+        "https://jeecg.com"
+      ],
+      [
+        "github.com",
+        "https://github.com/jeecgboot/JeecgBoot"
+      ],
+      [
+        "jeecg.com",
+        "https://jeecg.com/skills"
+      ],
+      [
+        "信创配置文档",
+        "https://help.jeecg.com/java/tongweb-deploy/"
+      ],
+      [
+        "help.jeecg.com",
+        "https://help.jeecg.com/java/ai/skills/skill-install**"
+      ],
+      [
+        "github.com",
+        "https://github.com/jeecgboot/skills"
+      ],
+      [
+        "自然语言编程实战",
+        "https://www.bilibili.com/video/BV1KKwTzJEbX/"
+      ],
+      [
+        "localhost:8080",
+        "http://localhost:8080/jeecg-boot"
+      ],
+      [
+        "localhost:8080",
+        "http://localhost:8080/jeecg-boot/doc.html"
+      ],
+      [
+        "APP 开发框架，一套代码多端适配，支持 APP、小程序、H5、鸿蒙",
+        "https://github.com/jeecgboot/JeecgUniapp"
+      ],
+      [
+        "jeecg-boot 对应的底层封装 starter",
+        "https://github.com/jeecgboot/jeecg-boot-starter"
+      ],
+      [
+        "文档",
+        "https://help.jeecg.com/ui/2dev/mini"
+      ],
+      [
+        "平台演示",
+        "https://boot3.jeecg.com"
+      ],
+      [
+        "APP演示",
+        "https://jeecg.com/appIndex"
+      ],
+      [
+        "http://www.jeecg.com",
+        "http://www.jeecg.com"
+      ],
+      [
+        "快速入门",
+        "http://www.jeecg.com/doc/quickstart"
+      ],
+      [
+        "开发文档",
+        "https://help.jeecg.com"
+      ],
+      [
+        "AI应用手册",
+        "https://help.jeecg.com/aigc"
+      ],
+      [
+        "视频教程",
+        "http://jeecg.com/doc/video"
+      ],
+      [
+        "反馈问题",
+        "https://github.com/jeecgboot/JeecgBoot/issues/new?template=bug_report.md"
+      ],
+      [
+        "低代码体验一分钟",
+        "https://jeecg.blog.csdn.net/article/details/106079007"
+      ]
+    ],
+    "scanned": "2026-12-19",
+    "stars": 48832,
+    "url": "https://github.com/jeecgboot/JeecgBoot"
+  },
+  "lang": "vi",
+  "position": 1
+}

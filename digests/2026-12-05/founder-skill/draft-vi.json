@@ -1,0 +1,247 @@
+{
+  "draft": {
+    "analogy": "Giống như tổ chức một buổi tổng duyệt thử nghiệm trước khi mở quán: có ban cố vấn phản biện gắt gao, kế toán trưởng rà soát chi phí từng món và 100 khách mời giả lập đến chê để sửa trước khi đón khách thật.",
+    "caveats": [
+      "Khách hàng mô phỏng từ AI có xu hướng dễ tính, tỷ lệ mua chỉ là cận trên và cần kiểm chứng thực tế.",
+      "Dự án không cung cấp lời khuyên tài chính, pháp lý hay thuế.",
+      "Kết quả tính toán phụ thuộc hoàn toàn vào độ chính xác của số liệu đầu vào do bạn cung cấp."
+    ],
+    "facebook": {
+      "caption": "Bộ kỹ năng Claude giúp bạn thử nghiệm ý tưởng kinh doanh trước khi mở quán hay tung sản phẩm.\n\nCó hội đồng phản biện, CFO tính điểm hòa vốn và 100 khách hàng AI phản đối.\nHoàn toàn miễn phí, mã nguồn mở MIT, không cần API key.\nChạy bằng Python 3.8 thư viện chuẩn cực nhẹ.",
+      "hashtags": [
+        "#Startup",
+        "#ClaudeAI",
+        "#KinhDoanh",
+        "#AI",
+        "#OpenSource"
+      ]
+    },
+    "glossary": [
+      {
+        "meaning": "Tác tử AI đại diện cho một khách hàng tiềm năng với thông tin thu nhập, thói quen và phản đối riêng.",
+        "term": "Buyer agent"
+      },
+      {
+        "meaning": "Kinh tế học đơn vị: tính toán doanh thu, chi phí biến đổi và biên đóng góp trên một đơn vị sản phẩm bán ra.",
+        "term": "Unit economics"
+      },
+      {
+        "meaning": "Phương pháp nghiên cứu độ nhạy cảm về giá thông qua 4 câu hỏi định giá để tìm khoảng giá chấp nhận được.",
+        "term": "Van Westendorp"
+      }
+    ],
+    "guide": {
+      "next": [
+        "Chạy chuỗi phân tích đầy đủ theo thứ tự từ board đến competitors, consumer, pricing, cfo và plan.",
+        "Chạy lệnh founder-consumer với tùy chọn quick để đánh giá nhanh một ý tưởng mới."
+      ],
+      "outcome": "Cài đặt thành công các kỹ năng vào thư mục Claude và hoàn tất kiểm thử tự động toàn bộ công cụ.",
+      "requirements": [
+        {
+          "detail": "Phiên bản Python 3.8 hoặc mới hơn, chỉ dùng thư viện chuẩn, không cần pip install.",
+          "evidence": "README",
+          "item": "Python",
+          "link_ref": null
+        }
+      ],
+      "steps": [
+        {
+          "commands": [
+            "git clone https://github.com/Jakeschincariol/founder-skill.git"
+          ],
+          "do": [
+            "Mở cửa sổ terminal trên máy tính.",
+            "Chạy lệnh clone để tải kho lưu trữ về máy."
+          ],
+          "evidence": "README",
+          "expect": "",
+          "if_fails": "",
+          "link_ref": null,
+          "snippet_ref": null,
+          "title": "Tải mã nguồn từ kho lưu trữ",
+          "why": "Lấy toàn bộ mã nguồn của dự án về máy tính cá nhân."
+        },
+        {
+          "commands": [
+            "cp -r founder-skill/skills/founder-* ~/.claude/skills/"
+          ],
+          "do": [
+            "Chạy lệnh sao chép toàn bộ thư mục kỹ năng vào thư mục skills cá nhân."
+          ],
+          "evidence": "README",
+          "expect": "",
+          "if_fails": "",
+          "link_ref": null,
+          "snippet_ref": null,
+          "title": "Sao chép các kỹ năng vào thư mục Claude",
+          "why": "Cài đặt các kỹ năng để sử dụng trực tiếp trong môi trường Claude."
+        },
+        {
+          "commands": [
+            "python3 -m unittest discover -s tests -v"
+          ],
+          "do": [
+            "Chạy lệnh unittest trong terminal để quét và thực thi các bài kiểm tra trong thư mục tests."
+          ],
+          "evidence": "README",
+          "expect": "",
+          "if_fails": "",
+          "link_ref": null,
+          "snippet_ref": null,
+          "title": "Chạy kiểm thử hệ thống",
+          "why": "Xác minh toàn bộ công cụ hoạt động chính xác bằng bộ kiểm thử tự động."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "evidence": "README",
+          "fix": "Dán trực tiếp nội dung tệp SKILL vào đầu cuộc trò chuyện để chạy như một chế độ, chấp nhận không có sub-agents và công cụ Python.",
+          "problem": "Không dùng Claude Code và chỉ có giao diện chat Claude thông thường"
+        }
+      ],
+      "verify": "Kiểm tra kết quả chạy lệnh unittest hoàn tất thành công trên toàn bộ các bài kiểm thử trong thư mục tests."
+    },
+    "hook": "Kiểm tra ý tưởng kinh doanh với ban cố vấn và 100 khách hàng mô phỏng trước khi ra mắt.",
+    "how_it_works": {
+      "components": [
+        {
+          "evidence": "README",
+          "icon": "users",
+          "name": "founder-board",
+          "role": "Hội đồng ba thành viên chấm điểm ý tưởng và đưa ra danh sách rủi ro cần xử lý"
+        },
+        {
+          "evidence": "README",
+          "icon": "bot",
+          "name": "founder-consumer",
+          "role": "Mô phỏng 100 tác tử người mua đại diện khách hàng để thu thập phản đối và tỷ lệ mua"
+        },
+        {
+          "evidence": "README",
+          "icon": "chart-column",
+          "name": "founder-cfo",
+          "role": "Tính toán kinh tế học đơn vị, biên lợi nhuận thực tế và điểm hòa vốn"
+        },
+        {
+          "evidence": "README",
+          "icon": "file-text",
+          "name": "founder-plan",
+          "role": "Tổng hợp mọi dữ liệu thành bản kế hoạch kinh doanh và đưa ra phán quyết tự động"
+        }
+      ],
+      "flow": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "steps": [
+        {
+          "evidence": "README",
+          "text": "Ba thành viên hội đồng ảo áp dụng các khung lý thuyết chấm điểm ý tưởng và bỏ phiếu thông qua kèm danh sách điều kiện rủi ro cần xử lý.",
+          "title": "Hội đồng phản biện"
+        },
+        {
+          "evidence": "README",
+          "text": "Thu thập dữ liệu đối thủ từ nguồn công khai, sau đó tạo 100 tác tử người mua đại diện cho khách mục tiêu để tìm lý do từ chối mua.",
+          "title": "Quét đối thủ và người mua"
+        },
+        {
+          "evidence": "README",
+          "text": "Xác định khoảng giá chấp nhận được bằng phương pháp Van Westendorp, thiết kế gói ưu đãi và tính toán biên lợi nhuận, điểm hòa vốn.",
+          "title": "Định giá và tài chính"
+        },
+        {
+          "evidence": "README",
+          "text": "Tập hợp toàn bộ kết quả phân tích thành bản kế hoạch kinh doanh với kết luận tính toán tự động: Profitable, Not yet hoặc Incomplete.",
+          "title": "Tổng hợp bản kế hoạch"
+        }
+      ]
+    },
+    "learn": [
+      "Cách phân rã quy trình thẩm định kinh doanh thành từng kỹ năng chuyên biệt.",
+      "Mô hình hóa khách hàng bằng swarm sub-agent để tìm ra các lý do từ chối mua hàng.",
+      "Tách biệt phần tính toán số liệu bằng Python chuẩn khỏi phần lý luận của mô hình ngôn ngữ."
+    ],
+    "one_liner": "Bộ kỹ năng Claude mã nguồn mở giúp đánh giá ý tưởng kinh doanh, khảo sát 100 người mua mô phỏng, tính tài chính CFO và lập kế hoạch trước khi ra mắt.",
+    "problem": "Nhiều người khởi nghiệp tốn hàng nghìn USD ra mắt sản phẩm nhưng thất bại do định giá sai hoặc không lường trước điểm hòa vốn. Họ thiếu nguồn lực thuê cố vấn chiến lược, giám đốc tài chính hoặc tổ chức khảo sát thị trường quy mô lớn.",
+    "title": "founder-skill: Các kỹ năng Claude thử nghiệm ý tưởng kinh doanh",
+    "who_for": [
+      "Người chuẩn bị khởi nghiệp muốn kiểm tra ý tưởng trước khi đầu tư vốn thật.",
+      "Chủ dự án kinh doanh cần tính toán biên lợi nhuận, chi phí và điểm hòa vốn chi tiết.",
+      "Lập trình viên muốn áp dụng kỹ năng Claude và sub-agents vào phân tích thực tế."
+    ]
+  },
+  "facts": {
+    "blocks": [
+      [
+        "",
+        "https://github.com/Jakeschincariol/founder-skill\n\ninstall skill"
+      ],
+      [
+        "",
+        "/plugin marketplace add Jakeschincariol/founder-skill\n/plugin install founder-skill@founder-skill"
+      ],
+      [
+        "",
+        "board -> competitors -> consumer -> pricing -> offer -> cfo -> marketing -> brand -> ops -> launch -> plan"
+      ],
+      [
+        "",
+        "skills/founder-board/        SKILL.md, lenses.md\nskills/founder-competitors/  SKILL.md\nskills/founder-consumer/     SKILL.md, panel.py, customer.example.json, pitch.example.md\nskills/founder-pricing/      SKILL.md, van_westendorp.py\nskills/founder-offer/        SKILL.md\nskills/founder-cfo/          SKILL.md, unit_economics.py, example.json\nskills/founder-marketing/    SKILL.md\nskills/founder-brand/        SKILL.md\nskills/founder-ops/          SKILL.md\nskills/founder-launch/       SKILL.md\nskills/founder-plan/         SKILL.md, compile.py\ntests/                       the tests for every tool"
+      ]
+    ],
+    "bucket": "startup",
+    "forks": 770,
+    "full_name": "Jakeschincariol/founder-skill",
+    "language": "Python",
+    "license": "MIT",
+    "links": [
+      [
+        "github.com",
+        "https://github.com/Jakeschincariol/founder-skill"
+      ],
+      [
+        "github.com",
+        "https://github.com/Jakeschincariol/founder-skill.git"
+      ],
+      [
+        "opusjake.ai",
+        "https://opusjake.ai"
+      ],
+      [
+        "Arena",
+        "https://github.com/Jakeschincariol/arena-skill"
+      ],
+      [
+        "Replica",
+        "https://github.com/Jakeschincariol/replica-skill"
+      ],
+      [
+        "X",
+        "https://github.com/Jakeschincariol/x-agent-skill"
+      ],
+      [
+        "LinkedIn",
+        "https://github.com/Jakeschincariol/linkedin-agent-skill"
+      ],
+      [
+        "Instagram",
+        "https://github.com/Jakeschincariol/instagram-agent-skill"
+      ]
+    ],
+    "scanned": "2026-12-05",
+    "stars": 5973,
+    "url": "https://github.com/Jakeschincariol/founder-skill"
+  },
+  "lang": "vi",
+  "position": 1
+}

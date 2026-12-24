@@ -1,0 +1,58 @@
+<!-- radar: Moda canvas 1200x1505; create it that size, then apply this markup -->
+<content font-family="Be Vietnam Pro">
+<background fill="#FFF6E5"/>
+<rectangle x="0" y="0" width="1200" height="377" fill="#0B1B3A"/>
+<rectangle x="0" y="377" width="1200" height="10" fill="#FF6B4A"/>
+<rectangle x="60" y="52" width="147" height="40" fill="#FFC83D" corner-radius="full"/>
+<text x="60" y="58" width="147" height="28" font-size="20" font-weight="700" color="#0B1B3A" text-align="center" line-height="1.4">Giải pháp</text>
+<text x="60" y="112" width="1080" height="135" font-size="54" font-weight="800" color="#FFFFFF" text-align="left" line-height="1.25">麦田 (Maitian): Trợ lý tự động đăng bài đa nền tảng và quản lý dữ liệu</text>
+<text x="60" y="269" width="1080" height="68" font-size="24" font-weight="400" color="#BFD0F0" text-align="left" line-height="1.4">Đăng video lên 6-7 mạng xã hội chỉ trong một câu lệnh, dữ liệu tự động đồng bộ mỗi ngày.</text>
+<text x="60" y="451" width="1080" height="48" font-size="34" font-weight="800" color="#0B1B3A" text-align="left" line-height="1.4">Các mảnh ghép</text>
+<rectangle x="60" y="545" width="280" height="145" fill="#CFF5EE" stroke="#0B1B3A" stroke-width="3" corner-radius="24"/>
+<text x="80" y="567" width="240" height="28" font-size="22" font-weight="800" color="#1F2A44" text-align="left" line-height="1.25">Maitian Hub</text>
+<text x="80" y="605" width="240" height="42" font-size="15" font-weight="400" color="#1F2A44" text-align="left" line-height="1.4">Trung tâm điều phối, lên lịch và quản lý tác vụ</text>
+<rectangle x="460" y="545" width="280" height="145" fill="#FFD9CF" stroke="#0B1B3A" stroke-width="3" corner-radius="24"/>
+<text x="480" y="567" width="240" height="28" font-size="22" font-weight="800" color="#1F2A44" text-align="left" line-height="1.25">Chrome Extension</text>
+<text x="480" y="605" width="240" height="63" font-size="15" font-weight="400" color="#1F2A44" text-align="left" line-height="1.4">Hỗ trợ tự động hóa thao tác trên trang tải lên các nền tảng</text>
+<rectangle x="860" y="545" width="280" height="145" fill="#FFF0B8" stroke="#0B1B3A" stroke-width="3" corner-radius="24"/>
+<text x="880" y="567" width="240" height="28" font-size="22" font-weight="800" color="#1F2A44" text-align="left" line-height="1.25">Database</text>
+<text x="880" y="605" width="240" height="42" font-size="15" font-weight="400" color="#1F2A44" text-align="left" line-height="1.4">Lưu trữ cấu hình, lịch sử và dữ liệu phân tích cục bộ</text>
+<line x1="340" y1="617.5" x2="460" y2="617.5" stroke="#FF6B4A" stroke-width="5" arrow-end="triangle" pointer-length="14" pointer-width="14"/>
+<line x1="740" y1="617.5" x2="860" y2="617.5" stroke="#FF6B4A" stroke-width="5" arrow-end="triangle" pointer-length="14" pointer-width="14"/>
+<line x1="200" y1="545" x2="200" y2="519" stroke="#FF6B4A" stroke-width="5"/>
+<line x1="200" y1="519" x2="1000" y2="519" stroke="#FF6B4A" stroke-width="5"/>
+<line x1="1000" y1="519" x2="1000" y2="545" stroke="#FF6B4A" stroke-width="5" arrow-end="triangle" pointer-length="14" pointer-width="14"/>
+<text x="60" y="772" width="1080" height="48" font-size="34" font-weight="800" color="#0B1B3A" text-align="left" line-height="1.4">Nó chạy như thế nào</text>
+<rectangle x="60" y="838" width="520" height="125" fill="#CFF5EE" stroke="#0B1B3A" stroke-width="3" corner-radius="24"/>
+<rectangle x="82" y="860" width="56" height="56" corner-radius="full" fill="#0B1B3A" text="1" font-size="28" font-weight="800" color="#FFFFFF"/>
+<text x="154" y="860" width="404" height="28" font-size="22" font-weight="800" color="#1F2A44" text-align="left" line-height="1.25">Soạn thảo</text>
+<text x="154" y="896" width="404" height="45" font-size="16" font-weight="400" color="#1F2A44" text-align="left" line-height="1.4">AI agent hỗ trợ viết nội dung và sinh gói dữ liệu xuất bản cho từng nền tảng.</text>
+<line x1="584" y1="900.5" x2="616" y2="900.5" stroke="#FF6B4A" stroke-width="5" arrow-end="triangle" pointer-length="14" pointer-width="14"/>
+<rectangle x="620" y="838" width="520" height="125" fill="#FFD9CF" stroke="#0B1B3A" stroke-width="3" corner-radius="24"/>
+<rectangle x="642" y="860" width="56" height="56" corner-radius="full" fill="#0B1B3A" text="2" font-size="28" font-weight="800" color="#FFFFFF"/>
+<text x="714" y="860" width="404" height="28" font-size="22" font-weight="800" color="#1F2A44" text-align="left" line-height="1.25">Lên lịch</text>
+<text x="714" y="896" width="404" height="45" font-size="16" font-weight="400" color="#1F2A44" text-align="left" line-height="1.4">Đưa các bài viết vào kế hoạch phân phối chung để kiểm soát thời gian đăng.</text>
+<rectangle x="60" y="987" width="520" height="125" fill="#FFF0B8" stroke="#0B1B3A" stroke-width="3" corner-radius="24"/>
+<rectangle x="82" y="1009" width="56" height="56" corner-radius="full" fill="#0B1B3A" text="3" font-size="28" font-weight="800" color="#FFFFFF"/>
+<text x="154" y="1009" width="404" height="28" font-size="22" font-weight="800" color="#1F2A44" text-align="left" line-height="1.25">Tự động điền</text>
+<text x="154" y="1045" width="404" height="45" font-size="16" font-weight="400" color="#1F2A44" text-align="left" line-height="1.4">Hệ thống tự động mở trang tải lên trên trình duyệt và điền thông tin sẵn có.</text>
+<line x1="584" y1="1049.5" x2="616" y2="1049.5" stroke="#FF6B4A" stroke-width="5" arrow-end="triangle" pointer-length="14" pointer-width="14"/>
+<rectangle x="620" y="987" width="520" height="125" fill="#DDE8FF" stroke="#0B1B3A" stroke-width="3" corner-radius="24"/>
+<rectangle x="642" y="1009" width="56" height="56" corner-radius="full" fill="#0B1B3A" text="4" font-size="28" font-weight="800" color="#FFFFFF"/>
+<text x="714" y="1009" width="404" height="28" font-size="22" font-weight="800" color="#1F2A44" text-align="left" line-height="1.25">Thu thập dữ liệu</text>
+<text x="714" y="1045" width="404" height="45" font-size="16" font-weight="400" color="#1F2A44" text-align="left" line-height="1.4">Hệ thống tự động quét lượt xem, tương tác và số lượng người theo dõi mỗi ngày.</text>
+<text x="60" y="1194" width="1080" height="48" font-size="34" font-weight="800" color="#0B1B3A" text-align="left" line-height="1.4">Học được gì từ thiết kế này</text>
+<rectangle x="60" y="1260" width="340" height="130" fill="#0B1B3A" corner-radius="20"/>
+<line x1="90.8" y1="1300.8" x2="97.6" y2="1308" stroke="#FFC83D" stroke-width="5"/>
+<line x1="97.6" y1="1308" x2="110" y2="1292.8" stroke="#FFC83D" stroke-width="5"/>
+<text x="136" y="1280" width="244" height="90" font-size="16" font-weight="400" color="#FFFFFF" text-align="left" line-height="1.4">Cách tự động hóa quy trình đăng bài lên mạng xã hội bằng công cụ mã nguồn mở</text>
+<rectangle x="430" y="1260" width="340" height="130" fill="#0B1B3A" corner-radius="20"/>
+<line x1="460.8" y1="1300.8" x2="467.6" y2="1308" stroke="#FFC83D" stroke-width="5"/>
+<line x1="467.6" y1="1308" x2="480" y2="1292.8" stroke="#FFC83D" stroke-width="5"/>
+<text x="506" y="1280" width="244" height="90" font-size="16" font-weight="400" color="#FFFFFF" text-align="left" line-height="1.4">Phương pháp xây dựng hệ thống thu thập dữ liệu phân tích nội dung tự động</text>
+<rectangle x="800" y="1260" width="340" height="130" fill="#0B1B3A" corner-radius="20"/>
+<line x1="830.8" y1="1300.8" x2="837.6" y2="1308" stroke="#FFC83D" stroke-width="5"/>
+<line x1="837.6" y1="1308" x2="850" y2="1292.8" stroke="#FFC83D" stroke-width="5"/>
+<text x="876" y="1280" width="244" height="68" font-size="16" font-weight="400" color="#FFFFFF" text-align="left" line-height="1.4">Tổ chức quy trình làm việc cá nhân tích hợp trợ lý AI</text>
+<text x="60" y="1442" width="1080" height="23" font-size="16" font-weight="400" color="#5B6478" text-align="left" line-height="1.4">Nguồn dữ kiện: CzzzzzzJ/mdldm-maitian · Giấy phép: MIT · 3.095 sao · Quét ngày 2026-12-16</text>
+</content>

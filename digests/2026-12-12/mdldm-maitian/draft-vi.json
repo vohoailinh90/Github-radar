@@ -1,0 +1,309 @@
+{
+  "draft": {
+    "analogy": "Giống như một người quản lý phân phối: nhận thành phẩm từ bạn, điền sẵn giấy tờ vào từng quầy giao dịch, chờ bạn ký duyệt rồi hàng ngày đi thu thập báo cáo bán hàng về.",
+    "caveats": [
+      "Chỉ hỗ trợ một tài khoản cho mỗi nền tảng trên một Chrome profile duy nhất",
+      "Yêu cầu giữ máy tính bật thường xuyên để chạy daemon và tác vụ định kỳ",
+      "Bắt buộc Node.js ≥ 22.5 do phụ thuộc vào module node:sqlite tích hợp sẵn"
+    ],
+    "facebook": {
+      "caption": "Maitian: Bộ điều phối đăng bài tự động 7 nền tảng và dashboard theo dõi số liệu cho creator.\n\n- Tự điền nội dung, bạn bấm đăng\n- Tự cào tương tác, follower mỗi ngày\n- Báo cáo thẻ màu Feishu và widget điện thoại\n- Chạy trên máy riêng, không lưu mật khẩu",
+      "hashtags": [
+        "Maitian",
+        "OpenSource",
+        "Automation",
+        "ContentCreator",
+        "NodeJS"
+      ]
+    },
+    "glossary": [
+      {
+        "meaning": "Module cơ sở dữ liệu SQLite được tích hợp sẵn từ phiên bản Node.js 22.5 trở lên.",
+        "term": "node:sqlite"
+      },
+      {
+        "meaning": "Thư mục lưu trạng thái người dùng, cookie và phiên đăng nhập của Google Chrome.",
+        "term": "Chrome Profile"
+      },
+      {
+        "meaning": "Đường dẫn HTTP nhận dữ liệu để bot Feishu tự động gửi tin nhắn thẻ thông báo vào nhóm.",
+        "term": "Feishu Webhook"
+      }
+    ],
+    "guide": {
+      "next": [
+        "Đăng ký các nội dung cũ đã phát hành bằng lệnh hub adopt để thu thập số liệu",
+        "Cấu hình tiện ích Scriptable trên iOS để xem widget số liệu trên màn hình khoá"
+      ],
+      "outcome": "Hệ thống Maitian chạy trên máy tính, giao diện dashboard hiển thị số liệu phân phối và công cụ tự động điền nội dung vào Chrome.",
+      "requirements": [
+        {
+          "detail": "macOS hoặc Windows 10/11.",
+          "evidence": "README",
+          "item": "Hệ điều hành",
+          "link_ref": null
+        },
+        {
+          "detail": "Phiên bản Node.js ≥ 22.5 (sử dụng thư viện tích hợp sẵn node:sqlite).",
+          "evidence": "README",
+          "item": "Node.js",
+          "link_ref": null
+        },
+        {
+          "detail": "Trình duyệt Google Chrome đã cài đặt trên máy.",
+          "evidence": "README",
+          "item": "Google Chrome",
+          "link_ref": null
+        },
+        {
+          "detail": "NAS để lưu video thành phẩm, Feishu bot để nhận thông báo, cloudflared.",
+          "evidence": "README",
+          "item": "Tùy chọn bổ sung",
+          "link_ref": null
+        }
+      ],
+      "steps": [
+        {
+          "commands": [
+            "git clone https://github.com/CzzzzzzJ/mdldm-maitian.git && cd mdldm-maitian"
+          ],
+          "do": [
+            "Mở terminal trên máy tính.",
+            "Chạy lệnh git clone để tải repo và chuyển vào thư mục dự án."
+          ],
+          "evidence": "README",
+          "expect": "Thư mục mdldm-maitian được tạo và terminal trỏ vào trong thư mục này.",
+          "if_fails": "",
+          "link_ref": 3,
+          "snippet_ref": null,
+          "title": "Tải mã nguồn dự án",
+          "why": "Lấy toàn bộ mã nguồn của Maitian về máy tính cục bộ."
+        },
+        {
+          "commands": [
+            "node src/demo.mjs"
+          ],
+          "do": [
+            "Chạy lệnh khởi chạy demo trong terminal.",
+            "Mở trình duyệt truy cập vào địa chỉ demo được cung cấp."
+          ],
+          "evidence": "README",
+          "expect": "Bảng điều khiển hiển thị giao diện với dữ liệu mẫu.",
+          "if_fails": "",
+          "link_ref": 4,
+          "snippet_ref": null,
+          "title": "Chạy thử nghiệm giao diện với dữ liệu mẫu",
+          "why": "Xem trước bảng điều khiển số liệu mẫu để kiểm tra môi trường Node.js."
+        },
+        {
+          "commands": [
+            "node src/init.mjs"
+          ],
+          "do": [
+            "Chạy lệnh init trong terminal.",
+            "Trả lời các câu hỏi trong hướng dẫn, cài tiện ích mở rộng vào Chrome chuyên dụng và đăng nhập tài khoản."
+          ],
+          "evidence": "README",
+          "expect": "File config.json được tạo, dịch vụ tự khởi động được cấu hình và nhận đường dẫn truy cập dashboard.",
+          "if_fails": "",
+          "link_ref": 5,
+          "snippet_ref": null,
+          "title": "Chạy thuật sĩ cài đặt cấu hình",
+          "why": "Kiểm tra môi trường, tạo file config.json, cài tự khởi động và đăng nhập các nền tảng."
+        },
+        {
+          "commands": [
+            "node src/hub.mjs doctor"
+          ],
+          "do": [
+            "Chạy lệnh kiểm tra doctor trong terminal."
+          ],
+          "evidence": "README",
+          "expect": "Báo cáo kiểm tra hiển thị trạng thái đăng nhập của từng nền tảng.",
+          "if_fails": "",
+          "link_ref": null,
+          "snippet_ref": null,
+          "title": "Kiểm tra trạng thái đăng nhập các nền tảng",
+          "why": "Xác nhận trạng thái đăng nhập và khả năng truy cập trang tải lên mà không upload hay điền nội dung."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "evidence": "README",
+          "fix": "Kiểm tra file data/daemon.log trong thư mục dự án và trạng thái tác vụ bắt đầu bằng MaitianDaemon- trong Task Scheduler.",
+          "problem": "Bảng điều khiển trên Windows mở không lên sau khi cài đặt"
+        },
+        {
+          "evidence": "README",
+          "fix": "Mở PowerShell nhận diện được node.exe mới và chạy lại script kích hoạt để cập nhật tác vụ.",
+          "problem": "Đổi đường dẫn Node.js bằng nvm làm tác vụ tự khởi động bị lỗi"
+        },
+        {
+          "evidence": "README",
+          "fix": "Hệ thống sẽ dừng ở trạng thái chờ xác nhận. Sau khi kiểm tra chắc chắn không trùng trên mạng, dùng lệnh hub run <thư mục> --force để chạy tiếp.",
+          "problem": "Quá trình kiểm tra trùng lặp video gặp lỗi mạng hoặc trang bất thường"
+        }
+      ],
+      "verify": "Mở trình duyệt truy cập địa chỉ kèm khóa truy cập do trình hướng dẫn init.mjs cung cấp ở bước cuối để thấy bảng điều khiển hoạt động bình thường."
+    },
+    "hook": "Làm nội dung một nơi nhưng tự động điền 7 nền tảng và kéo số liệu về mỗi ngày?",
+    "how_it_works": {
+      "components": [
+        {
+          "evidence": "README",
+          "icon": "server",
+          "name": "Maitian Core (Hub)",
+          "role": "Lập kế hoạch, quản lý tiến trình phân phối, chống trùng lặp và thu thập số liệu định kỳ."
+        },
+        {
+          "evidence": "README",
+          "icon": "puzzle",
+          "name": "Maitian Chrome Extension",
+          "role": "Mở trang đăng video, tải file media, điền nội dung và thiết lập lịch đăng trên trình duyệt."
+        },
+        {
+          "evidence": "README",
+          "icon": "monitor",
+          "name": "Data Dashboard",
+          "role": "Hiển thị lịch phát hành, phễu chuyển đổi doanh thu và biểu đồ phân tích lượt xem."
+        },
+        {
+          "evidence": "README",
+          "icon": "bell",
+          "name": "Feishu Notifier",
+          "role": "Gửi thông báo thẻ màu về tiến độ đăng bài, trạng thái tài khoản và báo cáo định kỳ."
+        }
+      ],
+      "flow": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "steps": [
+        {
+          "evidence": "README",
+          "text": "AI Agent phân tích video thành phẩm, viết tiêu đề, mô tả và tạo file publish.json theo từng nền tảng.",
+          "title": "Soạn thảo tài nguyên"
+        },
+        {
+          "evidence": "README",
+          "text": "Maitian nạp dự án vào kế hoạch phân phát, điều khiển Chrome tự động điền form upload trên từng trang.",
+          "title": "Lên lịch và phân phối"
+        },
+        {
+          "evidence": "README",
+          "text": "Nền tảng quốc tế tự bấm đăng, 4 nền tảng nội địa chỉ điền sẵn và dừng lại chờ bạn tự tay bấm nút xuất bản.",
+          "title": "Kiểm soát an toàn"
+        },
+        {
+          "evidence": "README",
+          "text": "Mỗi ngày hệ thống tự thu thập lượt xem, tương tác, lượng follower mới và đẩy báo cáo thẻ màu qua Feishu.",
+          "title": "Thu thập số liệu tự động"
+        }
+      ]
+    },
+    "learn": [
+      "Thiết kế Human-in-the-loop: tự động hoá khâu điền form nhưng để con người bấm xuất bản trên các kênh kiểm duyệt chặt",
+      "Cơ chế lưu trữ phiên làm việc an toàn thông qua profile Chrome chuyên dụng thay vì lưu mật khẩu tài khoản",
+      "Tách biệt module thu thập số liệu định kỳ và hiển thị widget qua API đọc số liệu tổng hợp"
+    ],
+    "one_liner": "Maitian là bàn làm việc điều phối phát hành nội dung đa nền tảng điều khiển bởi Agent, tự động kiểm tra số liệu và báo cáo qua Feishu.",
+    "problem": "Người sáng tạo nội dung một mình phải đăng tải trên 6-7 nền tảng với văn bản và ảnh bìa khác nhau. Sau khi đăng, việc theo dõi lượt xem, tương tác, tăng trưởng follower và doanh thu chuyển đổi rất tốn công sức.",
+    "title": "Maitian: Tự động hóa đăng bài đa nền tảng và đo lường số liệu",
+    "who_for": [
+      "Nhà sáng tạo nội dung cá nhân phải quản lý nhiều kênh mạng xã hội cùng lúc",
+      "Lập trình viên muốn kết nối quy trình AI Agent vào việc phát hành video tự động",
+      "Người làm nội dung muốn có dashboard theo dõi tương tác và doanh thu tập trung"
+    ]
+  },
+  "facts": {
+    "blocks": [
+      [
+        "text",
+        "请帮我接入麦田的发布能力：阅读 https://raw.githubusercontent.com/CzzzzzzJ/mdldm-maitian/main/agent-install.md 并严格按其中的步骤完成安装与授权。"
+      ]
+    ],
+    "bucket": "solutions",
+    "forks": 697,
+    "full_name": "CzzzzzzJ/mdldm-maitian",
+    "language": "C",
+    "license": "MIT",
+    "links": [
+      [
+        "raw.githubusercontent.com",
+        "https://raw.githubusercontent.com/CzzzzzzJ/mdldm-maitian/main/agent-install.md"
+      ],
+      [
+        "ajin558",
+        "https://github.com/ajin558"
+      ],
+      [
+        "raw.githubusercontent.com",
+        "https://raw.githubusercontent.com/CzzzzzzJ/mdldm-maitian/main/scripts/install-windows.ps1"
+      ],
+      [
+        "github.com",
+        "https://github.com/CzzzzzzJ/mdldm-maitian.git"
+      ],
+      [
+        "localhost:8788",
+        "http://localhost:8788/?key=demo"
+      ],
+      [
+        "127.0.0.1:8787",
+        "http://127.0.0.1:8787/?key="
+      ],
+      [
+        "chromewebstore.google.com",
+        "https://chromewebstore.google.com/detail/eaaipbilkhibicihiollecmbpneikpnj"
+      ],
+      [
+        "github.com",
+        "https://github.com/CzzzzzzJ/mdldm-maitian/stargazers"
+      ],
+      [
+        "raw.githubusercontent.com",
+        "https://raw.githubusercontent.com/CzzzzzzJ/mdldm-maitian/main/scripts/install.sh"
+      ],
+      [
+        "高清 MP4",
+        "https://github.com/CzzzzzzJ/mdldm-maitian/releases/download/media/maitian-publish.mp4"
+      ],
+      [
+        "Scriptable",
+        "https://apps.apple.com/app/scriptable/id1405459188"
+      ],
+      [
+        "YouTube",
+        "https://www.youtube.com/channel/UCOz23ZQMefLAgDdnraGV2RQ"
+      ],
+      [
+        "@czzzzzzJ",
+        "https://x.com/czzzzzzJ_"
+      ],
+      [
+        "Issue",
+        "https://github.com/CzzzzzzJ/mdldm-maitian/issues"
+      ]
+    ],
+    "scanned": "2026-12-12",
+    "shells": {
+      "powershell -ExecutionPolicy Bypass -Command \"irm https://raw.githubusercontent.com/CzzzzzzJ/mdldm-maitian/main/scripts/install-windows.ps1 | iex\"": "powershell",
+      "powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\\scripts\\install-windows-autostart.ps1 -StartNow": "powershell",
+      "powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\\scripts\\install-windows-autostart.ps1 -Uninstall": "powershell"
+    },
+    "stars": 2946,
+    "url": "https://github.com/CzzzzzzJ/mdldm-maitian"
+  },
+  "lang": "vi",
+  "position": 1
+}
