@@ -20,11 +20,11 @@ Each report is a folder:
 | [top30-claude-plugins](top30-claude-plugins/report.md) | the 30 repos of the "Top 30 Claude Code Plugins" image | READMEs read 2026-10-25; [source pins](top30-claude-plugins/sources.json); 55-page deck |
 | [archify](archify/report.md) | [tt-a1i/archify](https://github.com/tt-a1i/archify) | `51a2917` (2026-10-25); 48-page deck |
 | [graphify](graphify/report.md) | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | `0a8cd4e` (2026-10-27); 32-page deck; not yet reviewed by the VPS team |
-| [founder-skill](founder-skill/report.md) | [Jakeschincariol/founder-skill](https://github.com/Jakeschincariol/founder-skill) | `fd9385b` (2026-12-23); 9-page deck |
-| [concat](concat/report.md) | [jub0t/Concat](https://github.com/jub0t/Concat) | `3188d86` (2026-12-23); 9-page deck |
-| [mdldm-maitian](mdldm-maitian/report.md) | [CzzzzzzJ/mdldm-maitian](https://github.com/CzzzzzzJ/mdldm-maitian) | `1912eb1` (2026-12-23); 9-page deck |
-| [paperclip](paperclip/report.md) | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | `c0ad562` (2026-12-23); 9-page deck |
-| [jeecgboot](jeecgboot/report.md) | [jeecgboot/JeecgBoot](https://github.com/jeecgboot/JeecgBoot) | `909c804` (2026-12-23); 9-page deck |
+| [founder-skill](founder-skill/report.md) | [Jakeschincariol/founder-skill](https://github.com/Jakeschincariol/founder-skill) | `fd9385b` (2026-12-23); 9-page deck; covered by digests of 2026-12-05, 2026-12-09, this is the dedicated report |
+| [concat](concat/report.md) | [jub0t/Concat](https://github.com/jub0t/Concat) | `3188d86` (2026-12-23); 9-page deck; covered by a digest of 2026-11-21, this is the dedicated report |
+| [mdldm-maitian](mdldm-maitian/report.md) | [CzzzzzzJ/mdldm-maitian](https://github.com/CzzzzzzJ/mdldm-maitian) | `1912eb1` (2026-12-23); 9-page deck; covered by digests of 2026-12-12, 2026-12-16, this is the dedicated report |
+| [paperclip](paperclip/report.md) | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | `c0ad562` (2026-12-23); 9-page deck; covered by digests of 2026-11-28, 2026-12-05, 2026-12-09, 2026-12-12, this is the dedicated report |
+| [jeecgboot](jeecgboot/report.md) | [jeecgboot/JeecgBoot](https://github.com/jeecgboot/JeecgBoot) | `909c804` (2026-12-23); 9-page deck; covered by digests of 2026-12-12, 2026-12-16, 2026-12-19, 2026-12-23, this is the dedicated report |
 
 The scan does not write a second post for a repository a report covers. `radar/reports.py` reads `deck.json` and `sources.json` of every folder here and takes each GitHub repository they name (a `source.repo` or `repo` field, or a `github.com/<owner>/<name>` address in any string) as covered, ignoring case; `radar.py run --repo` only warns. So a new report must list the repositories it studied in one of those two files, and every repository it lists counts as covered, including one it only cites. `tests/test_reports.py` fails for a folder that lists none. Nothing is written to `state/seen.json` for a report.
 
