@@ -1,0 +1,72 @@
+{
+ "snapshot_date": "2026-12-24",
+ "repo": "https://github.com/ayghri/i-have-adhd",
+ "commit": "658a9d0ff51e087300d864d8fa3569426337f997",
+ "branch": "main",
+ "commit_date": "2026-12-10",
+ "sources": [
+  {
+   "id": "S1",
+   "name": "ayghri/i-have-adhd — README.md",
+   "url": "https://github.com/ayghri/i-have-adhd/blob/HEAD/README.md",
+   "pinned_url": "https://github.com/ayghri/i-have-adhd/blob/658a9d0ff51e087300d864d8fa3569426337f997/README.md",
+   "commit": "658a9d0ff51e087300d864d8fa3569426337f997"
+  },
+  {
+   "id": "S2",
+   "name": "ayghri/i-have-adhd — skills/i-have-adhd/SKILL.md",
+   "url": "https://github.com/ayghri/i-have-adhd/blob/HEAD/skills/i-have-adhd/SKILL.md",
+   "pinned_url": "https://github.com/ayghri/i-have-adhd/blob/658a9d0ff51e087300d864d8fa3569426337f997/skills/i-have-adhd/SKILL.md",
+   "commit": "658a9d0ff51e087300d864d8fa3569426337f997"
+  },
+  {
+   "id": "S3",
+   "name": "ayghri/i-have-adhd — LICENSE",
+   "url": "https://github.com/ayghri/i-have-adhd/blob/HEAD/LICENSE",
+   "pinned_url": "https://github.com/ayghri/i-have-adhd/blob/658a9d0ff51e087300d864d8fa3569426337f997/LICENSE",
+   "commit": "658a9d0ff51e087300d864d8fa3569426337f997"
+  },
+  {
+   "id": "S4",
+   "name": "ayghri/i-have-adhd — hooks/always-on.mjs",
+   "url": "https://github.com/ayghri/i-have-adhd/blob/HEAD/hooks/always-on.mjs",
+   "pinned_url": "https://github.com/ayghri/i-have-adhd/blob/658a9d0ff51e087300d864d8fa3569426337f997/hooks/always-on.mjs",
+   "commit": "658a9d0ff51e087300d864d8fa3569426337f997"
+  },
+  {
+   "id": "S5",
+   "name": "ayghri/i-have-adhd — evals/RESULTS.md",
+   "url": "https://github.com/ayghri/i-have-adhd/blob/HEAD/evals/RESULTS.md",
+   "pinned_url": "https://github.com/ayghri/i-have-adhd/blob/658a9d0ff51e087300d864d8fa3569426337f997/evals/RESULTS.md",
+   "commit": "658a9d0ff51e087300d864d8fa3569426337f997"
+  },
+  {
+   "id": "S6",
+   "name": "ayghri/i-have-adhd — INSTALL.md",
+   "url": "https://github.com/ayghri/i-have-adhd/blob/HEAD/INSTALL.md",
+   "pinned_url": "https://github.com/ayghri/i-have-adhd/blob/658a9d0ff51e087300d864d8fa3569426337f997/INSTALL.md",
+   "commit": "658a9d0ff51e087300d864d8fa3569426337f997"
+  },
+  {
+   "id": "S7",
+   "name": "ayghri/i-have-adhd — hooks/hooks.json",
+   "url": "https://github.com/ayghri/i-have-adhd/blob/HEAD/hooks/hooks.json",
+   "pinned_url": "https://github.com/ayghri/i-have-adhd/blob/658a9d0ff51e087300d864d8fa3569426337f997/hooks/hooks.json",
+   "commit": "658a9d0ff51e087300d864d8fa3569426337f997"
+  },
+  {
+   "id": "S8",
+   "name": "ayghri/i-have-adhd — GitHub API (67.644 sao, 3.997 fork, ngày 24/12/2026)",
+   "url": "https://github.com/ayghri/i-have-adhd",
+   "pinned_url": "https://github.com/ayghri/i-have-adhd",
+   "commit": "658a9d0ff51e087300d864d8fa3569426337f997"
+  },
+  {
+   "id": "S9",
+   "name": "ayghri/i-have-adhd — SECURITY.md",
+   "url": "https://github.com/ayghri/i-have-adhd/blob/HEAD/SECURITY.md",
+   "pinned_url": "https://github.com/ayghri/i-have-adhd/blob/658a9d0ff51e087300d864d8fa3569426337f997/SECURITY.md",
+   "commit": "658a9d0ff51e087300d864d8fa3569426337f997"
+  }
+ ]
+}
