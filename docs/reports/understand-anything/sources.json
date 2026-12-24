@@ -1,0 +1,107 @@
+{
+ "snapshot_date": "2026-12-24",
+ "repo": "https://github.com/KnowifyLab/Understand-Anything",
+ "commit": "865ea118445ac0455f96ad2b2af037663e428c1b",
+ "branch": "main",
+ "commit_date": "2026-12-23",
+ "sources": [
+  {
+   "id": "S1",
+   "name": "KnowifyLab/Understand-Anything — README.md",
+   "url": "https://github.com/KnowifyLab/Understand-Anything/blob/HEAD/README.md",
+   "pinned_url": "https://github.com/KnowifyLab/Understand-Anything/blob/865ea118445ac0455f96ad2b2af037663e428c1b/README.md",
+   "commit": "865ea118445ac0455f96ad2b2af037663e428c1b"
+  },
+  {
+   "id": "S2",
+   "name": "KnowifyLab/Understand-Anything — LICENSE",
+   "url": "https://github.com/KnowifyLab/Understand-Anything/blob/HEAD/LICENSE",
+   "pinned_url": "https://github.com/KnowifyLab/Understand-Anything/blob/865ea118445ac0455f96ad2b2af037663e428c1b/LICENSE",
+   "commit": "865ea118445ac0455f96ad2b2af037663e428c1b"
+  },
+  {
+   "id": "S3",
+   "name": "KnowifyLab/Understand-Anything — docs/cloud.md",
+   "url": "https://github.com/KnowifyLab/Understand-Anything/blob/HEAD/docs/cloud.md",
+   "pinned_url": "https://github.com/KnowifyLab/Understand-Anything/blob/865ea118445ac0455f96ad2b2af037663e428c1b/docs/cloud.md",
+   "commit": "865ea118445ac0455f96ad2b2af037663e428c1b"
+  },
+  {
+   "id": "S4",
+   "name": "KnowifyLab/Understand-Anything — understand-anything-plugin/skills/understand/SKILL.md",
+   "url": "https://github.com/KnowifyLab/Understand-Anything/blob/HEAD/understand-anything-plugin/skills/understand/SKILL.md",
+   "pinned_url": "https://github.com/KnowifyLab/Understand-Anything/blob/865ea118445ac0455f96ad2b2af037663e428c1b/understand-anything-plugin/skills/understand/SKILL.md",
+   "commit": "865ea118445ac0455f96ad2b2af037663e428c1b"
+  },
+  {
+   "id": "S5",
+   "name": "KnowifyLab/Understand-Anything — .claude-plugin/plugin.json",
+   "url": "https://github.com/KnowifyLab/Understand-Anything/blob/HEAD/.claude-plugin/plugin.json",
+   "pinned_url": "https://github.com/KnowifyLab/Understand-Anything/blob/865ea118445ac0455f96ad2b2af037663e428c1b/.claude-plugin/plugin.json",
+   "commit": "865ea118445ac0455f96ad2b2af037663e428c1b"
+  },
+  {
+   "id": "S6",
+   "name": "KnowifyLab/Understand-Anything — understand-anything-plugin/hooks/hooks.json",
+   "url": "https://github.com/KnowifyLab/Understand-Anything/blob/HEAD/understand-anything-plugin/hooks/hooks.json",
+   "pinned_url": "https://github.com/KnowifyLab/Understand-Anything/blob/865ea118445ac0455f96ad2b2af037663e428c1b/understand-anything-plugin/hooks/hooks.json",
+   "commit": "865ea118445ac0455f96ad2b2af037663e428c1b"
+  },
+  {
+   "id": "S7",
+   "name": "KnowifyLab/Understand-Anything — understand-anything-plugin/hooks/post-tool-use-auto-update.mjs",
+   "url": "https://github.com/KnowifyLab/Understand-Anything/blob/HEAD/understand-anything-plugin/hooks/post-tool-use-auto-update.mjs",
+   "pinned_url": "https://github.com/KnowifyLab/Understand-Anything/blob/865ea118445ac0455f96ad2b2af037663e428c1b/understand-anything-plugin/hooks/post-tool-use-auto-update.mjs",
+   "commit": "865ea118445ac0455f96ad2b2af037663e428c1b"
+  },
+  {
+   "id": "S8",
+   "name": "KnowifyLab/Understand-Anything — understand-anything-plugin/skills/understand-dashboard/SKILL.md",
+   "url": "https://github.com/KnowifyLab/Understand-Anything/blob/HEAD/understand-anything-plugin/skills/understand-dashboard/SKILL.md",
+   "pinned_url": "https://github.com/KnowifyLab/Understand-Anything/blob/865ea118445ac0455f96ad2b2af037663e428c1b/understand-anything-plugin/skills/understand-dashboard/SKILL.md",
+   "commit": "865ea118445ac0455f96ad2b2af037663e428c1b"
+  },
+  {
+   "id": "S9",
+   "name": "KnowifyLab/Understand-Anything — understand-anything-plugin/hooks/update-check.mjs",
+   "url": "https://github.com/KnowifyLab/Understand-Anything/blob/HEAD/understand-anything-plugin/hooks/update-check.mjs",
+   "pinned_url": "https://github.com/KnowifyLab/Understand-Anything/blob/865ea118445ac0455f96ad2b2af037663e428c1b/understand-anything-plugin/hooks/update-check.mjs",
+   "commit": "865ea118445ac0455f96ad2b2af037663e428c1b"
+  },
+  {
+   "id": "S10",
+   "name": "KnowifyLab/Understand-Anything — understand-anything-plugin/hooks/auto-update-prompt.md",
+   "url": "https://github.com/KnowifyLab/Understand-Anything/blob/HEAD/understand-anything-plugin/hooks/auto-update-prompt.md",
+   "pinned_url": "https://github.com/KnowifyLab/Understand-Anything/blob/865ea118445ac0455f96ad2b2af037663e428c1b/understand-anything-plugin/hooks/auto-update-prompt.md",
+   "commit": "865ea118445ac0455f96ad2b2af037663e428c1b"
+  },
+  {
+   "id": "S11",
+   "name": "KnowifyLab/Understand-Anything — understand-anything-plugin/skills/understand-publish/SKILL.md",
+   "url": "https://github.com/KnowifyLab/Understand-Anything/blob/HEAD/understand-anything-plugin/skills/understand-publish/SKILL.md",
+   "pinned_url": "https://github.com/KnowifyLab/Understand-Anything/blob/865ea118445ac0455f96ad2b2af037663e428c1b/understand-anything-plugin/skills/understand-publish/SKILL.md",
+   "commit": "865ea118445ac0455f96ad2b2af037663e428c1b"
+  },
+  {
+   "id": "S12",
+   "name": "KnowifyLab/Understand-Anything — SECURITY.md",
+   "url": "https://github.com/KnowifyLab/Understand-Anything/blob/HEAD/SECURITY.md",
+   "pinned_url": "https://github.com/KnowifyLab/Understand-Anything/blob/865ea118445ac0455f96ad2b2af037663e428c1b/SECURITY.md",
+   "commit": "865ea118445ac0455f96ad2b2af037663e428c1b"
+  },
+  {
+   "id": "S13",
+   "name": "KnowifyLab/Understand-Anything — GitHub API (97.521 sao, 8.265 fork ngày 24/12/2026)",
+   "url": "https://github.com/KnowifyLab/Understand-Anything",
+   "pinned_url": "https://github.com/KnowifyLab/Understand-Anything",
+   "commit": "865ea118445ac0455f96ad2b2af037663e428c1b"
+  },
+  {
+   "id": "S14",
+   "name": "KnowifyLab/Understand-Anything — install.sh",
+   "url": "https://github.com/KnowifyLab/Understand-Anything/blob/HEAD/install.sh",
+   "pinned_url": "https://github.com/KnowifyLab/Understand-Anything/blob/865ea118445ac0455f96ad2b2af037663e428c1b/install.sh",
+   "commit": "865ea118445ac0455f96ad2b2af037663e428c1b"
+  }
+ ]
+}
