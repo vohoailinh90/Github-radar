@@ -1,0 +1,30 @@
+{
+ "canvas": "https://moda.app/canvas/831d960e-e565-4cd0-88cc-abe65dbf7bcd?source=agent",
+ "pages": 21,
+ "built": "2026-12-24",
+ "brand_kit": null,
+ "slides_json_sha256": "cde77064106383e492aef48d20205db79ddc992165b286a85f5fe8735ab87e3b",
+ "source": {
+  "repo": "https://github.com/anthropics/skills",
+  "commit": "719bc4d770751e89b8937629f83a2f87bcdef070"
+ },
+ "design": "Github-radar R32 / 1920x1080 / Arial + Bricolage Grotesque / cream, ink, blue, amber, teal, red (deck-style of Multiple-report)",
+ "drawn_text_differences": [
+  "Footer reads 'Github-radar · R32 · NN/21' instead of the Multiple-report label.",
+  "Progress dots of the gen.py footer are not drawn."
+ ],
+ "export_caveats": [
+  "Moda's export stamps a small moda.app badge on every page.",
+  "Fonts are referenced by name, not embedded.",
+  "Moda has no Arial: the canvas is drawn in Inter; the exported PPTX was post-processed with python-pptx to Arial and given the speaker notes of slides.json."
+ ],
+ "verification": {
+  "gate": "check_lesson.py R32 OK (warnings only)",
+  "canvas_pages_screenshotted": "none; checked by rendering the exported PPTX with LibreOffice",
+  "pptx_pages": 21
+ },
+ "artifacts": {
+  "skills.pptx": "d79e090644df1e1181f384d68569aed7df2daadea0a9491806241b674f7cd760"
+ },
+ "status": "done"
+}

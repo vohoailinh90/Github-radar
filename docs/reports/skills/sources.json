@@ -1,0 +1,100 @@
+{
+ "snapshot_date": "2026-12-24",
+ "repo": "https://github.com/anthropics/skills",
+ "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+ "branch": "main",
+ "commit_date": "2026-12-22",
+ "sources": [
+  {
+   "id": "S1",
+   "name": "anthropics/skills — README.md",
+   "url": "https://github.com/anthropics/skills/blob/HEAD/README.md",
+   "pinned_url": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/README.md",
+   "commit": "719bc4d770751e89b8937629f83a2f87bcdef070"
+  },
+  {
+   "id": "S2",
+   "name": "anthropics/skills — .claude-plugin/marketplace.json",
+   "url": "https://github.com/anthropics/skills/blob/HEAD/.claude-plugin/marketplace.json",
+   "pinned_url": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/.claude-plugin/marketplace.json",
+   "commit": "719bc4d770751e89b8937629f83a2f87bcdef070"
+  },
+  {
+   "id": "S3",
+   "name": "anthropics/skills — skills",
+   "url": "https://github.com/anthropics/skills/blob/HEAD/skills",
+   "pinned_url": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills",
+   "commit": "719bc4d770751e89b8937629f83a2f87bcdef070"
+  },
+  {
+   "id": "S4",
+   "name": "anthropics/skills — skills/docx/LICENSE.txt",
+   "url": "https://github.com/anthropics/skills/blob/HEAD/skills/docx/LICENSE.txt",
+   "pinned_url": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/docx/LICENSE.txt",
+   "commit": "719bc4d770751e89b8937629f83a2f87bcdef070"
+  },
+  {
+   "id": "S5",
+   "name": "anthropics/skills — spec/agent-skills-spec.md",
+   "url": "https://github.com/anthropics/skills/blob/HEAD/spec/agent-skills-spec.md",
+   "pinned_url": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/spec/agent-skills-spec.md",
+   "commit": "719bc4d770751e89b8937629f83a2f87bcdef070"
+  },
+  {
+   "id": "S6",
+   "name": "anthropics/skills — template/SKILL.md",
+   "url": "https://github.com/anthropics/skills/blob/HEAD/template/SKILL.md",
+   "pinned_url": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/template/SKILL.md",
+   "commit": "719bc4d770751e89b8937629f83a2f87bcdef070"
+  },
+  {
+   "id": "S7",
+   "name": "anthropics/skills — skills/discernment-nudge/SKILL.md",
+   "url": "https://github.com/anthropics/skills/blob/HEAD/skills/discernment-nudge/SKILL.md",
+   "pinned_url": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/discernment-nudge/SKILL.md",
+   "commit": "719bc4d770751e89b8937629f83a2f87bcdef070"
+  },
+  {
+   "id": "S8",
+   "name": "anthropics/skills — skills/skill-creator/SKILL.md",
+   "url": "https://github.com/anthropics/skills/blob/HEAD/skills/skill-creator/SKILL.md",
+   "pinned_url": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/skill-creator/SKILL.md",
+   "commit": "719bc4d770751e89b8937629f83a2f87bcdef070"
+  },
+  {
+   "id": "S9",
+   "name": "anthropics/skills — GitHub API (211.594 sao, 24.682 fork, ngày 24/12/2026)",
+   "url": "https://github.com/anthropics/skills",
+   "pinned_url": "https://github.com/anthropics/skills",
+   "commit": "719bc4d770751e89b8937629f83a2f87bcdef070"
+  },
+  {
+   "id": "S10",
+   "name": "anthropics/skills — README.md (bản cũ dbd4588)",
+   "url": "https://github.com/anthropics/skills/blob/dbd4588f9e1033efb41dad4bef2f7947c8993d44/README.md",
+   "pinned_url": "https://github.com/anthropics/skills/blob/dbd4588f9e1033efb41dad4bef2f7947c8993d44/README.md",
+   "commit": "dbd4588f9e1033efb41dad4bef2f7947c8993d44"
+  },
+  {
+   "id": "S11",
+   "name": "anthropics/skills — skills/docx/LICENSE.txt (bản cũ dbd4588)",
+   "url": "https://github.com/anthropics/skills/blob/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/docx/LICENSE.txt",
+   "pinned_url": "https://github.com/anthropics/skills/blob/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/docx/LICENSE.txt",
+   "commit": "dbd4588f9e1033efb41dad4bef2f7947c8993d44"
+  },
+  {
+   "id": "S12",
+   "name": "anthropics/skills — THIRD_PARTY_NOTICES.md",
+   "url": "https://github.com/anthropics/skills/blob/HEAD/THIRD_PARTY_NOTICES.md",
+   "pinned_url": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/THIRD_PARTY_NOTICES.md",
+   "commit": "719bc4d770751e89b8937629f83a2f87bcdef070"
+  },
+  {
+   "id": "S13",
+   "name": "anthropics/skills — skills/pptx/SKILL.md",
+   "url": "https://github.com/anthropics/skills/blob/HEAD/skills/pptx/SKILL.md",
+   "pinned_url": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/pptx/SKILL.md",
+   "commit": "719bc4d770751e89b8937629f83a2f87bcdef070"
+  }
+ ]
+}
