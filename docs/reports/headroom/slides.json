@@ -1,0 +1,415 @@
+{
+ "title": "Headroom: nén thứ agent đọc trước khi gửi đi",
+ "subtitle": "Đọc repo headroomlabs-ai/headroom ở commit 28b03933cebd",
+ "slides": [
+  {
+   "title": "Mục lục",
+   "section": "Dành cho người mới",
+   "chapter": "Mục lục",
+   "sources": [],
+   "layout": "contents",
+   "tone": "light",
+   "bullets": [
+    "Bắt đầu: là gì, thử lần đầu, hồ sơ nhanh",
+    "Cách làm: ba chặng, mức tiết kiệm, giới hạn",
+    "Dữ liệu: thống kê, khoá, tự sửa tệp chỉ dẫn",
+    "Cân nhắc: đo thử, phản biện, khi nào dùng"
+   ],
+   "notes": "Bài đi theo bốn chặng. Làm quen, rồi cách nén và mức tiết kiệm thật sự. Phần ba là dữ liệu và khoá đi qua công cụ. Cuối cùng là cách tự đo, phản biện và lúc nào đáng dùng."
+  },
+  {
+   "title": "Thử lần đầu trong bốn bước",
+   "section": "Dành cho người mới",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Cài headroom-ai bằng uv hoặc pip",
+    "headroom wrap claude, gỡ bằng headroom unwrap",
+    "Tắt đèn hiệu nếu muốn: HEADROOM_BEACON=off",
+    "headroom doctor rồi perf để xem tiết kiệm"
+   ],
+   "notes": "Nên thử trên dự án phụ trước. Người viết chưa chạy, các bước lấy từ README."
+  },
+  {
+   "title": "Câu hỏi của bài",
+   "section": "Tóm tắt",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Nén bớt thứ agent đọc có giúp đỡ tốn mà vẫn đúng không?",
+    "Làm gọn kết quả công cụ, log, dữ liệu trước khi gửi",
+    "Người viết đọc tệp ở commit 28b0393, chưa đo"
+   ],
+   "notes": "Mở bằng hoá đơn token. Phần lớn thứ trợ lý đọc là lặp. Câu hỏi là cắt được bao nhiêu và có làm sai không."
+  },
+  {
+   "title": "Hồ sơ nhanh",
+   "section": "Hồ sơ nhanh",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1",
+    "S2",
+    "S5",
+    "S6",
+    "S7"
+   ],
+   "layout": "profile-card",
+   "tone": "dark",
+   "bullets": [],
+   "notes": "Số tệp do người viết đếm, số sao đọc ngày hai mươi bốn tháng mười hai. Sao chỉ nói độ phổ biến.",
+   "facts": [
+    {
+     "label": "Là gì",
+     "text": "Lớp nén ngữ cảnh cho agent và ứng dụng"
+    },
+    {
+     "label": "Phiên bản",
+     "text": "0.46.0"
+    },
+    {
+     "label": "Giấy phép",
+     "text": "Apache 2.0, © 2025 Headroom Contributors"
+    },
+    {
+     "label": "Công nghệ",
+     "text": "Python, Rust, SDK TypeScript"
+    },
+    {
+     "label": "Quy mô",
+     "text": "3.080 tệp được git theo dõi"
+    },
+    {
+     "label": "Phổ biến",
+     "text": "82.538 sao, 6.556 fork (24/12/2026)"
+    }
+   ]
+  },
+  {
+   "title": "Vì sao token tốn tiền",
+   "section": "Token là gì và vì sao nó tốn tiền",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1"
+   ],
+   "layout": "numbered-rows",
+   "tone": "light",
+   "bullets": [
+    "Mô hình đọc theo token, mẩu chữ ngắn",
+    "Lịch sử được gửi lại mỗi lượt",
+    "Một lần đọc thừa bị tính nhiều lần",
+    "Phần đầu ổn định giữ được giảm giá đệm"
+   ],
+   "notes": "Đây là kiến thức nền, người viết giải thích lại cho người mới. Nén ở một chỗ mà phá bộ đệm ở chỗ khác thì có thể tốn hơn."
+  },
+  {
+   "title": "Bốn cách gắn vào",
+   "section": "Bốn cách gắn vào công việc",
+   "chapter": "Cách làm",
+   "sources": [
+    "S1"
+   ],
+   "layout": "lookup-table",
+   "tone": "dark",
+   "bullets": [
+    "Thư viện: tự gọi compress, ít xâm lấn nhất",
+    "MCP: trợ lý dùng khi thấy cần",
+    "Proxy: mọi yêu cầu đi qua cổng trên máy",
+    "Bọc: wrap cho phiên, unwrap để gỡ"
+   ],
+   "notes": "Cách càng ít phải sửa mã thì càng nhiều thứ đi qua công cụ. Người viết ứng dụng nên bắt đầu từ thư viện."
+  },
+  {
+   "title": "Đường đi của một yêu cầu",
+   "section": "Cách nó làm việc",
+   "chapter": "Cách làm",
+   "sources": [
+    "S1"
+   ],
+   "layout": "flow",
+   "tone": "light",
+   "bullets": [
+    "Agent gửi nội dung",
+    "CacheAligner soi phần hay đổi",
+    "ContentRouter chọn bộ nén",
+    "Gửi bản gọn cho mô hình",
+    "CCR giữ bản gốc để xin lại"
+   ],
+   "notes": "Đọc từ trái sang phải. Bản gốc ở lại máy, mô hình gọi headroom_retrieve khi cần đủ. Bản gốc có hạn sống, mặc định một ngày."
+  },
+  {
+   "title": "Số do dự án đo",
+   "section": "Tiết kiệm được bao nhiêu",
+   "chapter": "Cách làm",
+   "sources": [
+    "S1",
+    "S3"
+   ],
+   "layout": "lookup-table",
+   "tone": "dark",
+   "bullets": [
+    "Tìm mã: giảm 21%",
+    "Gỡ sự cố: giảm 57%",
+    "Khám phá mã: giảm 42%",
+    "Phân loại vấn đề: giảm 30%",
+    "JSON, log lặp: có thể trên 90%"
+   ],
+   "notes": "Dữ liệu dựng theo dạng thật, chạy lại được, nhưng vẫn không phải phiên làm việc của bạn. Tài liệu giới hạn khuyên tự đo."
+  },
+  {
+   "title": "Chỗ nó không giúp",
+   "section": "Chỗ nó không giúp",
+   "chapter": "Cách làm",
+   "sources": [
+    "S3"
+   ],
+   "layout": "card-grid",
+   "tone": "light",
+   "bullets": [
+    "Mã nguồn: phần lớn giữ nguyên",
+    "Câu ngắn: dưới ngưỡng không nén",
+    "Lời nhắc hệ thống: giữ để khỏi hỏng đệm",
+    "Phiên chỉ viết mã: lợi rất ít"
+   ],
+   "notes": "Người chủ yếu đọc và sửa tệp sẽ gần như không thấy khác biệt. Người lần log sự cố mới hưởng lợi nhiều."
+  },
+  {
+   "title": "Đúng như cũ không",
+   "section": "Đúng như cũ hay không",
+   "chapter": "Cách làm",
+   "sources": [
+    "S1"
+   ],
+   "layout": "explainer",
+   "tone": "dark",
+   "bullets": [
+    "Toán: không đổi",
+    "Sự thật: chênh trong khoảng tin cậy",
+    "Hỏi đáp, gọi công cụ: 97%"
+   ],
+   "notes": "Dòng khác biệt giữa hàng nghìn dòng giống nhau chính là thứ nén dễ làm mất. Hãy kiểm đúng trường hợp đó với dữ liệu của bạn.",
+   "body": "README công bố bộ đánh giá, mỗi bài một trăm câu [S1]. Điểm **toán không đổi**, điểm sự thật chênh 0,03 và chính README nói chênh lệch đó nằm trong **khoảng tin cậy**. Người viết đọc là: **chưa thấy** giảm chất lượng trên mẫu nhỏ, chưa phải chứng minh không giảm. Công việc tìm một dòng lạ giữa rất nhiều dòng giống nhau nên được tự kiểm trước khi tin [S1]."
+  },
+  {
+   "title": "Hai công tắc thống kê",
+   "section": "Thống kê và dữ liệu",
+   "chapter": "Dữ liệu",
+   "sources": [
+    "S1",
+    "S3"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "bullets": [
+    "TELEMETRY: chỉ thống kê tại máy",
+    "TELEMETRY: tắt sẵn",
+    "BEACON: gửi số liệu ẩn danh đi",
+    "BEACON: bật sẵn, tắt bằng off"
+   ],
+   "notes": "Tài liệu ghi giá trị lạ được hiểu là bật, nên dùng đúng chữ off. Đèn hiệu không gửi câu lệnh, mã hay đường dẫn."
+  },
+  {
+   "title": "Proxy thấy khoá của bạn",
+   "section": "Khoá đăng nhập và thư mục làm việc",
+   "chapter": "Dữ liệu",
+   "sources": [
+    "S4"
+   ],
+   "layout": "lookup-table",
+   "tone": "dark",
+   "bullets": [
+    "Lưu lượng: khoá và nội dung đi qua proxy",
+    "~/.headroom: có cả thông tin đăng nhập",
+    "Log tuỳ chọn: ghi nội dung ra đĩa",
+    "Mạng: đừng mở ra internet không xác thực"
+   ],
+   "notes": "Coi thư mục làm việc là nhạy cảm, nhất là máy dùng chung. Bật bộ nhớ thì có thư mục .headroom cạnh mã, nhớ đưa vào gitignore."
+  },
+  {
+   "title": "headroom learn sửa chỉ dẫn",
+   "section": "Tự ghi vào tệp chỉ dẫn",
+   "chapter": "Dữ liệu",
+   "sources": [
+    "S1"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Lệnh learn viết lời sửa vào CLAUDE.local.md, CLAUDE.md, AGENTS.md và tệp tương tự",
+    "Đọc khác biệt như một bản vá rồi mới giữ",
+    "Phiên thất bại có thể chứa nội dung từ ngoài"
+   ],
+   "notes": "Tệp chỉ dẫn điều khiển mọi phiên sau, nên một dòng sai ở đó sống rất lâu. Đây là suy luận của người viết."
+  },
+  {
+   "title": "Cắt bớt đầu ra",
+   "section": "Cắt bớt đầu ra",
+   "chapter": "Dữ liệu",
+   "sources": [
+    "S1"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Thêm một dòng nhắc trả lời gọn",
+    "Mặc định tắt",
+    "Bật bằng HEADROOM_OUTPUT_SHAPER=1",
+    "Thấy trợ lý bỏ sót: kiểm công tắc này"
+   ],
+   "notes": "Đây là can thiệp vào cách mô hình trả lời. Biết nó tồn tại giúp bạn gỡ rối khi câu trả lời bỗng cụt."
+  },
+  {
+   "title": "Tự đo trong một buổi",
+   "section": "Một buổi đo thử",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1"
+   ],
+   "layout": "flow",
+   "tone": "light",
+   "bullets": [
+    "Chọn việc đã biết đáp án",
+    "Chạy không qua công cụ",
+    "Chạy lại qua wrap",
+    "So đáp án và token",
+    "Lặp vài lần"
+   ],
+   "notes": "Đáp án sai dù một lần thì đừng bật cho loại việc đó. Đây là cách đo người viết đề xuất."
+  },
+  {
+   "title": "Bốn câu hỏi cho công ty",
+   "section": "Câu hỏi nên hỏi trước khi bật trong công ty",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1",
+    "S4"
+   ],
+   "layout": "lookup-table",
+   "tone": "dark",
+   "bullets": [
+    "Khoá: được đi qua tiến trình trung gian không?",
+    "Đệm: ở đâu, bao lâu, ai đọc?",
+    "Đèn hiệu: đã tắt trên mọi máy chưa?",
+    "Chất lượng: ai kiểm sau mỗi lần nâng cấp?"
+   ],
+   "notes": "Câu cuối là câu hay bị bỏ. Không ai nhận thì một bản nâng cấp làm sai dữ liệu có thể lọt vào sản xuất."
+  },
+  {
+   "title": "Ba câu hỏi về một con số",
+   "section": "Đọc số liệu của một công cụ nén",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1",
+    "S3"
+   ],
+   "layout": "card-grid",
+   "tone": "light",
+   "bullets": [
+    "Giảm cái gì: đầu vào, đầu ra hay hoá đơn",
+    "Dữ liệu nào: JSON lặp khác xa mã nguồn",
+    "So với gì: gửi nguyên hay đã tự tóm gọn",
+    "Ghi lại: tiền, câu sai, lần phải tắt"
+   ],
+   "notes": "Một con số phần trăm không có ba câu trả lời này thì chưa dùng để quyết được. Ghi ba số đo trong một tuần dùng thử rồi mới mở rộng."
+  },
+  {
+   "title": "Phản biện",
+   "section": "Phản biện",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1",
+    "S4",
+    "S8"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Số tiết kiệm do chính dự án đo",
+    "Thêm một mắt xích giữa bạn và nhà cung cấp",
+    "Chỉ bản mới nhất được sửa bảo mật",
+    "Bản gốc có hạn sống"
+   ],
+   "notes": "Dự án còn bán bản doanh nghiệp. Điều đó không làm sai công cụ, nhưng nên nhớ khi đọc số liệu."
+  },
+  {
+   "title": "Đáng dùng hay không",
+   "section": "Khi nào đáng dùng",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1",
+    "S4"
+   ],
+   "layout": "lookup-table",
+   "tone": "light",
+   "bullets": [
+    "Đáng thử: nhiều log, JSON lặp",
+    "Đáng thử: hoá đơn đầu vào lớn",
+    "Ít đáng: chủ yếu viết mã, phiên ngắn",
+    "Không nên: chưa được phép qua lớp trung gian"
+   ],
+   "notes": "Trong công ty, hỏi người phụ trách bảo mật trước khi chạy proxy."
+  },
+  {
+   "title": "Điều cần nhớ",
+   "section": "Điều cần nhớ",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1",
+    "S3",
+    "S4"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Mã nguồn phần lớn không được nén",
+    "Đèn hiệu bật sẵn: HEADROOM_BEACON=off",
+    "Proxy nhìn thấy khoá và lưu lượng",
+    "Tự đo trước khi tin con số"
+   ],
+   "notes": "Nếu chỉ mang theo một điều: con số tiết kiệm của bạn là con số bạn tự đo."
+  },
+  {
+   "title": "Lưu ý",
+   "section": "Lưu ý",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S2",
+    "S7"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Đọc tệp, chưa chạy, chưa đo: không phải khuyến nghị cài đặt",
+    "Bản clone ở commit 28b03933cebd, ngày 22/12/2026",
+    "Apache 2.0; số sao lấy ngày 24/12/2026"
+   ],
+   "notes": "Kho phát hành thường xuyên, nên đọc bản mới nhất và thử lại phép đo sau mỗi lần nâng cấp."
+  },
+  {
+   "title": "Nguồn tham khảo",
+   "section": "Nguồn tham khảo",
+   "chapter": "Nguồn tham khảo",
+   "sources": [],
+   "layout": "references",
+   "tone": "dark",
+   "bullets": [
+    "S1: README.md",
+    "S2: LICENSE",
+    "S3: limitations.mdx",
+    "S4: SECURITY.md",
+    "S5: NOTICE",
+    "S6: pyproject.toml",
+    "S7: GitHub API",
+    "S8: ccr.mdx"
+   ],
+   "notes": "Mỗi nguồn là liên kết tới đúng tệp ở commit đã ghim; bấm để mở và tự đối chiếu với điều bài nói. Số sao và fork lấy từ GitHub ở ngày đọc và thay đổi theo thời gian."
+  }
+ ]
+}

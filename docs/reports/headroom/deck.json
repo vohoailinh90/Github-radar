@@ -1,0 +1,30 @@
+{
+ "canvas": "https://moda.app/canvas/295d509e-af09-4cc1-b75e-29392a6bda76?source=agent",
+ "pages": 23,
+ "built": "2026-12-24",
+ "brand_kit": null,
+ "slides_json_sha256": "9131e84d25d68c986adb2d1399dcd6b230b63cc5cb98b568d864320531bfb8c4",
+ "source": {
+  "repo": "https://github.com/headroomlabs-ai/headroom",
+  "commit": "28b03933cebde35596cd806410e61ea5d577f54a"
+ },
+ "design": "Github-radar R19 / 1920x1080 / Arial + Bricolage Grotesque / cream, ink, blue, amber, teal, red (deck-style of Multiple-report)",
+ "drawn_text_differences": [
+  "Footer reads 'Github-radar · R19 · NN/23' instead of the Multiple-report label.",
+  "Progress dots of the gen.py footer are not drawn."
+ ],
+ "export_caveats": [
+  "Moda's export stamps a small moda.app badge on every page.",
+  "Fonts are referenced by name, not embedded.",
+  "Moda has no Arial: the canvas is drawn in Inter; the exported PPTX was post-processed with python-pptx to Arial and given the speaker notes of slides.json."
+ ],
+ "verification": {
+  "gate": "check_lesson.py R19 OK (warnings only)",
+  "canvas_pages_screenshotted": "none; checked by rendering the exported PPTX with LibreOffice",
+  "pptx_pages": 23
+ },
+ "artifacts": {
+  "headroom.pptx": "3420a8ff91fb1d9347d8284a95d63d35d78d059d7b9056b64ffbedc35fc17b5c"
+ },
+ "status": "done"
+}
