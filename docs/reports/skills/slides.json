@@ -1,0 +1,384 @@
+{
+ "title": "anthropics/skills: thư viện kỹ năng mẫu cho Claude",
+ "subtitle": "Đọc repo anthropics/skills ở commit 719bc4d77075",
+ "slides": [
+  {
+   "title": "Mục lục",
+   "section": "Dành cho người mới",
+   "chapter": "Mục lục",
+   "sources": [],
+   "layout": "contents",
+   "tone": "light",
+   "bullets": [
+    "Bắt đầu: là gì, từ cần biết, thử lần đầu",
+    "Bên trong kho: các gói và hình dạng một kỹ năng",
+    "Tự viết: kỹ năng đầu tiên và yêu cầu rõ",
+    "Cân nhắc: giấy phép, điểm yếu, có nên dùng"
+   ],
+   "notes": "Bài đi từ làm quen, xem bên trong, tự viết, rồi cân nhắc."
+  },
+  {
+   "title": "Kho này là gì",
+   "section": "Dành cho người mới",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "dark",
+   "bullets": [
+    "Mỗi thư mục dạy Claude cách làm một loại việc",
+    "Ví dụ: tạo file Word, xử lý PDF, kiểm thử trang web",
+    "Kho do Anthropic, công ty làm Claude, công bố"
+   ],
+   "notes": "Người viết chưa cài hay chạy."
+  },
+  {
+   "title": "Vài từ cần biết",
+   "section": "Dành cho người mới",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1"
+   ],
+   "layout": "lookup-table",
+   "tone": "light",
+   "bullets": [
+    "Trợ lý AI (agent): trò chuyện và tự làm một số việc",
+    "Kỹ năng: thư mục chỉ dẫn để Claude nạp khi cần",
+    "Kho: thư mục dự án công khai trên GitHub",
+    "SKILL.md: tệp chữ ghi lời dặn cho Claude",
+    "Giấy phép: bạn được dùng, sửa, chia sẻ ra sao"
+   ],
+   "notes": "Giải thích của người viết."
+  },
+  {
+   "title": "Đọc một kỹ năng đáng hơn cài cả kho",
+   "section": "Tóm tắt",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "dark",
+   "bullets": [
+    "Mở một tệp SKILL.md để xem cách người làm Claude dặn nó",
+    "Rồi viết kỹ năng cho việc của riêng bạn",
+    "Bốn nhóm: sáng tạo, kỹ thuật, doanh nghiệp, tài liệu"
+   ],
+   "notes": "Ý đầu là suy luận của người viết."
+  },
+  {
+   "title": "Thử lần đầu",
+   "section": "Thử lần đầu",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "layout": "numbered-rows",
+   "tone": "light",
+   "bullets": [
+    "Đăng nhập Claude.ai bằng gói trả phí",
+    "Bật kỹ năng theo hướng dẫn của Anthropic nếu cần",
+    "Nhờ tạo bảng ba cột: việc, hạn, người phụ trách",
+    "Mở tệp và kiểm từng ô"
+   ],
+   "notes": "Đường này không cần gõ lệnh."
+  },
+  {
+   "title": "Hai đường vào",
+   "section": "Thử lần đầu",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "dark",
+   "bullets": [
+    "Claude.ai: kỹ năng mẫu có sẵn cho gói trả phí",
+    "Claude.ai: đăng nhập, bật kỹ năng nếu cần, rồi gõ yêu cầu",
+    "Claude Code: thêm danh sách gói bằng /plugin marketplace add anthropics/skills",
+    "Claude Code: cài document-skills@anthropic-agent-skills"
+   ],
+   "notes": "Gõ lệnh trong Claude Code."
+  },
+  {
+   "title": "Hồ sơ nhanh",
+   "section": "Hồ sơ nhanh",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1",
+    "S3",
+    "S4",
+    "S5",
+    "S9"
+   ],
+   "layout": "profile-card",
+   "tone": "light",
+   "bullets": [],
+   "notes": "Số sao không đo chất lượng.",
+   "facts": [
+    {
+     "label": "Là gì",
+     "text": "Kỹ năng mẫu cho Claude"
+    },
+    {
+     "label": "Số kỹ năng",
+     "text": "19 thư mục ở bản đọc"
+    },
+    {
+     "label": "Giấy phép",
+     "text": "Mỗi kỹ năng một tệp, không có tệp chung"
+    },
+    {
+     "label": "Đặc tả",
+     "text": "Nằm ở agentskills.io"
+    },
+    {
+     "label": "Phổ biến",
+     "text": "211.594 sao trên GitHub (24/12/2026)"
+    },
+    {
+     "label": "Bản đọc",
+     "text": "Ngày 22/12/2026"
+    }
+   ]
+  },
+  {
+   "title": "Năm gói để cài (khác bốn nhóm chủ đề)",
+   "section": "Bên trong kho có gì",
+   "chapter": "Bên trong kho",
+   "sources": [
+    "S2"
+   ],
+   "layout": "lookup-table",
+   "tone": "dark",
+   "bullets": [
+    "document-skills: Excel, Word, PowerPoint, PDF",
+    "example-skills: mười hai kỹ năng ví dụ",
+    "claude-api: cách gọi Claude từ chương trình",
+    "academy-guide: gợi ý khoá học",
+    "discernment-nudge: gợi ý tự kiểm câu trả lời"
+   ],
+   "notes": "Gói là thứ cài vào Claude Code."
+  },
+  {
+   "title": "Một ý hay: Claude gợi ý câu để bạn kiểm lại",
+   "section": "Bên trong kho có gì",
+   "chapter": "Bên trong kho",
+   "sources": [
+    "S7"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Sau câu trả lời quan trọng, gợi ý vài câu hỏi để kiểm",
+    "Kiểm số liệu, lập luận và bối cảnh còn thiếu",
+    "Tối đa một lần mỗi cuộc trò chuyện"
+   ],
+   "notes": "Bạn có thể bắt chước ý này dù không cài."
+  },
+  {
+   "title": "Cách nạp ba lớp",
+   "section": "Một kỹ năng trông ra sao",
+   "chapter": "Bên trong kho",
+   "sources": [
+    "S8"
+   ],
+   "layout": "flow",
+   "tone": "dark",
+   "bullets": [
+    "Tên và mô tả: luôn có sẵn",
+    "Thân SKILL.md: nạp khi việc khớp",
+    "Tài liệu kèm: chỉ đọc khi cần"
+   ],
+   "notes": "Giữ cuộc trò chuyện không bị nhét đầy."
+  },
+  {
+   "title": "Ba phần của một kỹ năng",
+   "section": "Một kỹ năng trông ra sao",
+   "chapter": "Bên trong kho",
+   "sources": [
+    "S1",
+    "S6",
+    "S8"
+   ],
+   "layout": "card-grid",
+   "tone": "light",
+   "bullets": [
+    "name: tên viết thường, nối bằng gạch ngang",
+    "description: làm gì và khi nào dùng",
+    "Chỉ dẫn: các bước, ví dụ, điều cần tránh"
+   ],
+   "notes": "Mô tả quyết định khi nào Claude gọi kỹ năng."
+  },
+  {
+   "title": "Viết kỹ năng đầu tiên",
+   "section": "Viết kỹ năng đầu tiên của bạn",
+   "chapter": "Tự viết",
+   "sources": [
+    "S6",
+    "S8"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Chọn một việc bạn làm mỗi tuần",
+    "Viết mô tả: làm gì, dùng khi nào",
+    "Ghi các bước, một ví dụ đúng, một lỗi hay gặp",
+    "Thử với ba trường hợp thật, bỏ thông tin riêng",
+    "Sửa chỗ sai rồi thử lại"
+   ],
+   "notes": "Gợi ý của người viết."
+  },
+  {
+   "title": "Yêu cầu mơ hồ và yêu cầu rõ",
+   "section": "Một ví dụ: yêu cầu mơ hồ và yêu cầu rõ",
+   "chapter": "Tự viết",
+   "sources": [
+    "S1"
+   ],
+   "layout": "lookup-table",
+   "tone": "light",
+   "bullets": [
+    "Mơ hồ: làm slide về doanh số",
+    "Mơ hồ: Claude tự đoán người xem và số liệu",
+    "Rõ: năm trang cho trưởng nhóm, từ tệp quý này",
+    "Rõ: chỉ dùng số trong tệp, thiếu thì ghi thiếu"
+   ],
+   "notes": "Ví dụ do người viết đặt ra."
+  },
+  {
+   "title": "Giấy phép đã đổi",
+   "section": "Giấy phép đã đổi",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1",
+    "S4",
+    "S10",
+    "S11"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "dark",
+   "bullets": [
+    "Bản cũ: docx, pdf, pptx, xlsx không phải mã nguồn mở",
+    "Bản cũ: bảo lưu mọi quyền, theo điều khoản của Anthropic",
+    "Bản đọc: README nói bốn kỹ năng này theo Apache 2.0",
+    "Bản đọc: cả 19 tệp giấy phép mở đầu bằng Apache"
+   ],
+   "notes": "Kiểm lại bản bạn thật sự tải."
+  },
+  {
+   "title": "Trước khi đưa vào sản phẩm",
+   "section": "Giấy phép đã đổi",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S4",
+    "S12"
+   ],
+   "layout": "numbered-rows",
+   "tone": "light",
+   "bullets": [
+    "Ghi lại bạn lấy bản nào",
+    "Đọc LICENSE.txt của từng kỹ năng dùng tới",
+    "Xem THIRD_PARTY_NOTICES.md",
+    "Hỏi người phụ trách pháp lý"
+   ],
+   "notes": "Không phải tư vấn pháp lý."
+  },
+  {
+   "title": "Điểm yếu cần biết",
+   "section": "Phản biện",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1",
+    "S13"
+   ],
+   "layout": "card-grid",
+   "tone": "dark",
+   "bullets": [
+    "Chỉ là mẫu: Claude bạn dùng có thể làm khác",
+    "Đoạn mã: kỹ năng có thể kèm mã cho máy chạy",
+    "Môi trường: máy thiếu chương trình thì lỗi",
+    "Kiểm tra: tệp đẹp vẫn có thể sai số"
+   ],
+   "notes": "Đọc kỹ năng lạ trước khi cài."
+  },
+  {
+   "title": "Đáng dùng hay không",
+   "section": "Khi nào đáng dùng",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "bullets": [
+    "Đáng dùng: lặp lại một loại việc",
+    "Đáng dùng: muốn học viết kỹ năng",
+    "Chưa nên: nếu bạn chỉ hỏi đáp lẻ",
+    "Chưa nên: cài hết chỉ vì nhiều sao"
+   ],
+   "notes": "Đây là suy luận."
+  },
+  {
+   "title": "Điều cần nhớ",
+   "section": "Điều cần nhớ",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1",
+    "S4"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Kỹ năng là thư mục có SKILL.md, nạp khi cần",
+    "Đọc kỹ năng mẫu để viết kỹ năng của mình",
+    "Giấy phép theo từng kỹ năng và đã đổi",
+    "Kiểm kết quả trước khi dùng"
+   ],
+   "notes": "Bốn điều mang theo."
+  },
+  {
+   "title": "Lưu ý",
+   "section": "Lưu ý",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S9"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Người viết chỉ đọc tệp, chưa cài và chưa chạy",
+    "Số sao và fork lấy ngày 24/12/2026",
+    "Lệnh có thể đổi theo bản mới"
+   ],
+   "notes": "Không phải tư vấn pháp lý."
+  },
+  {
+   "title": "Nguồn tham khảo",
+   "section": "Nguồn tham khảo",
+   "chapter": "Nguồn tham khảo",
+   "sources": [],
+   "layout": "references",
+   "tone": "dark",
+   "bullets": [
+    "S1: README.md",
+    "S2: Chợ plugin",
+    "S3: Thư mục skills",
+    "S4: Giấy phép docx",
+    "S5: Đặc tả",
+    "S6: Khuôn mẫu",
+    "S7: Gợi ý tự kiểm",
+    "S8: Hướng dẫn viết kỹ năng",
+    "S9: GitHub API",
+    "S10: README bản cũ",
+    "S11: Giấy phép docx bản cũ",
+    "S12: Ghi chú bên thứ ba",
+    "S13: Kỹ năng pptx"
+   ],
+   "notes": "Mỗi nguồn là liên kết tới đúng tệp ở commit đã ghim; bấm để mở và tự đối chiếu với điều bài nói. Số sao và fork lấy từ GitHub ở ngày đọc và thay đổi theo thời gian."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "canvas": "https://moda.app/canvas/bb76621e-b12f-4508-8152-78b99410debd?source=agent",
+ "pages": 23,
+ "built": "2026-12-24",
+ "brand_kit": null,
+ "slides_json_sha256": "47d45f1b54ad6b6a5b945921cc494341cbd61f72de81420c4a9ec70507ea0385",
+ "source": {
+  "repo": "https://github.com/heygen-com/hyperframes",
+  "commit": "78b699d7e796bc679f8b03d189af2df3194028ce"
+ },
+ "design": "Github-radar R30 / 1920x1080 / Arial + Bricolage Grotesque / cream, ink, blue, amber, teal, red (deck-style of Multiple-report)",
+ "drawn_text_differences": [
+  "Footer reads 'Github-radar · R30 · NN/23' instead of the Multiple-report label.",
+  "Progress dots of the gen.py footer are not drawn."
+ ],
+ "export_caveats": [
+  "Moda's export stamps a small moda.app badge on every page.",
+  "Fonts are referenced by name, not embedded.",
+  "Moda has no Arial: the canvas is drawn in Inter; the exported PPTX was post-processed with python-pptx to Arial and given the speaker notes of slides.json."
+ ],
+ "verification": {
+  "gate": "check_lesson.py R30 OK (warnings only)",
+  "canvas_pages_screenshotted": "none; checked by rendering the exported PPTX with LibreOffice",
+  "pptx_pages": 23
+ },
+ "artifacts": {
+  "hyperframes.pptx": "8107ebee01b1dc739a26e0e6ba528e0d87960666f6c4248ca2233b3329aa8ae1"
+ },
+ "status": "done"
+}
