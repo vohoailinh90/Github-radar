@@ -1,0 +1,30 @@
+{
+ "canvas": "https://moda.app/canvas/305c5325-7c77-4435-977b-402d02f0b0b2?source=agent",
+ "pages": 23,
+ "built": "2026-12-24",
+ "brand_kit": null,
+ "slides_json_sha256": "9e53c943c3cdd103cc604c15263218cf00b6c53229f15a759ac173f2c5cc9974",
+ "source": {
+  "repo": "https://github.com/garrytan/gstack",
+  "commit": "149f57294bc0e7f7f0efbcbb49c72b40f3a10afe"
+ },
+ "design": "Github-radar R21 / 1920x1080 / Arial + Bricolage Grotesque / cream, ink, blue, amber, teal, red (deck-style of Multiple-report)",
+ "drawn_text_differences": [
+  "Footer reads 'Github-radar · R21 · NN/23' instead of the Multiple-report label.",
+  "Progress dots of the gen.py footer are not drawn."
+ ],
+ "export_caveats": [
+  "Moda's export stamps a small moda.app badge on every page.",
+  "Fonts are referenced by name, not embedded.",
+  "Moda has no Arial: the canvas is drawn in Inter; the exported PPTX was post-processed with python-pptx to Arial and given the speaker notes of slides.json."
+ ],
+ "verification": {
+  "gate": "check_lesson.py R21 OK (warnings only)",
+  "canvas_pages_screenshotted": "none; checked by rendering the exported PPTX with LibreOffice",
+  "pptx_pages": 23
+ },
+ "artifacts": {
+  "gstack.pptx": "580dc7ff63589f9b27f550a3bbb3445c973d47fce8b04067d79c0d7cff1372bb"
+ },
+ "status": "done"
+}

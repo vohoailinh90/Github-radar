@@ -56,3 +56,4 @@ The five "beginner format" reports (ecc, rea, agent-reach, ui-ux-pro-max-skill, 
 | [claude-mem](claude-mem/report.md) | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | `1bbfe6f` (2026-12-24); 22-page deck; dedicated report, the repo is also one of the 30 in top30-claude-plugins |
 | [headroom](headroom/report.md) | [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | `28b0393` (2026-12-22); 23-page deck; dedicated report, the repo is also one of the 30 in top30-claude-plugins |
 | [caveman](caveman/report.md) | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | `95227c7` (2026-12-22); 22-page deck; dedicated report, the repo is also one of the 30 in top30-claude-plugins |
+| [gstack](gstack/report.md) | [garrytan/gstack](https://github.com/garrytan/gstack) | `149f572` (2026-12-24); 23-page deck; dedicated report, the repo is also one of the 30 in top30-claude-plugins |

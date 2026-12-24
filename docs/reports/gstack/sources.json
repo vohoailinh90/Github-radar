@@ -1,0 +1,65 @@
+{
+ "snapshot_date": "2026-12-24",
+ "repo": "https://github.com/garrytan/gstack",
+ "commit": "149f57294bc0e7f7f0efbcbb49c72b40f3a10afe",
+ "branch": "main",
+ "commit_date": "2026-12-24",
+ "sources": [
+  {
+   "id": "S1",
+   "name": "garrytan/gstack — README.md",
+   "url": "https://github.com/garrytan/gstack/blob/HEAD/README.md",
+   "pinned_url": "https://github.com/garrytan/gstack/blob/149f57294bc0e7f7f0efbcbb49c72b40f3a10afe/README.md",
+   "commit": "149f57294bc0e7f7f0efbcbb49c72b40f3a10afe"
+  },
+  {
+   "id": "S2",
+   "name": "garrytan/gstack — LICENSE",
+   "url": "https://github.com/garrytan/gstack/blob/HEAD/LICENSE",
+   "pinned_url": "https://github.com/garrytan/gstack/blob/149f57294bc0e7f7f0efbcbb49c72b40f3a10afe/LICENSE",
+   "commit": "149f57294bc0e7f7f0efbcbb49c72b40f3a10afe"
+  },
+  {
+   "id": "S3",
+   "name": "garrytan/gstack — docs/privacy.md",
+   "url": "https://github.com/garrytan/gstack/blob/HEAD/docs/privacy.md",
+   "pinned_url": "https://github.com/garrytan/gstack/blob/149f57294bc0e7f7f0efbcbb49c72b40f3a10afe/docs/privacy.md",
+   "commit": "149f57294bc0e7f7f0efbcbb49c72b40f3a10afe"
+  },
+  {
+   "id": "S4",
+   "name": "garrytan/gstack — docs/install.md",
+   "url": "https://github.com/garrytan/gstack/blob/HEAD/docs/install.md",
+   "pinned_url": "https://github.com/garrytan/gstack/blob/149f57294bc0e7f7f0efbcbb49c72b40f3a10afe/docs/install.md",
+   "commit": "149f57294bc0e7f7f0efbcbb49c72b40f3a10afe"
+  },
+  {
+   "id": "S5",
+   "name": "garrytan/gstack — SECURITY.md",
+   "url": "https://github.com/garrytan/gstack/blob/HEAD/SECURITY.md",
+   "pinned_url": "https://github.com/garrytan/gstack/blob/149f57294bc0e7f7f0efbcbb49c72b40f3a10afe/SECURITY.md",
+   "commit": "149f57294bc0e7f7f0efbcbb49c72b40f3a10afe"
+  },
+  {
+   "id": "S6",
+   "name": "garrytan/gstack — docs/uninstall.md",
+   "url": "https://github.com/garrytan/gstack/blob/HEAD/docs/uninstall.md",
+   "pinned_url": "https://github.com/garrytan/gstack/blob/149f57294bc0e7f7f0efbcbb49c72b40f3a10afe/docs/uninstall.md",
+   "commit": "149f57294bc0e7f7f0efbcbb49c72b40f3a10afe"
+  },
+  {
+   "id": "S7",
+   "name": "garrytan/gstack — VERSION",
+   "url": "https://github.com/garrytan/gstack/blob/HEAD/VERSION",
+   "pinned_url": "https://github.com/garrytan/gstack/blob/149f57294bc0e7f7f0efbcbb49c72b40f3a10afe/VERSION",
+   "commit": "149f57294bc0e7f7f0efbcbb49c72b40f3a10afe"
+  },
+  {
+   "id": "S8",
+   "name": "garrytan/gstack — GitHub API (145.616 sao, 21.512 fork ngày 24/12/2026)",
+   "url": "https://github.com/garrytan/gstack",
+   "pinned_url": "https://github.com/garrytan/gstack",
+   "commit": "149f57294bc0e7f7f0efbcbb49c72b40f3a10afe"
+  }
+ ]
+}
