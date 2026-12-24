@@ -1,0 +1,72 @@
+{
+ "snapshot_date": "2026-12-24",
+ "repo": "https://github.com/career-ops-hq/career-ops",
+ "commit": "bcb92e2156ef9a820cf9038e543296a8295fde06",
+ "branch": "main",
+ "commit_date": "2026-12-24",
+ "sources": [
+  {
+   "id": "S1",
+   "name": "career-ops-hq/career-ops — README.md",
+   "url": "https://github.com/career-ops-hq/career-ops/blob/HEAD/README.md",
+   "pinned_url": "https://github.com/career-ops-hq/career-ops/blob/bcb92e2156ef9a820cf9038e543296a8295fde06/README.md",
+   "commit": "bcb92e2156ef9a820cf9038e543296a8295fde06"
+  },
+  {
+   "id": "S2",
+   "name": "career-ops-hq/career-ops — LICENSE",
+   "url": "https://github.com/career-ops-hq/career-ops/blob/HEAD/LICENSE",
+   "pinned_url": "https://github.com/career-ops-hq/career-ops/blob/bcb92e2156ef9a820cf9038e543296a8295fde06/LICENSE",
+   "commit": "bcb92e2156ef9a820cf9038e543296a8295fde06"
+  },
+  {
+   "id": "S3",
+   "name": "career-ops-hq/career-ops — LEGAL_DISCLAIMER.md",
+   "url": "https://github.com/career-ops-hq/career-ops/blob/HEAD/LEGAL_DISCLAIMER.md",
+   "pinned_url": "https://github.com/career-ops-hq/career-ops/blob/bcb92e2156ef9a820cf9038e543296a8295fde06/LEGAL_DISCLAIMER.md",
+   "commit": "bcb92e2156ef9a820cf9038e543296a8295fde06"
+  },
+  {
+   "id": "S4",
+   "name": "career-ops-hq/career-ops — AGENTS.md",
+   "url": "https://github.com/career-ops-hq/career-ops/blob/HEAD/AGENTS.md",
+   "pinned_url": "https://github.com/career-ops-hq/career-ops/blob/bcb92e2156ef9a820cf9038e543296a8295fde06/AGENTS.md",
+   "commit": "bcb92e2156ef9a820cf9038e543296a8295fde06"
+  },
+  {
+   "id": "S5",
+   "name": "career-ops-hq/career-ops — modes/oferta.md",
+   "url": "https://github.com/career-ops-hq/career-ops/blob/HEAD/modes/oferta.md",
+   "pinned_url": "https://github.com/career-ops-hq/career-ops/blob/bcb92e2156ef9a820cf9038e543296a8295fde06/modes/oferta.md",
+   "commit": "bcb92e2156ef9a820cf9038e543296a8295fde06"
+  },
+  {
+   "id": "S6",
+   "name": "career-ops-hq/career-ops — hooks/hooks.json",
+   "url": "https://github.com/career-ops-hq/career-ops/blob/HEAD/hooks/hooks.json",
+   "pinned_url": "https://github.com/career-ops-hq/career-ops/blob/bcb92e2156ef9a820cf9038e543296a8295fde06/hooks/hooks.json",
+   "commit": "bcb92e2156ef9a820cf9038e543296a8295fde06"
+  },
+  {
+   "id": "S7",
+   "name": "career-ops-hq/career-ops — package.json",
+   "url": "https://github.com/career-ops-hq/career-ops/blob/HEAD/package.json",
+   "pinned_url": "https://github.com/career-ops-hq/career-ops/blob/bcb92e2156ef9a820cf9038e543296a8295fde06/package.json",
+   "commit": "bcb92e2156ef9a820cf9038e543296a8295fde06"
+  },
+  {
+   "id": "S8",
+   "name": "career-ops-hq/career-ops — VERSION",
+   "url": "https://github.com/career-ops-hq/career-ops/blob/HEAD/VERSION",
+   "pinned_url": "https://github.com/career-ops-hq/career-ops/blob/bcb92e2156ef9a820cf9038e543296a8295fde06/VERSION",
+   "commit": "bcb92e2156ef9a820cf9038e543296a8295fde06"
+  },
+  {
+   "id": "S9",
+   "name": "career-ops-hq/career-ops — GitHub API (90.419 sao, 16.347 fork ngày 24/12/2026)",
+   "url": "https://github.com/career-ops-hq/career-ops",
+   "pinned_url": "https://github.com/career-ops-hq/career-ops",
+   "commit": "bcb92e2156ef9a820cf9038e543296a8295fde06"
+  }
+ ]
+}

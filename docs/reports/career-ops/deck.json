@@ -1,0 +1,30 @@
+{
+ "canvas": "https://moda.app/canvas/13380eae-7020-4bcd-9eb6-93ebe41d8666?source=agent",
+ "pages": 21,
+ "built": "2026-12-24",
+ "brand_kit": null,
+ "slides_json_sha256": "912aaaa7e25c3837bbd86aa364239c81f936fc3f13d8e053899b010847729a3d",
+ "source": {
+  "repo": "https://github.com/career-ops-hq/career-ops",
+  "commit": "bcb92e2156ef9a820cf9038e543296a8295fde06"
+ },
+ "design": "Github-radar R16 / 1920x1080 / Arial + Bricolage Grotesque / cream, ink, blue, amber, teal, red (deck-style of Multiple-report)",
+ "drawn_text_differences": [
+  "Footer reads 'Github-radar · R16 · NN/21' instead of the Multiple-report label.",
+  "Progress dots of the gen.py footer are not drawn."
+ ],
+ "export_caveats": [
+  "Moda's export stamps a small moda.app badge on every page.",
+  "Fonts are referenced by name, not embedded.",
+  "Moda has no Arial: the canvas is drawn in Inter; the exported PPTX was post-processed with python-pptx to Arial and given the speaker notes of slides.json."
+ ],
+ "verification": {
+  "gate": "check_lesson.py R16 OK (warnings only)",
+  "canvas_pages_screenshotted": "0 of 21; all 21 pages checked in a LibreOffice render of the exported PPTX",
+  "pptx_pages": 21
+ },
+ "artifacts": {
+  "career-ops.pptx": "de6178630e8521bf21211f4303ac26416eb9c713f66d2e93fc8ddb84b88479cc"
+ },
+ "status": "done"
+}

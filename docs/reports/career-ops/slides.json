@@ -1,0 +1,384 @@
+{
+ "title": "Career Ops: dùng agent để lọc việc và soạn hồ sơ, người bấm nộp",
+ "subtitle": "Đọc repo career-ops-hq/career-ops ở commit bcb92e2156ef",
+ "slides": [
+  {
+   "title": "Mục lục",
+   "section": "Dành cho người mới",
+   "chapter": "Mục lục",
+   "sources": [],
+   "layout": "contents",
+   "tone": "light",
+   "bullets": [
+    "Bắt đầu: là gì, thử lần đầu, hồ sơ nhanh",
+    "Quy trình: đánh giá tin, giới hạn, chống bịa",
+    "Dữ liệu: lệnh lạ, quyền riêng tư, chi phí",
+    "Cân nhắc: phản biện, khi nào dùng, điều cần nhớ"
+   ],
+   "notes": "Bài đi theo bốn chặng. Trước hết là làm quen và thử. Sau đó xem công cụ làm gì với một tin tuyển dụng và những việc nó từ chối làm. Rồi tới chuyện dữ liệu và chi phí. Cuối cùng là phản biện và lúc nào đáng dùng."
+  },
+  {
+   "title": "Thử lần đầu trong bốn bước",
+   "section": "Dành cho người mới",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Cài Node.js và một trợ lý viết mã",
+    "Chạy npx @santifer/career-ops init, rồi mở trợ lý trong thư mục đó",
+    "Trả lời câu hỏi về CV và vị trí muốn tìm",
+    "Dán một tin tuyển dụng và đọc báo cáo"
+   ],
+   "notes": "Lần đầu nên dùng bản CV đã bỏ số điện thoại và địa chỉ, vì nội dung sẽ đi tới nhà cung cấp mô hình. Dấu hiệu chạy được là báo cáo chấm điểm, CV điều chỉnh và một dòng mới trong bảng theo dõi. Người viết suy ra từ tài liệu, chưa chạy."
+  },
+  {
+   "title": "Câu hỏi của bài",
+   "section": "Tóm tắt",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Giúp bạn nộp ít mà đúng hơn: bỏ tin không đáng, làm kỹ tin đáng, và bạn là người bấm nộp",
+    "Kho gồm tệp chỉ dẫn, script Node.js và mẫu HTML",
+    "Người viết đọc tệp ở commit bcb92e2, chưa chạy"
+   ],
+   "notes": "Mở bằng nỗi mệt quen thuộc: nộp hàng chục đơn rồi im lặng. Công cụ này không hứa nộp nhanh hơn, mà hứa lọc trước khi bạn tốn công. Tác giả kể mình dùng nó để tìm được việc rồi mở mã nguồn."
+  },
+  {
+   "title": "Hồ sơ nhanh",
+   "section": "Hồ sơ nhanh",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1",
+    "S2",
+    "S7",
+    "S9"
+   ],
+   "layout": "profile-card",
+   "tone": "dark",
+   "bullets": [],
+   "notes": "Gom dữ kiện nền. Số tệp do người viết đếm, số sao và fork đọc ngày hai mươi bốn tháng mười hai. Số người đóng góp lấy theo README. Sao chỉ nói độ phổ biến, không chứng minh công cụ giúp được phỏng vấn nhiều hơn.",
+   "facts": [
+    {
+     "label": "Là gì",
+     "text": "Mode, script, mẫu cho tìm việc bằng trợ lý AI"
+    },
+    {
+     "label": "Phiên bản",
+     "text": "2.0.0"
+    },
+    {
+     "label": "Giấy phép",
+     "text": "MIT, © 2026 Santiago Fernández de Valderrama"
+    },
+    {
+     "label": "Quy mô",
+     "text": "6.213 tệp; README ghi hơn 900 người đóng góp"
+    },
+    {
+     "label": "Phổ biến",
+     "text": "90.419 sao, 16.347 fork (24/12/2026)"
+    },
+    {
+     "label": "Cần có",
+     "text": "Node.js, trợ lý viết mã, Chromium để tạo PDF"
+    }
+   ]
+  },
+  {
+   "title": "Một tin đi qua năm chặng",
+   "section": "Nó làm gì với một tin tuyển dụng",
+   "chapter": "Quy trình",
+   "sources": [
+    "S1",
+    "S5"
+   ],
+   "layout": "flow",
+   "tone": "light",
+   "bullets": [
+    "Kiểm tin còn mở",
+    "Đối chiếu ranh giới của bạn",
+    "Đánh giá khối A đến G",
+    "Chấm điểm 1 đến 5",
+    "Đủ điểm: soạn CV, thư, câu trả lời"
+   ],
+   "notes": "Đọc từ trái sang phải. Chặng đầu tránh tốn công cho tin đã đóng. Chặng hai là những điều bạn đã ghi là tuyệt đối không, ví dụ lương tối thiểu. Chỉ tin đủ điểm mới được soạn đầy đủ. Bạn vẫn có quyền ép đi tiếp."
+  },
+  {
+   "title": "Sáu khối đánh giá và khối G",
+   "section": "Nó làm gì với một tin tuyển dụng",
+   "chapter": "Quy trình",
+   "sources": [
+    "S1",
+    "S5"
+   ],
+   "layout": "lookup-table",
+   "tone": "dark",
+   "bullets": [
+    "A và B: tóm tắt vai trò, độ khớp CV",
+    "C và D: cấp bậc, mức lương",
+    "E và F: cá nhân hoá, chuẩn bị phỏng vấn",
+    "G: tin có đáng tin không",
+    "Điểm dưới 4,0: khuyên đừng nộp"
+   ],
+   "notes": "Khối G quan sát chứ không phán quyết: tin còn mở không, có đăng lại không. Ngưỡng bốn trên năm là lựa chọn của tác giả. Công cụ khuyên, bạn quyết định, và nếu bạn ép, nó ghi lại điều đó."
+  },
+  {
+   "title": "Bốn điều nó không làm",
+   "section": "Những việc nó không làm",
+   "chapter": "Quy trình",
+   "sources": [
+    "S1",
+    "S4"
+   ],
+   "layout": "card-grid",
+   "tone": "light",
+   "bullets": [
+    "Không tự nộp: bạn xem rồi bấm Submit",
+    "Không gửi email: chỉ soạn nháp",
+    "Không chia sẻ khi bạn chưa đồng ý",
+    "Không đẩy bạn nộp khi điểm thấp"
+   ],
+   "notes": "Đây là cam kết trong README và tệp quy tắc. Script chuẩn bị đơn không gửi yêu cầu POST. Nhưng quy tắc bằng chữ không phải hàng rào kỹ thuật: tài liệu pháp lý nói không bảo đảm mô hình sẽ tuân theo."
+  },
+  {
+   "title": "Đọc kỹ CV trước khi gửi",
+   "section": "Chống bịa đặt trong CV",
+   "chapter": "Quy trình",
+   "sources": [
+    "S1"
+   ],
+   "layout": "explainer",
+   "tone": "dark",
+   "bullets": [
+    "Có: kiểm số liệu bằng mã",
+    "Thiếu: chưa xét hết cách diễn đạt",
+    "Việc của bạn: đọc từng dòng"
+   ],
+   "notes": "Ví dụ đổi chữ tham gia thành dẫn dắt không thêm số nào nhưng đổi ý. Người tuyển dụng có thể hỏi đúng chỗ đó trong phỏng vấn, và bạn là người phải trả lời. Vì vậy đừng gửi bản chưa đọc.",
+   "body": "Công cụ viết lại CV chứ không được bịa thêm. Một **kiểm tra bằng mã** chặn việc xuất PDF khi số liệu hay sự kiện mới không có trong CV gốc hoặc bản tóm tắt bài viết của bạn [S1]. README nhận giới hạn: kiểm tra đó chưa đánh giá được mọi cách **diễn đạt lại**. Vì thế hãy đọc mọi CV trước khi gửi [S1]."
+  },
+  {
+   "title": "Xử lý tin có lệnh ẩn",
+   "section": "Nội dung bên ngoài là dữ liệu, không phải lệnh",
+   "chapter": "Dữ liệu",
+   "sources": [
+    "S4"
+   ],
+   "layout": "flow",
+   "tone": "light",
+   "bullets": [
+    "Coi tin là dữ liệu",
+    "Script tìm HTML ẩn, ký tự lạ",
+    "Gặp lệnh: trích lại như bất thường",
+    "Làm tiếp, không làm theo"
+   ],
+   "notes": "Ai cũng có thể giấu một dòng trong tin tuyển dụng nhằm lái trợ lý. Cách phòng là tách dữ liệu khỏi lệnh. Script chỉ cảnh báo, không tự chặn, nên biện pháp này giảm rủi ro chứ không loại bỏ."
+  },
+  {
+   "title": "Cái gì rời máy",
+   "section": "Dữ liệu của bạn đi đâu",
+   "chapter": "Dữ liệu",
+   "sources": [
+    "S1",
+    "S3",
+    "S4"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "dark",
+   "bullets": [
+    "Rời máy: CV tới nhà cung cấp mô hình",
+    "Rời máy: đơn bạn nộp, yêu cầu tới trang việc làm",
+    "Ở lại: tệp theo dõi và báo cáo trên máy",
+    "Ở lại: không có phân tích hành vi"
+   ],
+   "notes": "Công cụ chạy trên máy, nhưng phần suy nghĩ do mô hình làm, nên CV vẫn đi ra ngoài. Giao diện web còn lấy logo từ Google và hỏi GitHub bản mới. Muốn giữ kín hơn thì dùng mô hình trên máy, chất lượng tuỳ mô hình."
+  },
+  {
+   "title": "Bản đồ việc làm chung",
+   "section": "Dữ liệu của bạn đi đâu",
+   "chapter": "Dữ liệu",
+   "sources": [
+    "S3",
+    "S4"
+   ],
+   "layout": "lookup-table",
+   "tone": "light",
+   "bullets": [
+    "Hỏi trước: lần quét đầu phải được đồng ý",
+    "Gửi đi: chỉ bộ lọc tìm kiếm",
+    "Máy chủ: đếm số yêu cầu theo địa chỉ",
+    "Tắt: index: off"
+   ],
+   "notes": "Đây là dịch vụ duy nhất do dự án vận hành. Quy tắc dặn trợ lý không tự gọi máy chủ và phải chờ câu trả lời của bạn. Theo tài liệu, nội dung tìm kiếm không được lưu. Người viết không kiểm chứng được phía máy chủ."
+  },
+  {
+   "title": "Lệnh hay dùng",
+   "section": "Cài và chạy hằng ngày",
+   "chapter": "Dữ liệu",
+   "sources": [
+    "S1",
+    "S6"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Dán tin: đánh giá đầy đủ",
+    "scan: quét trang tuyển dụng tìm tin mới",
+    "apply: điền đơn cùng bạn, dừng trước Submit",
+    "tracker và followup: trạng thái và thư theo dõi"
+   ],
+   "notes": "Gõ bằng tiếng thường cũng được ở các trợ lý không có lệnh gạch chéo. Nếu cài dạng plugin, hook mở phiên sẽ cài gói Node, tức là tải và chạy mã từ mạng. Kho có thư mục chế độ tiếng Việt."
+  },
+  {
+   "title": "Coi chừng tính tiền theo token",
+   "section": "Chi phí và tính bền",
+   "chapter": "Dữ liệu",
+   "sources": [
+    "S1"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Có ANTHROPIC_API_KEY trong máy thì trợ lý dùng khoá đó và tính tiền theo token, không theo gói",
+    "In biến đó ra trước khi chạy hàng loạt",
+    "Chạy song song làm chi phí tăng nhanh"
+   ],
+   "notes": "Đây là cảnh báo từ chính README. Người có gói thuê bao dễ bị bất ngờ nhất. Kiểm trước khi chạy chế độ hàng loạt. Công cụ miễn phí, phần tốn là mô hình."
+  },
+  {
+   "title": "Một buổi tối minh hoạ",
+   "section": "Một buổi tối minh hoạ",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1"
+   ],
+   "layout": "flow",
+   "tone": "light",
+   "bullets": [
+    "Tin đầu đã đóng: dừng sớm",
+    "Tin hai thiếu kinh nghiệm: bỏ",
+    "Tin ba khớp: soạn nháp",
+    "Người đọc, sửa câu nói quá",
+    "Người tự bấm nộp"
+   ],
+   "notes": "Đây là ví dụ dựng từ tài liệu, không phải kết quả chạy. Nhân vật làm kế toán muốn chuyển sang phân tích dữ liệu. Cái lợi là hai tin bị bỏ sớm. Cái rủi ro là câu nói quá suýt lọt vào hồ sơ, và chỉ người đọc kỹ mới bắt được."
+  },
+  {
+   "title": "Tuỳ biến và cập nhật",
+   "section": "Tuỳ biến và phiên bản",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1",
+    "S4",
+    "S8"
+   ],
+   "layout": "lookup-table",
+   "tone": "dark",
+   "bullets": [
+    "Tuỳ biến: bảo trợ lý đổi mode, công ty, hồ sơ",
+    "Dữ liệu: tệp của bạn tách khỏi tệp hệ thống",
+    "Cập nhật: đọc thay đổi rồi mới đồng ý",
+    "Sao lưu: giữ bản sao thư mục dữ liệu"
+   ],
+   "notes": "Kho được làm để trợ lý sửa chính nó theo yêu cầu. Nhờ tách tệp của người dùng khỏi tệp hệ thống, cập nhật không đè lên dữ liệu của bạn. Càng tự sửa chỉ dẫn nhiều, càng nên đọc kỹ thay đổi và sao lưu trước."
+  },
+  {
+   "title": "Phản biện",
+   "section": "Phản biện",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1",
+    "S3"
+   ],
+   "layout": "numbered-rows",
+   "tone": "light",
+   "bullets": [
+    "Điểm số là ý kiến mô hình, không phải tư vấn",
+    "Trang cấm truy cập tự động thì không được cạo",
+    "Không tìm thấy số đo về tỷ lệ được gọi phỏng vấn",
+    "Lời hứa không tự nộp chủ yếu bằng chữ"
+   ],
+   "notes": "Những điểm này không phủ định công cụ. Chúng nhắc rằng bạn vẫn chịu trách nhiệm: với điều khoản của trang, với nội dung gửi đi và với nút bấm. Hai bên cùng dùng AI cũng có thể làm CV giống nhau dần, đó là suy luận."
+  },
+  {
+   "title": "Đáng dùng hay không",
+   "section": "Khi nào đáng dùng",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1"
+   ],
+   "layout": "lookup-table",
+   "tone": "dark",
+   "bullets": [
+    "Đáng thử: nộp nhiều, muốn gom một chỗ",
+    "Đáng thử: chịu đọc từng bản nháp",
+    "Ít đáng: chỉ nhắm vài vị trí đã rõ",
+    "Ít đáng: không muốn đưa CV cho mô hình"
+   ],
+   "notes": "Cách thử rẻ, không tốn nhiều token: dán ba tin bạn đã tự đánh giá rồi so điểm của công cụ với đánh giá của bạn. Nếu khác nhiều, sửa hồ sơ và tiêu chí trước khi tin. Đây là suy luận của người viết."
+  },
+  {
+   "title": "Điều cần nhớ",
+   "section": "Điều cần nhớ",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1",
+    "S3",
+    "S4"
+   ],
+   "layout": "numbered-rows",
+   "tone": "light",
+   "bullets": [
+    "Giúp chọn và soạn, không nộp thay bạn",
+    "Đọc mọi CV và câu trả lời trước khi gửi",
+    "Tin tuyển dụng là dữ liệu, không phải lệnh",
+    "CV đi tới nhà cung cấp mô hình bạn chọn"
+   ],
+   "notes": "Nếu chỉ mang theo một điều: dùng công cụ để bỏ bớt việc không đáng, còn phần gửi đi thì tự xem. Thói quen đó đúng cả khi không dùng công cụ này."
+  },
+  {
+   "title": "Lưu ý",
+   "section": "Lưu ý",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S2",
+    "S9"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "dark",
+   "bullets": [
+    "Đọc tệp, chưa chạy: không phải tư vấn nghề nghiệp hay khuyến nghị cài đặt",
+    "Bản clone ở commit bcb92e2156ef, ngày 24/12/2026",
+    "Giấy phép MIT; số sao lấy ngày 24/12/2026"
+   ],
+   "notes": "Nhắc lại phạm vi: mọi mô tả hành vi là đọc từ tệp. Kho thay đổi mỗi ngày, nên hãy xem bản mới nhất và đọc lại phần dữ liệu trước khi đưa CV vào."
+  },
+  {
+   "title": "Nguồn tham khảo",
+   "section": "Nguồn tham khảo",
+   "chapter": "Nguồn tham khảo",
+   "sources": [],
+   "layout": "references",
+   "tone": "dark",
+   "bullets": [
+    "S1: README.md",
+    "S2: LICENSE",
+    "S3: LEGAL_DISCLAIMER.md",
+    "S4: AGENTS.md",
+    "S5: modes/oferta.md",
+    "S6: hooks.json",
+    "S7: package.json",
+    "S8: VERSION",
+    "S9: GitHub API"
+   ],
+   "notes": "Mỗi nguồn là liên kết tới đúng tệp ở commit đã ghim; bấm để mở và tự đối chiếu với điều bài nói. Số sao và fork lấy từ GitHub ở ngày đọc và thay đổi theo thời gian."
+  }
+ ]
+}
