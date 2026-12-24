@@ -1,0 +1,142 @@
+{
+ "snapshot_date": "2026-12-24",
+ "repo": "https://github.com/DietrichGebert/ponytail",
+ "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+ "branch": "main",
+ "commit_date": "2026-12-14",
+ "sources": [
+  {
+   "id": "S1",
+   "name": "DietrichGebert/ponytail — README.md",
+   "url": "https://github.com/DietrichGebert/ponytail/blob/HEAD/README.md",
+   "pinned_url": "https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/README.md",
+   "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67"
+  },
+  {
+   "id": "S2",
+   "name": "DietrichGebert/ponytail — skills/ponytail/SKILL.md",
+   "url": "https://github.com/DietrichGebert/ponytail/blob/HEAD/skills/ponytail/SKILL.md",
+   "pinned_url": "https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/skills/ponytail/SKILL.md",
+   "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67"
+  },
+  {
+   "id": "S3",
+   "name": "DietrichGebert/ponytail — AGENTS.md",
+   "url": "https://github.com/DietrichGebert/ponytail/blob/HEAD/AGENTS.md",
+   "pinned_url": "https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/AGENTS.md",
+   "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67"
+  },
+  {
+   "id": "S4",
+   "name": "DietrichGebert/ponytail — benchmarks/results/2026-10-07-agentic.md",
+   "url": "https://github.com/DietrichGebert/ponytail/blob/HEAD/benchmarks/results/2026-10-07-agentic.md",
+   "pinned_url": "https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/benchmarks/results/2026-10-07-agentic.md",
+   "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67"
+  },
+  {
+   "id": "S5",
+   "name": "DietrichGebert/ponytail — hooks/claude-codex-hooks.json",
+   "url": "https://github.com/DietrichGebert/ponytail/blob/HEAD/hooks/claude-codex-hooks.json",
+   "pinned_url": "https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/hooks/claude-codex-hooks.json",
+   "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67"
+  },
+  {
+   "id": "S6",
+   "name": "DietrichGebert/ponytail — hooks/ponytail-activate.js",
+   "url": "https://github.com/DietrichGebert/ponytail/blob/HEAD/hooks/ponytail-activate.js",
+   "pinned_url": "https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/hooks/ponytail-activate.js",
+   "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67"
+  },
+  {
+   "id": "S7",
+   "name": "DietrichGebert/ponytail — hooks/ponytail-map.js",
+   "url": "https://github.com/DietrichGebert/ponytail/blob/HEAD/hooks/ponytail-map.js",
+   "pinned_url": "https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/hooks/ponytail-map.js",
+   "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67"
+  },
+  {
+   "id": "S8",
+   "name": "DietrichGebert/ponytail — hooks/ponytail-subagent.js",
+   "url": "https://github.com/DietrichGebert/ponytail/blob/HEAD/hooks/ponytail-subagent.js",
+   "pinned_url": "https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/hooks/ponytail-subagent.js",
+   "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67"
+  },
+  {
+   "id": "S9",
+   "name": "DietrichGebert/ponytail — .claude-plugin/plugin.json",
+   "url": "https://github.com/DietrichGebert/ponytail/blob/HEAD/.claude-plugin/plugin.json",
+   "pinned_url": "https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/.claude-plugin/plugin.json",
+   "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67"
+  },
+  {
+   "id": "S10",
+   "name": "DietrichGebert/ponytail — skills/ponytail-review/SKILL.md",
+   "url": "https://github.com/DietrichGebert/ponytail/blob/HEAD/skills/ponytail-review/SKILL.md",
+   "pinned_url": "https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/skills/ponytail-review/SKILL.md",
+   "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67"
+  },
+  {
+   "id": "S11",
+   "name": "DietrichGebert/ponytail — skills/ponytail-task-to-pr/SKILL.md",
+   "url": "https://github.com/DietrichGebert/ponytail/blob/HEAD/skills/ponytail-task-to-pr/SKILL.md",
+   "pinned_url": "https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/skills/ponytail-task-to-pr/SKILL.md",
+   "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67"
+  },
+  {
+   "id": "S12",
+   "name": "DietrichGebert/ponytail — skills/ponytail-debt/SKILL.md",
+   "url": "https://github.com/DietrichGebert/ponytail/blob/HEAD/skills/ponytail-debt/SKILL.md",
+   "pinned_url": "https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/skills/ponytail-debt/SKILL.md",
+   "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67"
+  },
+  {
+   "id": "S13",
+   "name": "DietrichGebert/ponytail — skills/ponytail-gain/SKILL.md",
+   "url": "https://github.com/DietrichGebert/ponytail/blob/HEAD/skills/ponytail-gain/SKILL.md",
+   "pinned_url": "https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/skills/ponytail-gain/SKILL.md",
+   "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67"
+  },
+  {
+   "id": "S14",
+   "name": "DietrichGebert/ponytail — INSTALL.md",
+   "url": "https://github.com/DietrichGebert/ponytail/blob/HEAD/INSTALL.md",
+   "pinned_url": "https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/INSTALL.md",
+   "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67"
+  },
+  {
+   "id": "S15",
+   "name": "DietrichGebert/ponytail — scripts/uninstall.js",
+   "url": "https://github.com/DietrichGebert/ponytail/blob/HEAD/scripts/uninstall.js",
+   "pinned_url": "https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/scripts/uninstall.js",
+   "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67"
+  },
+  {
+   "id": "S16",
+   "name": "DietrichGebert/ponytail — skills/ponytail-audit/SKILL.md",
+   "url": "https://github.com/DietrichGebert/ponytail/blob/HEAD/skills/ponytail-audit/SKILL.md",
+   "pinned_url": "https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/skills/ponytail-audit/SKILL.md",
+   "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67"
+  },
+  {
+   "id": "S17",
+   "name": "DietrichGebert/ponytail — hooks/claude-band.json",
+   "url": "https://github.com/DietrichGebert/ponytail/blob/HEAD/hooks/claude-band.json",
+   "pinned_url": "https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/hooks/claude-band.json",
+   "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67"
+  },
+  {
+   "id": "S18",
+   "name": "DietrichGebert/ponytail — LICENSE",
+   "url": "https://github.com/DietrichGebert/ponytail/blob/HEAD/LICENSE",
+   "pinned_url": "https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/LICENSE",
+   "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67"
+  },
+  {
+   "id": "S19",
+   "name": "DietrichGebert/ponytail — GitHub API (219.107 sao, 12.969 fork ngày 24/12/2026)",
+   "url": "https://github.com/DietrichGebert/ponytail",
+   "pinned_url": "https://github.com/DietrichGebert/ponytail",
+   "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67"
+  }
+ ]
+}

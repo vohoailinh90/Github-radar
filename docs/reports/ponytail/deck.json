@@ -1,0 +1,30 @@
+{
+ "canvas": "https://moda.app/canvas/5209fea0-3410-41a4-93f7-031b65638db2?source=agent",
+ "pages": 24,
+ "built": "2026-12-24",
+ "brand_kit": null,
+ "slides_json_sha256": "e9f6960dfeadd7a33bb277f38a44f12147ce38d4b870e2705c08d4a8e1aefbed",
+ "source": {
+  "repo": "https://github.com/DietrichGebert/ponytail",
+  "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67"
+ },
+ "design": "Github-radar R14 / 1920x1080 / Arial + Bricolage Grotesque / cream, ink, blue, amber, teal, red (deck-style of Multiple-report)",
+ "drawn_text_differences": [
+  "Footer reads 'Github-radar · R14 · NN/24' instead of the Multiple-report label.",
+  "Progress dots of the gen.py footer are not drawn."
+ ],
+ "export_caveats": [
+  "Moda's export stamps a small moda.app badge on every page.",
+  "Fonts are referenced by name, not embedded.",
+  "Moda has no Arial: the canvas is drawn in Inter; the exported PPTX was post-processed with python-pptx to Arial and given the speaker notes of slides.json."
+ ],
+ "verification": {
+  "gate": "check_lesson.py R14 OK (warnings only: sections without an explainer or profile-card)",
+  "canvas_pages_screenshotted": "24 of 24",
+  "pptx_pages": 24
+ },
+ "artifacts": {
+  "ponytail.pptx": "12be4e77e93e0d847df159dd6adbbd0674c07803fa0cae168e7441c4a8cd80a6"
+ },
+ "status": "done"
+}

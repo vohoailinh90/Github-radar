@@ -1,0 +1,452 @@
+{
+ "title": "Ponytail: dạy agent viết ít mã hơn mà vẫn làm trọn việc",
+ "subtitle": "Đọc repo DietrichGebert/ponytail ở commit c018488",
+ "slides": [
+  {
+   "title": "Mục lục",
+   "section": "Dành cho người mới",
+   "chapter": "Mục lục",
+   "sources": [],
+   "layout": "contents",
+   "tone": "light",
+   "bullets": [
+    "Bắt đầu: là gì, thử lần đầu, hồ sơ nhanh",
+    "Cái thang: các nấc, thứ không được cắt, ba mức",
+    "Cách vận hành: cài đặt, hook, lệnh và task đến PR",
+    "Cân nhắc: số đo, an toàn, phản biện, điều cần nhớ"
+   ],
+   "notes": "Bài đi theo bốn chặng. Đầu tiên là làm quen và thử. Sau đó là ý chính: cái thang quyết định viết bao nhiêu mã. Tiếp theo là cách nó được nạp vào công cụ và những lệnh đi kèm. Cuối cùng là số đo, chỗ cần cẩn thận và phần phản biện, để người nghe tự cân nhắc trước khi cài."
+  },
+  {
+   "title": "Thử lần đầu trong ba bước",
+   "section": "Dành cho người mới",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1",
+    "S5"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Mở Claude Code trong thư mục thử, máy có sẵn node",
+    "Gõ /plugin marketplace add DietrichGebert/ponytail, rồi gửi riêng /plugin install ponytail@ponytail",
+    "Mở phiên mới, giao việc nhỏ; câu trả lời nên kết bằng điều đã bỏ qua và rủi ro"
+   ],
+   "notes": "Hai lệnh phải gửi thành hai tin riêng, theo đúng README. Cần node vì các hook là mã JavaScript. Nên thử trong một dự án không quan trọng. Dấu hiệu chạy được là dòng báo mức lúc mở phiên và phần kết của câu trả lời nêu điều đã bỏ hoặc chưa kiểm. Người viết suy ra từ tệp, chưa chạy."
+  },
+  {
+   "title": "Câu hỏi của bài",
+   "section": "Tóm tắt",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Ponytail bảo agent viết thay đổi nhỏ nhất mà vẫn làm trọn việc, không cắt kiểm tra dữ liệu, xử lý lỗi và bảo mật",
+    "Một prompt chính khoảng 590 từ, phần còn lại để nạp vào nhiều công cụ",
+    "Người viết đọc tệp ở commit c018488, chưa chạy"
+   ],
+   "notes": "Mở bài bằng câu hỏi: làm sao để trợ lý bớt viết mã thừa mà không cắt nhầm phần quan trọng. Ponytail không phải một ứng dụng. Cốt lõi là một đoạn chỉ dẫn ngắn mà công cụ viết mã đọc mỗi phiên. Phần lớn tệp trong repo chỉ để đưa đoạn đó vào đúng chỗ của từng công cụ."
+  },
+  {
+   "title": "Hồ sơ nhanh của Ponytail",
+   "section": "Hồ sơ nhanh",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1",
+    "S2",
+    "S5",
+    "S9",
+    "S18",
+    "S19"
+   ],
+   "layout": "profile-card",
+   "tone": "dark",
+   "bullets": [],
+   "notes": "Gom dữ kiện nền trước. Ba nhãn trong bài: nguồn repo là đọc từ tệp, người viết đếm là số tính bằng lệnh, suy luận là nhận định của người viết. Số sao lấy từ GitHub ngày hai mươi bốn tháng mười hai và đổi mỗi ngày, chỉ cho biết độ phổ biến chứ không nói gì về chất lượng.",
+   "facts": [
+    {
+     "label": "Là gì",
+     "text": "Một prompt, 7 lệnh phụ, các hook nạp tự động"
+    },
+    {
+     "label": "Phiên bản",
+     "text": "5.4.0; giấy phép MIT"
+    },
+    {
+     "label": "Tác giả",
+     "text": "Dietrich Gebert"
+    },
+    {
+     "label": "Quy mô",
+     "text": "234 tệp; prompt chính khoảng 590 từ"
+    },
+    {
+     "label": "Cần có",
+     "text": "node trên PATH cho các hook"
+    },
+    {
+     "label": "Phổ biến",
+     "text": "219.107 sao GitHub (24/12/2026)"
+    }
+   ]
+  },
+  {
+   "title": "Năm chặng của cái thang",
+   "section": "Cái thang trước khi viết mã",
+   "chapter": "Cái thang",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "layout": "flow",
+   "tone": "light",
+   "bullets": [
+    "Có cần không? Bỏ thứ không ai hỏi",
+    "Đã có chưa? Dùng lại mã sẵn có",
+    "Nền tảng hay thư viện đã cài làm được?",
+    "Một dòng đọc được là đủ?",
+    "Còn lại: viết mức tối thiểu chạy được"
+   ],
+   "notes": "Đọc từ trái sang phải và dừng ở nấc đầu tiên giải quyết trọn việc. README vẽ bảy nấc, tệp chỉ dẫn gộp lại còn sáu; trang này gộp thư viện chuẩn, nền tảng và thư viện đã cài vào một chặng cho dễ nhớ. Điểm quan trọng là thang chạy sau khi đã đọc và hiểu mã, không thay cho việc đọc."
+  },
+  {
+   "title": "Mỗi nấc, một câu hỏi",
+   "section": "Cái thang trước khi viết mã",
+   "chapter": "Cái thang",
+   "sources": [
+    "S2"
+   ],
+   "layout": "lookup-table",
+   "tone": "dark",
+   "bullets": [
+    "Có cần: Yêu cầu mơ hồ thì làm bản nhỏ nhất đáp ứng việc chính",
+    "Trong mã: Dùng đúng cách mã xung quanh đang dùng",
+    "Nền tảng: Nhưng thành phần riêng của dự án thắng widget gốc",
+    "Thư viện: Không thêm thư viện mới chỉ để thay vài dòng",
+    "Một dòng: Dòng khó hiểu không được tính là ngắn"
+   ],
+   "notes": "Mỗi nấc có một điều kiện đi kèm để tránh làm ẩu. Đặc biệt nấc nền tảng: ô chọn ngày của trình duyệt là lựa chọn tốt, trừ khi dự án đã có thành phần riêng, lúc đó phải theo dự án. Nấc một dòng cũng không cho phép viết câu đố."
+  },
+  {
+   "title": "Ví dụ ô chọn ngày",
+   "section": "Cái thang trước khi viết mã",
+   "chapter": "Cái thang",
+   "sources": [
+    "S1"
+   ],
+   "layout": "explainer",
+   "tone": "light",
+   "bullets": [
+    "Không chỉ dẫn: 335 dòng dựng lịch",
+    "Ponytail 5: 10 dòng ghép đồ sẵn có",
+    "Đừng hiểu nhầm: ví dụ đẹp, không phải mức trung bình"
+   ],
+   "notes": "Đây là ví dụ đẹp nhất mà dự án chọn để quảng bá, nên đừng coi là mức trung bình. Trung bình trên 39 việc, số dòng giảm khoảng một nửa, không phải ba mươi lần. Ý đáng học là thói quen nhìn xem đã có gì trước khi viết mới.",
+   "body": "Trong ví dụ của README, yêu cầu là thêm ô chọn ngày vào giao diện. Không có chỉ dẫn, trợ lý viết **335 dòng**, tự dựng cả lịch [S1]. Với Ponytail 5, trợ lý nhìn trước: dự án đã có thành phần **Input**, trình duyệt nào cũng có **ô chọn ngày**. Ghép hai thứ lại còn 10 dòng [S1]. Đây là ví dụ do dự án chọn, không phải mức trung bình."
+  },
+  {
+   "title": "Những thứ không được cắt",
+   "section": "Không bao giờ cắt, và ba mức độ",
+   "chapter": "Cái thang",
+   "sources": [
+    "S2"
+   ],
+   "layout": "card-grid",
+   "tone": "dark",
+   "bullets": [
+    "Kiểm dữ liệu từ ngoài vào: tại ranh giới tin cậy",
+    "Xử lý lỗi: tránh mất dữ liệu",
+    "Bảo mật và khả năng tiếp cận: không bao giờ bỏ",
+    "Mọi thứ người dùng đã yêu cầu: làm đủ"
+   ],
+   "notes": "Lười không phải cẩu thả. Bốn nhóm này nằm ngoài cái thang: dù đang cố viết ngắn, trợ lý vẫn phải giữ. Ngoài ra còn phần hiệu chỉnh mà phần cứng thật cần. Đây là quy tắc bằng chữ, nên vẫn phải đọc diff để kiểm."
+  },
+  {
+   "title": "Test nhỏ và ghi nợ đường tắt",
+   "section": "Không bao giờ cắt, và ba mức độ",
+   "chapter": "Cái thang",
+   "sources": [
+    "S2",
+    "S12"
+   ],
+   "layout": "numbered-rows",
+   "tone": "light",
+   "bullets": [
+    "Logic có rẽ nhánh, vòng lặp, tiền hay bảo mật: để lại một test nhỏ",
+    "Đường tắt có giới hạn: ghi chú shortcut kèm lúc cần nâng cấp",
+    "/ponytail-debt gom các ghi chú thành danh sách để khỏi quên"
+   ],
+   "notes": "Ngắn mà không kiểm thì chưa xong. Một bài test nhỏ hoặc câu tự kiểm là đủ cho logic không tầm thường. Khi chấp nhận một giới hạn, ghi ngay tại mã rằng giới hạn là gì và khi nào phải sửa. Lệnh ghi nợ giúp các lời hứa sửa sau không bị quên."
+  },
+  {
+   "title": "Ba mức độ",
+   "section": "Không bao giờ cắt, và ba mức độ",
+   "chapter": "Cái thang",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "layout": "layers",
+   "tone": "dark",
+   "bullets": [
+    "lite: làm đúng việc, nêu một dòng cách nhỏ hơn",
+    "full: mặc định, áp toàn bộ quy tắc",
+    "ultra: chất vấn cả yêu cầu, đẩy lại phần thừa",
+    "off: tắt hẳn"
+   ],
+   "notes": "Chọn mức theo độ tự tin vào yêu cầu. Lite để người dùng tự quyết. Full là mặc định. Ultra dành cho lúc nghi ngờ chính yêu cầu, và có thể gây khó chịu nếu yêu cầu đã rõ. Đổi mức bằng lệnh và nó giữ đến hết phiên."
+  },
+  {
+   "title": "Cài trên Claude Code và Codex",
+   "section": "Cài đặt và những gì chạy ngầm",
+   "chapter": "Cách vận hành",
+   "sources": [
+    "S1",
+    "S14"
+   ],
+   "layout": "flow",
+   "tone": "light",
+   "bullets": [
+    "Claude Code: hai lệnh plugin, gửi riêng",
+    "Codex: hai lệnh plugin trong terminal",
+    "Codex: mở /hooks, tin cậy hai hook",
+    "Công cụ khác: chép AGENTS.md vào dự án"
+   ],
+   "notes": "Trên Codex cần thêm bước tin cậy hook trước khi mở luồng mới. Các công cụ chỉ đọc tệp quy tắc vẫn dùng được chỉ dẫn, nhưng không có các lệnh. Bảng chi tiết cho từng công cụ nằm trong tệp hướng dẫn cài đặt của repo."
+  },
+  {
+   "title": "Ba hook chạy lúc nào",
+   "section": "Cài đặt và những gì chạy ngầm",
+   "chapter": "Cách vận hành",
+   "sources": [
+    "S5",
+    "S6",
+    "S7",
+    "S8"
+   ],
+   "layout": "sequence-diagram",
+   "tone": "dark",
+   "bullets": [
+    "Mở hoặc nén phiên: chèn quy tắc và bản đồ mã",
+    "Bạn gửi tin: theo dõi việc đổi mức",
+    "Gọi subagent: chèn cùng quy tắc",
+    "Bản đồ mã: tối đa 3 giây, tắt bằng PONYTAIL_MAP=0",
+    "Lần đầu: có thể nhờ agent đề nghị sửa statusLine"
+   ],
+   "notes": "Đây là phần khác biệt so với chỉ chép một tệp quy tắc: plugin có mã chạy trên máy. Lúc mở phiên nó còn dựng danh sách tên hàm và lớp của dự án để trợ lý khỏi phải tìm. Cũng có một lời nhắc nhờ trợ lý đề nghị sửa tệp cấu hình; đọc kỹ trước khi đồng ý."
+  },
+  {
+   "title": "Các lệnh đáng biết",
+   "section": "Các lệnh, và từ việc đến PR",
+   "chapter": "Cách vận hành",
+   "sources": [
+    "S1",
+    "S10",
+    "S12",
+    "S13",
+    "S16"
+   ],
+   "layout": "card-grid",
+   "tone": "light",
+   "bullets": [
+    "/ponytail-review: soát diff, ưu tiên đúng và an toàn",
+    "/ponytail-audit: soát toàn repo, xếp theo mức nghiêm trọng",
+    "/ponytail-debt: liệt kê các đường tắt đã ghi",
+    "/ponytail-gain: bảng số đo đã công bố"
+   ],
+   "notes": "Lệnh review đọc cả phần mã gọi đến đoạn đã đổi, chứ không chỉ diff. Lệnh gain cố ý không bịa con số tiết kiệm riêng cho repo của bạn, vì không có bản viết dài để so. Các lệnh cần công cụ có hỗ trợ skill."
+  },
+  {
+   "title": "/ponytail-task-to-pr đi thế nào",
+   "section": "Các lệnh, và từ việc đến PR",
+   "chapter": "Cách vận hành",
+   "sources": [
+    "S1",
+    "S11"
+   ],
+   "layout": "timeline",
+   "tone": "dark",
+   "bullets": [
+    "Nhắc lại kế hoạch, chờ bạn đồng ý",
+    "Làm trong worktree và nhánh riêng",
+    "Mở PR, trợ lý mới xem xét",
+    "Sửa và trả lời từng nhận xét, tối đa 10 vòng",
+    "Dừng khi sạch; bạn tự gộp"
+   ],
+   "notes": "Lệnh này đẩy mã và đăng nhận xét lên GitHub nên chỉ chạy khi bạn gọi đúng tên. Mỗi vòng xem xét dùng một trợ lý mới để có mắt nhìn khác. Nó không bao giờ gộp mã. Cần git, kho trên GitHub và công cụ gh đã đăng nhập, và tốn thêm chi phí mô hình."
+  },
+  {
+   "title": "Số đo so với không dùng gì",
+   "section": "Số đo của dự án",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S4"
+   ],
+   "layout": "lookup-table",
+   "tone": "light",
+   "bullets": [
+    "Dòng mã: giảm 53%",
+    "Token đầu ra: giảm 45%",
+    "Chi phí: giảm 26%, từ 0,200 xuống 0,142 USD mỗi phiên",
+    "Thời gian: giảm 41%",
+    "Số lượt: giảm 22%"
+   ],
+   "notes": "Số đo là của chính dự án, ngày bảy tháng mười, trên Claude Code với Opus 5.5, ba mươi chín việc, năm lần mỗi việc. Công cụ chạy lệnh bị tắt để mọi cách như nhau. Hãy xem đây là mức tham khảo, đo lại trên việc của mình trước khi tin."
+  },
+  {
+   "title": "Ít mã hơn, độ đúng ngang nhau",
+   "section": "Số đo của dự án",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S4"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "dark",
+   "bullets": [
+    "Không dùng gì: 86/90 kiểm tra ẩn",
+    "Không dùng gì: test ở 68% việc cần",
+    "Ponytail 5: 87/90 kiểm tra ẩn",
+    "Ponytail 5: test ở 98% việc cần"
+   ],
+   "notes": "Chỉ mười tám việc có kiểm tra ẩn thật sự chạy mã, nên phần này nói về số lượng nhỏ. Sáu việc bảo mật thì cả ba cách đều đạt đủ. Tác giả cũng ghi rằng ít mã hơn không làm đúng hơn, chỉ không làm tệ đi."
+  },
+  {
+   "title": "Trước khi cài trên máy làm việc",
+   "section": "An toàn và quyền riêng tư",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S5",
+    "S6",
+    "S7",
+    "S9"
+   ],
+   "layout": "numbered-rows",
+   "tone": "light",
+   "bullets": [
+    "Hook là mã chạy với quyền của bạn: đọc trước",
+    "Bản đồ tên hàm đi vào ngữ cảnh gửi nhà cung cấp mô hình (suy luận)",
+    "Sổ CSV bật sẵn tại ~/.config/ponytail/band/",
+    "Webhook để trống thì không gửi gì; tên việc mặc định không gửi"
+   ],
+   "notes": "Đây là phần nên đọc trước khi dùng với mã riêng tư. Bảng công việc ghi ra máy bạn theo mặc định. Nếu đặt địa chỉ webhook, mỗi lượt có một dòng dữ liệu rời máy. Không đặt thì không."
+  },
+  {
+   "title": "Gỡ cho sạch",
+   "section": "An toàn và quyền riêng tư",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S14",
+    "S15"
+   ],
+   "layout": "flow",
+   "tone": "dark",
+   "bullets": [
+    "Chạy node scripts/uninstall.js trước",
+    "Sau đó mới /plugin remove ponytail",
+    "Kiểm lại statusLine trong settings.json",
+    "Cursor: chạy lệnh gỡ hook riêng"
+   ],
+   "notes": "Lệnh gỡ của công cụ chỉ xóa tệp plugin. Các dấu vết ghi bên ngoài thư mục plugin vẫn còn, ví dụ tệp cờ, bản sao script và dòng cấu hình. Vì script dọn cũng nằm trong plugin nên phải chạy nó trước."
+  },
+  {
+   "title": "Đọc kỹ con số quảng bá",
+   "section": "Phản biện",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1",
+    "S4"
+   ],
+   "layout": "lookup-table",
+   "tone": "light",
+   "bullets": [
+    "-45% token: Chỉ là token đầu ra, không phải toàn bộ",
+    "Điều kiện đo: Không có shell, một công cụ, tác giả tự đo",
+    "Chất lượng test: Có test thì bắt 69% lỗi cấy, không chỉ dẫn 77%",
+    "Chấm mù: 82 đối 106 so với không dùng gì, không đáng kể"
+   ],
+   "notes": "Bốn điểm này không phủ định kết quả, chỉ cho thấy giới hạn của chúng. Ponytail thắng ở chỗ viết test thường xuyên hơn, không phải từng bài kỹ hơn. Con số review một trăm phần trăm trong README người viết không tìm thấy phép đo trong các tệp kết quả."
+  },
+  {
+   "title": "Điều cần nhớ",
+   "section": "Điều cần nhớ",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1",
+    "S2",
+    "S4",
+    "S15"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Một prompt ngắn được nạp mỗi phiên",
+    "Đọc và hiểu mã trước, rồi mới đi cái thang",
+    "Không cắt kiểm tra dữ liệu, xử lý lỗi, bảo mật, tiếp cận",
+    "Đọc hook trước khi cài, chạy script dọn trước khi gỡ"
+   ],
+   "notes": "Nếu chỉ mang theo một điều: hỏi xem đã có gì trước khi viết mới, và đừng đánh đổi phần an toàn để lấy sự ngắn gọn. Thói quen đó dùng được cả khi không cài Ponytail, chỉ cần viết nó vào tệp hướng dẫn của dự án."
+  },
+  {
+   "title": "Lưu ý",
+   "section": "Lưu ý",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S18",
+    "S19"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Đọc tệp, chưa chạy: bài giúp hiểu repo, không phải khuyến nghị cài đặt",
+    "Bản clone ở commit c018488, nhánh main, ngày 14/12/2026",
+    "Giấy phép MIT; số sao lấy ngày 24/12/2026 và đổi mỗi ngày"
+   ],
+   "notes": "Nhắc lại phạm vi: mọi mô tả hành vi là đọc từ tệp. Repo thay đổi nhanh, nên nếu dùng thật hãy xem bản mới nhất. Số sao chỉ để biết độ phổ biến, không phải bằng chứng chất lượng."
+  },
+  {
+   "title": "Nguồn tham khảo (1/2)",
+   "section": "Nguồn tham khảo",
+   "chapter": "Nguồn tham khảo",
+   "sources": [],
+   "layout": "references",
+   "tone": "dark",
+   "bullets": [
+    "S1: README.md",
+    "S2: skill ponytail",
+    "S3: AGENTS.md",
+    "S4: benchmark 2026-10-07",
+    "S5: hooks Claude/Codex",
+    "S6: hook mở phiên",
+    "S7: bản đồ mã",
+    "S8: hook subagent",
+    "S9: plugin.json",
+    "S10: skill review"
+   ],
+   "notes": "Mỗi nguồn là liên kết tới đúng tệp ở commit đã ghim; bấm để mở và tự đối chiếu với điều bài nói. Riêng số sao và fork lấy từ trang repo trên GitHub ở ngày đọc, con số này thay đổi theo thời gian."
+  },
+  {
+   "title": "Nguồn tham khảo (2/2)",
+   "section": "Nguồn tham khảo",
+   "chapter": "Nguồn tham khảo",
+   "sources": [],
+   "layout": "references",
+   "tone": "dark",
+   "bullets": [
+    "S11: skill task-to-pr",
+    "S12: skill debt",
+    "S13: skill gain",
+    "S14: INSTALL.md",
+    "S15: uninstall.js",
+    "S16: skill audit",
+    "S17: hook dải thông tin",
+    "S18: LICENSE",
+    "S19: GitHub API"
+   ],
+   "notes": "Mỗi nguồn là liên kết tới đúng tệp ở commit đã ghim; bấm để mở và tự đối chiếu với điều bài nói. Riêng số sao và fork lấy từ trang repo trên GitHub ở ngày đọc, con số này thay đổi theo thời gian."
+  }
+ ]
+}
