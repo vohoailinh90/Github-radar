@@ -1,0 +1,30 @@
+{
+ "canvas": "https://moda.app/canvas/4485f818-999a-4cf9-a589-4fb0b9352537?source=agent",
+ "pages": 22,
+ "built": "2026-12-24",
+ "brand_kit": null,
+ "slides_json_sha256": "8aee2f65b99080addf598a49d28fef7f70d5214f147fc79723d95658c048e50d",
+ "source": {
+  "repo": "https://github.com/hugohe3/ppt-master",
+  "commit": "d9bcead838752b231c214eb954a8a62cfcc00876"
+ },
+ "design": "Github-radar R26 / 1920x1080 / Arial + Bricolage Grotesque / cream, ink, blue, amber, teal, red (deck-style of Multiple-report)",
+ "drawn_text_differences": [
+  "Footer reads 'Github-radar · R26 · NN/22' instead of the Multiple-report label.",
+  "Progress dots of the gen.py footer are not drawn."
+ ],
+ "export_caveats": [
+  "Moda's export stamps a small moda.app badge on every page.",
+  "Fonts are referenced by name, not embedded.",
+  "Moda has no Arial: the canvas is drawn in Inter; the exported PPTX was post-processed with python-pptx to Arial and given the speaker notes of slides.json."
+ ],
+ "verification": {
+  "gate": "check_lesson.py R26 OK (warnings only)",
+  "canvas_pages_screenshotted": "none; checked by rendering the exported PPTX with LibreOffice",
+  "pptx_pages": 22
+ },
+ "artifacts": {
+  "ppt-master.pptx": "7590dabb7e932ff6e368d9231bb2dc847ce878c3798b542f36456f1c37596e78"
+ },
+ "status": "done"
+}

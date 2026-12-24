@@ -1,0 +1,58 @@
+{
+ "snapshot_date": "2026-12-24",
+ "repo": "https://github.com/cathrynlavery/diagram-design",
+ "commit": "aadb0331b392a43329d6bae45f5976e22a519a24",
+ "branch": "main",
+ "commit_date": "2026-12-22",
+ "sources": [
+  {
+   "id": "S1",
+   "name": "cathrynlavery/diagram-design — README.md",
+   "url": "https://github.com/cathrynlavery/diagram-design/blob/HEAD/README.md",
+   "pinned_url": "https://github.com/cathrynlavery/diagram-design/blob/aadb0331b392a43329d6bae45f5976e22a519a24/README.md",
+   "commit": "aadb0331b392a43329d6bae45f5976e22a519a24"
+  },
+  {
+   "id": "S2",
+   "name": "cathrynlavery/diagram-design — LICENSE",
+   "url": "https://github.com/cathrynlavery/diagram-design/blob/HEAD/LICENSE",
+   "pinned_url": "https://github.com/cathrynlavery/diagram-design/blob/aadb0331b392a43329d6bae45f5976e22a519a24/LICENSE",
+   "commit": "aadb0331b392a43329d6bae45f5976e22a519a24"
+  },
+  {
+   "id": "S3",
+   "name": "cathrynlavery/diagram-design — PRIVACY.md",
+   "url": "https://github.com/cathrynlavery/diagram-design/blob/HEAD/PRIVACY.md",
+   "pinned_url": "https://github.com/cathrynlavery/diagram-design/blob/aadb0331b392a43329d6bae45f5976e22a519a24/PRIVACY.md",
+   "commit": "aadb0331b392a43329d6bae45f5976e22a519a24"
+  },
+  {
+   "id": "S4",
+   "name": "cathrynlavery/diagram-design — SECURITY.md",
+   "url": "https://github.com/cathrynlavery/diagram-design/blob/HEAD/SECURITY.md",
+   "pinned_url": "https://github.com/cathrynlavery/diagram-design/blob/aadb0331b392a43329d6bae45f5976e22a519a24/SECURITY.md",
+   "commit": "aadb0331b392a43329d6bae45f5976e22a519a24"
+  },
+  {
+   "id": "S5",
+   "name": "cathrynlavery/diagram-design — skills/diagram-design/SKILL.md",
+   "url": "https://github.com/cathrynlavery/diagram-design/blob/HEAD/skills/diagram-design/SKILL.md",
+   "pinned_url": "https://github.com/cathrynlavery/diagram-design/blob/aadb0331b392a43329d6bae45f5976e22a519a24/skills/diagram-design/SKILL.md",
+   "commit": "aadb0331b392a43329d6bae45f5976e22a519a24"
+  },
+  {
+   "id": "S6",
+   "name": "cathrynlavery/diagram-design — CHANGELOG.md",
+   "url": "https://github.com/cathrynlavery/diagram-design/blob/HEAD/CHANGELOG.md",
+   "pinned_url": "https://github.com/cathrynlavery/diagram-design/blob/aadb0331b392a43329d6bae45f5976e22a519a24/CHANGELOG.md",
+   "commit": "aadb0331b392a43329d6bae45f5976e22a519a24"
+  },
+  {
+   "id": "S7",
+   "name": "cathrynlavery/diagram-design — GitHub API (83.880 sao, 5.671 fork, ngày 24/12/2026)",
+   "url": "https://github.com/cathrynlavery/diagram-design",
+   "pinned_url": "https://github.com/cathrynlavery/diagram-design",
+   "commit": "aadb0331b392a43329d6bae45f5976e22a519a24"
+  }
+ ]
+}

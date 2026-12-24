@@ -1,0 +1,396 @@
+{
+ "title": "Diagram Design: agent vẽ sơ đồ theo màu thương hiệu",
+ "subtitle": "Đọc repo cathrynlavery/diagram-design ở commit aadb0331b392",
+ "slides": [
+  {
+   "title": "Mục lục",
+   "section": "Dành cho người mới",
+   "chapter": "Mục lục",
+   "sources": [],
+   "layout": "contents",
+   "tone": "light",
+   "bullets": [
+    "Bắt đầu: là gì, thử lần đầu, khi nào vẽ",
+    "Cách vẽ: luật, thương hiệu, xuất, nhập",
+    "Kiểm và an toàn: kiểm máy, riêng tư, cài đặt",
+    "Cân nhắc: đọc sơ đồ, phản biện, có nên dùng"
+   ],
+   "notes": "Bài đi theo bốn chặng: hiểu công cụ, cách nó vẽ, kiểm và an toàn, rồi cân nhắc."
+  },
+  {
+   "title": "Thử lần đầu trong bốn bước",
+   "section": "Dành cho người mới",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1",
+    "S5"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Mở một dự án thử",
+    "Cài bằng npx skills add",
+    "Tả sơ đồ kiến trúc bốn thành phần",
+    "Chọn kiểu mặc định để thử nhanh"
+   ],
+   "notes": "Dấu hiệu tốt: trợ lý nói trước loại hình và phần lược bỏ."
+  },
+  {
+   "title": "Câu hỏi của bài",
+   "section": "Tóm tắt",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1",
+    "S5"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Làm sao để sơ đồ do máy vẽ rõ và đúng giọng của bạn?",
+    "Viết gu thành luật: xoá bớt, một màu nhấn, lưới 4px",
+    "Đọc tệp ở commit aadb033, chưa chạy"
+   ],
+   "notes": "Mô hình hiểu nội dung; cái thiếu theo tác giả là gu."
+  },
+  {
+   "title": "Hồ sơ nhanh",
+   "section": "Hồ sơ nhanh",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1",
+    "S2",
+    "S3",
+    "S7"
+   ],
+   "layout": "profile-card",
+   "tone": "dark",
+   "bullets": [],
+   "notes": "Số tệp do người viết đếm.",
+   "facts": [
+    {
+     "label": "Là gì",
+     "text": "Kỹ năng vẽ HTML + SVG cho agent"
+    },
+    {
+     "label": "Chủ dự án",
+     "text": "LittleMight, Cathryn Lavery"
+    },
+    {
+     "label": "Giấy phép",
+     "text": "MIT, © 2025"
+    },
+    {
+     "label": "Loại hình",
+     "text": "54 loại theo mô tả"
+    },
+    {
+     "label": "Quy mô",
+     "text": "857 tệp được git theo dõi"
+    },
+    {
+     "label": "Phổ biến",
+     "text": "83.880 sao, 5.671 fork (24/12/2026)"
+    }
+   ]
+  },
+  {
+   "title": "Đừng vẽ khi",
+   "section": "Khi nào nên vẽ",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1",
+    "S5"
+   ],
+   "layout": "lookup-table",
+   "tone": "light",
+   "bullets": [
+    "Danh sách: dùng bảng hay gạch đầu dòng",
+    "Trước và sau: dùng bảng",
+    "Một hộp: viết thành câu",
+    "Đổi mỗi đợt: dùng Mermaid"
+   ],
+   "notes": "Câu hỏi gác cổng: hình có dạy hơn một đoạn văn tốt không?"
+  },
+  {
+   "title": "Câu hỏi quyết định loại hình",
+   "section": "Chọn đúng loại sơ đồ, nói cho người mới",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S5"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Gồm những gì: sơ đồ kiến trúc",
+    "Đi thứ tự nào: lưu đồ",
+    "Ai nói với ai: sơ đồ tuần tự",
+    "Đang ở đâu: máy trạng thái"
+   ],
+   "notes": "Nhầm loại hình làm đường đi chằng chịt."
+  },
+  {
+   "title": "Xoá là nước đi tốt",
+   "section": "Luật giữ cho hình dễ đọc",
+   "chapter": "Cách vẽ",
+   "sources": [
+    "S5"
+   ],
+   "layout": "explainer",
+   "tone": "light",
+   "bullets": [
+    "Mật độ: 4 trên 10",
+    "Quá 9 hộp: tách hai",
+    "Màu nhấn: một hai điểm"
+   ],
+   "notes": "Một hình trả lời một câu hỏi.",
+   "body": "Tệp kỹ năng đặt mật độ mục tiêu **4 trên 10**: đủ đúng nhưng không cần người giải thích [S5]. Quá **9 hộp** thì có lẽ là hai sơ đồ [S5]. Mỗi nút là một ý riêng, mỗi đường nối phải mang thông tin; quan hệ đã rõ từ bố cục thì bỏ đường [S5]. **Màu nhấn** dành cho một hai điểm người đọc nên nhìn trước; tô năm chỗ là mất tín hiệu [S5]. Người viết thêm: trước khi vẽ, hãy viết câu hỏi mà hình phải trả lời."
+  },
+  {
+   "title": "Từ website đến bảng màu",
+   "section": "Gắn màu thương hiệu",
+   "chapter": "Cách vẽ",
+   "sources": [
+    "S1"
+   ],
+   "layout": "flow",
+   "tone": "dark",
+   "bullets": [
+    "Đưa địa chỉ và xác nhận",
+    "Rút màu và phông",
+    "Ánh xạ vào vai",
+    "Kiểm tương phản",
+    "Bạn duyệt rồi mới ghi"
+   ],
+   "notes": "Chỉ dùng thương hiệu của bạn hoặc được phép."
+  },
+  {
+   "title": "Được gì, mất gì",
+   "section": "Một tệp HTML, rồi xuất ảnh",
+   "chapter": "Cách vẽ",
+   "sources": [
+    "S1"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "light",
+   "bullets": [
+    "Được: một tệp mở bằng bấm đúp",
+    "Được: xuất SVG hoặc PNG",
+    "Mất: cùng lời có thể ra bố cục khác",
+    "Mất: không kéo thả hay so khác biệt"
+   ],
+   "notes": "PNG cần cài Playwright và Chromium."
+  },
+  {
+   "title": "Vẽ lại từ tệp có sẵn",
+   "section": "Nhập từ công cụ khác",
+   "chapter": "Cách vẽ",
+   "sources": [
+    "S1",
+    "S5"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "draw.io và Excalidraw",
+    "Mermaid và PlantUML",
+    "Bốn núm: định dạng, cỡ, chi tiết, người xem",
+    "Đối chiếu đủ hộp và đường nối"
+   ],
+   "notes": "Đây là vẽ lại, không phải chuyển đổi từng điểm."
+  },
+  {
+   "title": "Máy bắt lỗi hình học",
+   "section": "Kiểm bằng máy",
+   "chapter": "Kiểm và an toàn",
+   "sources": [
+    "S1",
+    "S6"
+   ],
+   "layout": "lookup-table",
+   "tone": "light",
+   "bullets": [
+    "Hộp chồng: báo tên và số px",
+    "Mũi tên xuyên hộp: báo vị trí",
+    "Action trên GitHub: ghim theo commit",
+    "Sự thật của sơ đồ: máy không biết"
+   ],
+   "notes": "Người hiểu hệ thống vẫn phải đọc từng mũi tên."
+  },
+  {
+   "title": "Ba lần có thể ra mạng",
+   "section": "Quyền truy cập và riêng tư",
+   "chapter": "Kiểm và an toàn",
+   "sources": [
+    "S1",
+    "S3"
+   ],
+   "layout": "card-grid",
+   "tone": "dark",
+   "bullets": [
+    "Phông Google: khi mở tệp",
+    "Website thương hiệu: khi bạn yêu cầu",
+    "Báo lỗi qua gh: khi bạn chọn",
+    "Phông hệ thống: không gọi mạng"
+   ],
+   "notes": "Chính sách nói không máy chủ, không đo lường."
+  },
+  {
+   "title": "Máy chủ MCP là tuỳ chọn",
+   "section": "Máy chủ MCP",
+   "chapter": "Kiểm và an toàn",
+   "sources": [
+    "S1"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Cài kỹ năng không tự bật máy chủ MCP",
+    "Ba việc: kiểm, xem trước, xuất",
+    "Không ghi gì khi kiểm còn lỗi"
+   ],
+   "notes": "Người mới không cần nó."
+  },
+  {
+   "title": "Cài và giữ ổn định",
+   "section": "Cài đặt và cập nhật",
+   "chapter": "Kiểm và an toàn",
+   "sources": [
+    "S1",
+    "S4"
+   ],
+   "layout": "lookup-table",
+   "tone": "dark",
+   "bullets": [
+    "npx skills: nhiều agent",
+    "Plugin: Claude Code và Codex",
+    "Tự cập nhật: tiện nhưng mã tự vào",
+    "Ổn định: ghim commit đã xem"
+   ],
+   "notes": "Bản vá bảo mật vào commit mới nhất của main."
+  },
+  {
+   "title": "Một lần làm việc mẫu",
+   "section": "Một lần làm việc mẫu",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1"
+   ],
+   "layout": "flow",
+   "tone": "light",
+   "bullets": [
+    "Nói ai xem, cần quyết gì",
+    "Duyệt loại hình và phần lược",
+    "Mở tệp, thu nhỏ, đọc lại",
+    "Cho người khác nhìn mười giây",
+    "Lưu kèm ngày và phiên bản"
+   ],
+   "notes": "Kịch bản người viết dựng, không phải bản ghi chạy thật."
+  },
+  {
+   "title": "Kiểm bốn điều",
+   "section": "Đọc sơ đồ do máy vẽ",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S5"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Mỗi hộp có thật không",
+    "Chiều mũi tên đúng không",
+    "Nhãn đường nối đúng không",
+    "Người ngoài kể lại được không"
+   ],
+   "notes": "Sơ đồ đẹp mà sai nguy hiểm hơn sơ đồ xấu mà đúng."
+  },
+  {
+   "title": "Phản biện",
+   "section": "Phản biện",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1",
+    "S5"
+   ],
+   "layout": "card-grid",
+   "tone": "light",
+   "bullets": [
+    "Một gu: không hợp mọi tài liệu",
+    "Không tái lập: khó duy trì",
+    "Tốn ngữ cảnh: kỹ năng dài",
+    "Chưa đo: hiểu nhanh hơn hay không"
+   ],
+   "notes": "Số chữ của tệp kỹ năng do người viết đếm."
+  },
+  {
+   "title": "Đáng dùng hay không",
+   "section": "Khi nào đáng dùng",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1"
+   ],
+   "layout": "lookup-table",
+   "tone": "dark",
+   "bullets": [
+    "Blog, slide: đáng thử",
+    "Kho mã đổi hằng tuần: dùng Mermaid",
+    "Người học: vẽ rồi tự sửa",
+    "Cần kín: phông hệ thống"
+   ],
+   "notes": "Đây là suy luận của người viết."
+  },
+  {
+   "title": "Điều cần nhớ",
+   "section": "Điều cần nhớ",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1",
+    "S3",
+    "S5"
+   ],
+   "layout": "numbered-rows",
+   "tone": "light",
+   "bullets": [
+    "Hỏi trước: có cần hình không",
+    "Một hình, một câu hỏi",
+    "Phông Google nghĩa là có gọi mạng",
+    "Người phải duyệt mũi tên"
+   ],
+   "notes": "Bốn điều này đúng cả khi không dùng công cụ."
+  },
+  {
+   "title": "Lưu ý",
+   "section": "Lưu ý",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S2",
+    "S7"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "dark",
+   "bullets": [
+    "Đọc tệp, chưa chạy: không phải khuyến nghị cài đặt",
+    "Bản clone ở commit aadb0331b392, ngày 22/12/2026",
+    "MIT; số sao lấy ngày 24/12/2026"
+   ],
+   "notes": "Dự án đổi nhanh, hãy đọc bản mới nhất."
+  },
+  {
+   "title": "Nguồn tham khảo",
+   "section": "Nguồn tham khảo",
+   "chapter": "Nguồn tham khảo",
+   "sources": [],
+   "layout": "references",
+   "tone": "dark",
+   "bullets": [
+    "S1: README.md",
+    "S2: LICENSE",
+    "S3: PRIVACY.md",
+    "S4: SECURITY.md",
+    "S5: SKILL.md",
+    "S6: CHANGELOG.md",
+    "S7: GitHub API"
+   ],
+   "notes": "Mỗi nguồn là liên kết tới đúng tệp ở commit đã ghim; bấm để mở và tự đối chiếu với điều bài nói. Số sao và fork lấy từ GitHub ở ngày đọc và thay đổi theo thời gian."
+  }
+ ]
+}

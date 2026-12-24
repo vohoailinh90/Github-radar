@@ -1,0 +1,30 @@
+{
+ "canvas": "https://moda.app/canvas/8490eefc-5006-4e5d-87b8-4741568ce278?source=agent",
+ "pages": 23,
+ "built": "2026-12-24",
+ "brand_kit": null,
+ "slides_json_sha256": "b5ff4da3f81ad2386ef1a8a94c403cd39f16954bef701defe17a08bf23791c79",
+ "source": {
+  "repo": "https://github.com/Leonxlnx/taste-skill",
+  "commit": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb"
+ },
+ "design": "Github-radar R24 / 1920x1080 / Arial + Bricolage Grotesque / cream, ink, blue, amber, teal, red (deck-style of Multiple-report)",
+ "drawn_text_differences": [
+  "Footer reads 'Github-radar · R24 · NN/23' instead of the Multiple-report label.",
+  "Progress dots of the gen.py footer are not drawn."
+ ],
+ "export_caveats": [
+  "Moda's export stamps a small moda.app badge on every page.",
+  "Fonts are referenced by name, not embedded.",
+  "Moda has no Arial: the canvas is drawn in Inter; the exported PPTX was post-processed with python-pptx to Arial and given the speaker notes of slides.json."
+ ],
+ "verification": {
+  "gate": "check_lesson.py R24 OK (warnings only)",
+  "canvas_pages_screenshotted": "none; checked by rendering the exported PPTX with LibreOffice",
+  "pptx_pages": 23
+ },
+ "artifacts": {
+  "taste-skill.pptx": "3226370db669f53ec4e5fcef558a63ae839e934457322ac34a4fb0ac265884b3"
+ },
+ "status": "done"
+}

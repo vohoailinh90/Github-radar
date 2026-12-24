@@ -1,0 +1,30 @@
+{
+ "canvas": "https://moda.app/canvas/0a866efc-24e9-4851-a8ce-ddc80a8d0eed?source=agent",
+ "pages": 22,
+ "built": "2026-12-24",
+ "brand_kit": null,
+ "slides_json_sha256": "687c66e63fc2074062cd8283c3a01053810ae5b097ae30932ab219b7ca9e2190",
+ "source": {
+  "repo": "https://github.com/cathrynlavery/diagram-design",
+  "commit": "aadb0331b392a43329d6bae45f5976e22a519a24"
+ },
+ "design": "Github-radar R25 / 1920x1080 / Arial + Bricolage Grotesque / cream, ink, blue, amber, teal, red (deck-style of Multiple-report)",
+ "drawn_text_differences": [
+  "Footer reads 'Github-radar · R25 · NN/22' instead of the Multiple-report label.",
+  "Progress dots of the gen.py footer are not drawn."
+ ],
+ "export_caveats": [
+  "Moda's export stamps a small moda.app badge on every page.",
+  "Fonts are referenced by name, not embedded.",
+  "Moda has no Arial: the canvas is drawn in Inter; the exported PPTX was post-processed with python-pptx to Arial and given the speaker notes of slides.json."
+ ],
+ "verification": {
+  "gate": "check_lesson.py R25 OK (warnings only)",
+  "canvas_pages_screenshotted": "none; checked by rendering the exported PPTX with LibreOffice",
+  "pptx_pages": 22
+ },
+ "artifacts": {
+  "diagram-design.pptx": "3fd076c72baecaef6429e96f8701e0febefb258ebd51c07d5258b970849e5aa3"
+ },
+ "status": "done"
+}
