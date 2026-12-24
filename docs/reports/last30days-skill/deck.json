@@ -1,0 +1,30 @@
+{
+ "canvas": "https://moda.app/canvas/27aa1725-cd4c-4b17-a43a-422596a93b15?source=agent",
+ "pages": 21,
+ "built": "2026-12-24",
+ "brand_kit": null,
+ "slides_json_sha256": "0c260d5972d18f48bb4061ec69e79d9eec26e429e8c756a90649ef0399e1ca94",
+ "source": {
+  "repo": "https://github.com/mvanhorn/last30days-skill",
+  "commit": "d95277f2d684b4004383158cd71772e82dfd5cdb"
+ },
+ "design": "Github-radar R17 / 1920x1080 / Arial + Bricolage Grotesque / cream, ink, blue, amber, teal, red (deck-style of Multiple-report)",
+ "drawn_text_differences": [
+  "Footer reads 'Github-radar · R17 · NN/21' instead of the Multiple-report label.",
+  "Progress dots of the gen.py footer are not drawn."
+ ],
+ "export_caveats": [
+  "Moda's export stamps a small moda.app badge on every page.",
+  "Fonts are referenced by name, not embedded.",
+  "Moda has no Arial: the canvas is drawn in Inter; the exported PPTX was post-processed with python-pptx to Arial and given the speaker notes of slides.json."
+ ],
+ "verification": {
+  "gate": "check_lesson.py R17 OK (warnings only)",
+  "canvas_pages_screenshotted": "0 of 21; all 21 pages checked in a LibreOffice render of the exported PPTX",
+  "pptx_pages": 21
+ },
+ "artifacts": {
+  "last30days-skill.pptx": "1c1b937728ab570d1b436f3035553f17922a4a18222a4947f9a60a5ffade650b"
+ },
+ "status": "done"
+}

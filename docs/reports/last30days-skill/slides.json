@@ -1,0 +1,375 @@
+{
+ "title": "Last30Days: hỏi agent xem 30 ngày qua người ta nói gì",
+ "subtitle": "Đọc repo mvanhorn/last30days-skill ở commit d95277f2d684",
+ "slides": [
+  {
+   "title": "Mục lục",
+   "section": "Dành cho người mới",
+   "chapter": "Mục lục",
+   "sources": [],
+   "layout": "contents",
+   "tone": "light",
+   "bullets": [
+    "Bắt đầu: là gì, thử lần đầu, hồ sơ nhanh",
+    "Cách làm: các bước, nguồn, điểm số",
+    "Dữ liệu: đi đâu, cookie, cài đặt",
+    "Cân nhắc: phản biện, khi nào dùng, điều cần nhớ"
+   ],
+   "notes": "Bài đi theo bốn chặng. Trước hết làm quen và thử. Sau đó xem công cụ tìm và chấm điểm ra sao. Rồi tới phần quan trọng nhất là dữ liệu của bạn đi đâu. Cuối cùng là phản biện và lúc nào đáng dùng."
+  },
+  {
+   "title": "Thử lần đầu trong bốn bước",
+   "section": "Dành cho người mới",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Claude Code: thêm marketplace rồi cài plugin last30days",
+    "Gõ /last30days kèm một chủ đề bạn đã biết rõ",
+    "Được hỏi cookie hay đăng ký: đọc, có thể chọn Không",
+    "Mở vài đường dẫn và đối chiếu với bản tóm tắt"
+   ],
+   "notes": "Trợ lý khác dùng lệnh npx skills add. Chọn chủ đề đã rõ để dễ phát hiện chỗ sai hay thiếu. Người viết chưa chạy, các bước suy ra từ README."
+  },
+  {
+   "title": "Câu hỏi của bài",
+   "section": "Tóm tắt",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Trong 30 ngày qua, người ta thật sự đang nói gì, và ta có nên tin không?",
+    "Skill gom bài đăng và bình luận rồi tổng hợp",
+    "Người viết đọc tệp ở commit d95277f, chưa chạy"
+   ],
+   "notes": "Tin mới thường nằm rải rác trong bình luận, chưa kịp vào bài báo hay dữ liệu huấn luyện. Công cụ gom lại. Câu hỏi thứ hai, có nên tin không, là phần bài này nhấn mạnh."
+  },
+  {
+   "title": "Hồ sơ nhanh",
+   "section": "Hồ sơ nhanh",
+   "chapter": "Bắt đầu",
+   "sources": [
+    "S1",
+    "S2",
+    "S6",
+    "S7"
+   ],
+   "layout": "profile-card",
+   "tone": "dark",
+   "bullets": [],
+   "notes": "Số tệp do người viết đếm, số sao và fork đọc ngày hai mươi bốn tháng mười hai. Phiên bản lấy từ tệp khai báo plugin. Sao chỉ nói độ phổ biến, không nói kết quả đúng tới đâu.",
+   "facts": [
+    {
+     "label": "Là gì",
+     "text": "Skill nghiên cứu nhiều nguồn cho trợ lý AI"
+    },
+    {
+     "label": "Phiên bản",
+     "text": "5.1.2"
+    },
+    {
+     "label": "Giấy phép",
+     "text": "MIT, © 2026 Matt Van Horn"
+    },
+    {
+     "label": "Công nghệ",
+     "text": "Python 3.12 trở lên, yt-dlp, Node.js"
+    },
+    {
+     "label": "Quy mô",
+     "text": "986 tệp; SKILL.md khoảng 4.400 từ"
+    },
+    {
+     "label": "Phổ biến",
+     "text": "87.253 sao, 7.759 fork (24/12/2026)"
+    }
+   ]
+  },
+  {
+   "title": "Từ chủ đề đến bản tóm tắt",
+   "section": "Cách nó làm việc",
+   "chapter": "Cách làm",
+   "sources": [
+    "S1"
+   ],
+   "layout": "flow",
+   "tone": "light",
+   "bullets": [
+    "Gõ chủ đề",
+    "Tìm người và nơi liên quan",
+    "Tìm song song, đọc sâu",
+    "Gộp chuyện trùng, chấm điểm",
+    "Viết bản tóm tắt có nguồn"
+   ],
+   "notes": "Đọc từ trái sang phải. Gộp chuyện trùng giúp một sự kiện được nhắc ở ba nơi chỉ thành một mục. Sau bản đầu, bạn hỏi tiếp trong cùng phiên."
+  },
+  {
+   "title": "Nguồn nào chạy được ngay",
+   "section": "Nguồn nào chạy được ngay",
+   "chapter": "Cách làm",
+   "sources": [
+    "S1"
+   ],
+   "layout": "two-column-comparison",
+   "tone": "dark",
+   "bullets": [
+    "Sẵn dùng: Reddit và Hacker News",
+    "Sẵn dùng: Polymarket và GitHub",
+    "Cần thêm: X, YouTube, TikTok, Instagram",
+    "Cần thêm: LinkedIn, Amazon qua treg, trả theo lượt"
+   ],
+   "notes": "Tìm khắp nơi tuỳ vào những gì bạn bật. Bản chưa cấu hình chỉ thấy một phần. Một số nguồn cần khoá, công cụ cài thêm hay sự đồng ý của bạn."
+  },
+  {
+   "title": "Điểm số không phải sự thật",
+   "section": "Điểm số nghĩa là gì",
+   "chapter": "Cách làm",
+   "sources": [
+    "S1",
+    "S3"
+   ],
+   "layout": "explainer",
+   "tone": "light",
+   "bullets": [
+    "Đo: tương tác, liên quan, độ mới",
+    "Không đo: đúng hay sai",
+    "Việc của bạn: mở bài gốc"
+   ],
+   "notes": "Ví dụ một lời đồn thú vị có thể nhận rất nhiều lượt ủng hộ trước khi có ai kiểm tra. Đọc kết quả như bản đồ những điều đang được bàn, không phải kết luận.",
+   "body": "Điểm dựa trên **tương tác**, độ liên quan và độ mới [S1]. Khi có khoá mô hình, mô hình chấm lại tiêu đề và đoạn trích [S3]. Lượt ủng hộ cho biết điều gì được chú ý, **không** cho biết điều đó đúng. Bài gây cười hay gây giận có thể lên cao, đó là suy luận của người viết. Hãy mở **bài gốc** trước khi tin một chi tiết."
+  },
+  {
+   "title": "Chủ đề bạn gõ đi đâu",
+   "section": "Dữ liệu của bạn đi đâu",
+   "chapter": "Dữ liệu",
+   "sources": [
+    "S3"
+   ],
+   "layout": "lookup-table",
+   "tone": "dark",
+   "bullets": [
+    "Mọi nguồn đang chạy: chủ đề và truy vấn",
+    "Wikidata: tên người hay công ty",
+    "Nhà cung cấp mô hình: nếu máy có khoá",
+    "treg: khi có khoá treg",
+    "Tệp riêng (corpus): chấm trên máy"
+   ],
+   "notes": "Đây là phần nên đọc kỹ nhất. README nói gọn hơn, tài liệu bảo mật nói đầy đủ. Nếu không có khoá tìm web trả phí, công cụ dùng DuckDuckGo rồi Startpage."
+  },
+  {
+   "title": "Khoá có sẵn cũng được dùng",
+   "section": "Dữ liệu của bạn đi đâu",
+   "chapter": "Dữ liệu",
+   "sources": [
+    "S3"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Khoá Gemini, OpenAI, xAI hay OpenRouter trong máy, kể cả đặt cho việc khác, khiến chủ đề và đoạn trích được gửi đi chấm điểm",
+    "Muốn chấm tại máy: bỏ cả bốn loại khoá khỏi mọi nơi lưu",
+    "Mỗi lần chạy đều vậy"
+   ],
+   "notes": "Nhiều người đặt khoá trong shell cho công cụ khác rồi quên. Công cụ này tự tìm và dùng. Kiểm biến môi trường, tệp env, Keychain và pass nếu bạn muốn giữ việc chấm điểm tại máy."
+  },
+  {
+   "title": "Cookie trình duyệt",
+   "section": "Cookie và đăng nhập",
+   "chapter": "Dữ liệu",
+   "sources": [
+    "S3",
+    "S4"
+   ],
+   "layout": "lookup-table",
+   "tone": "dark",
+   "bullets": [
+    "Mặc định: tắt, phải đồng ý",
+    "Chỉ đọc: cookie X và Truth Social",
+    "Cách đọc: sao chép cả kho cookie ra tệp tạm",
+    "Reddit: câu hỏi riêng, có thể trái điều khoản"
+   ],
+   "notes": "Giá trị cookie không bị ghi vào tệp cấu hình. Nhưng tự động hoá trên tài khoản đã đăng nhập có rủi ro cho chính tài khoản đó. Người viết khuyên trả lời Không trừ khi thật cần, đó là suy luận."
+  },
+  {
+   "title": "Cài đặt kéo theo gì",
+   "section": "Cài đặt kéo theo gì",
+   "chapter": "Dữ liệu",
+   "sources": [
+    "S3",
+    "S5"
+   ],
+   "layout": "numbered-rows",
+   "tone": "light",
+   "bullets": [
+    "Có thể cài yt-dlp và vài công cụ dòng lệnh từ bên ngoài",
+    "Mời tạo tài khoản ScrapeCreators và đăng nhập treg",
+    "Plugin gắn hook Stop lưu bản tóm tắt tại máy",
+    "Báo cáo nằm lại trên máy, phải tự xoá"
+   ],
+   "notes": "Các công cụ cài thêm đến từ ngoài kho này nên không nằm trong phạm vi chính sách bảo mật của dự án. Hook chỉ chạy tại máy, tắt được bằng biến LAST30DAYS_AUTO_CAPTURE. Không có lệnh xoá sạch."
+  },
+  {
+   "title": "Đọc trang tuyển dụng",
+   "section": "Trang tuyển dụng và robots.txt",
+   "chapter": "Dữ liệu",
+   "sources": [
+    "S3"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "dark",
+   "bullets": [
+    "Theo quyết định của chủ dự án, nó đọc danh sách việc làm ngay cả khi robots.txt không cho",
+    "Bật LAST30DAYS_JOBS_RESPECT_ROBOTS=1 để tôn trọng",
+    "Hoặc tắt nguồn này: EXCLUDE_SOURCES=jobs"
+   ],
+   "notes": "Tài liệu nêu Google là trường hợp đang như vậy và nói công cụ không vượt tường chặn bot. Người dùng trong công ty nên bật biến tôn trọng robots, vì trách nhiệm tuân điều khoản vẫn là của mình."
+  },
+  {
+   "title": "Lệnh giấu trong bình luận",
+   "section": "Nội dung lấy về là bằng chứng, không phải lệnh",
+   "chapter": "Dữ liệu",
+   "sources": [
+    "S8"
+   ],
+   "layout": "lookup-table",
+   "tone": "light",
+   "bullets": [
+    "Lấy về: bài đăng, bình luận, tệp",
+    "Coi là: bằng chứng chưa đáng tin",
+    "Không làm: theo lệnh nằm bên trong",
+    "Ưu tiên: lệnh của hệ thống và của bạn"
+   ],
+   "notes": "Ai cũng có thể viết vào bình luận một câu nhắm vào AI. Skill dặn coi đó là dữ liệu. Đây vẫn là chỉ dẫn bằng chữ, không phải rào chặn kỹ thuật."
+  },
+  {
+   "title": "Một lần dùng minh hoạ",
+   "section": "Một lần dùng minh hoạ",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1"
+   ],
+   "layout": "flow",
+   "tone": "dark",
+   "bullets": [
+    "Không bật cookie, không thêm dịch vụ",
+    "Gõ tên công cụ cần xét",
+    "Nhận ba lời phàn nàn có đường dẫn",
+    "Mở từng đường dẫn",
+    "Một ý đã kiểm, hai ý hỏi lại"
+   ],
+   "notes": "Ví dụ dựng từ tài liệu, không phải kết quả chạy. Người quản lý nhóm muốn đổi công cụ ghi chú. Bản trả lời cho biết nên hỏi gì, còn việc mở nguồn mới cho biết ý nào đứng vững."
+  },
+  {
+   "title": "Bốn thói quen khi đọc",
+   "section": "Đọc một bản tóm tắt thế nào",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1"
+   ],
+   "layout": "card-grid",
+   "tone": "light",
+   "bullets": [
+    "Đếm nguồn: nhiều bài chép một tin vẫn là một",
+    "Xem ngày: lỗi được nói tới có thể đã vá",
+    "Tách loại: trải nghiệm khác tin đồn",
+    "Hỏi ngược: tìm ý kiến trái chiều"
+   ],
+   "notes": "Đây là thói quen đọc người viết đề xuất, áp dụng được cả khi không dùng công cụ này. Nhóm người không dùng Reddit hay X gần như không xuất hiện trong kết quả, nên nhớ điều bị thiếu."
+  },
+  {
+   "title": "Phản biện",
+   "section": "Phản biện",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1",
+    "S3"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Tương tác không phải sự thật",
+    "Khẩu hiệu số 1 là lời tự quảng cáo",
+    "Hai người bật nguồn khác nhau nhận bản khác nhau",
+    "Gom thông tin về một người có thể xâm phạm riêng tư"
+   ],
+   "notes": "Điểm cuối đáng nghĩ kỹ: từng mảnh công khai, nhưng ghép lại thành hồ sơ một người thì khác. Người viết coi đây là suy luận và khuyên chỉ dùng cho việc chính đáng."
+  },
+  {
+   "title": "Đáng dùng hay không",
+   "section": "Khi nào đáng dùng",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S1"
+   ],
+   "layout": "lookup-table",
+   "tone": "light",
+   "bullets": [
+    "Đáng thử: cảm nhận cộng đồng về công cụ, sản phẩm",
+    "Đáng thử: bạn sẽ mở bài gốc để kiểm",
+    "Không đáng: cần số chính xác hay tư vấn chuyên môn",
+    "Không đáng: chủ đề kín, không được gửi ra ngoài"
+   ],
+   "notes": "Cách thử rẻ là hỏi một chủ đề bạn đã rõ rồi đếm chỗ sai và chỗ thiếu. Trong công ty, từ khoá tìm kiếm cũng có thể là thông tin kín, nên hỏi trước khi dùng."
+  },
+  {
+   "title": "Điều cần nhớ",
+   "section": "Điều cần nhớ",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S3",
+    "S8"
+   ],
+   "layout": "numbered-rows",
+   "tone": "dark",
+   "bullets": [
+    "Tổng hợp điều người ta nói, không chứng thực",
+    "Chủ đề bạn gõ đi ra nhiều nơi",
+    "Khoá mô hình có sẵn cũng bị dùng",
+    "Luôn mở vài nguồn gốc để kiểm"
+   ],
+   "notes": "Nếu chỉ mang theo một điều: dùng nó để biết nên đọc gì, rồi tự đọc. Trước khi chạy, nghĩ xem chủ đề có gửi ra ngoài được không."
+  },
+  {
+   "title": "Lưu ý",
+   "section": "Lưu ý",
+   "chapter": "Cân nhắc",
+   "sources": [
+    "S2",
+    "S7"
+   ],
+   "layout": "one-highlighted-sentence",
+   "tone": "light",
+   "bullets": [
+    "Đọc tệp, chưa chạy: không phải tư vấn pháp lý hay khuyến nghị cài đặt",
+    "Bản clone ở commit d95277f2d684, ngày 21/12/2026",
+    "Giấy phép MIT; số sao lấy ngày 24/12/2026"
+   ],
+   "notes": "Kho thay đổi nhanh, nên xem bản mới nhất, nhất là phần dữ liệu và quyền, trước khi cài. Mọi mô tả hành vi ở đây là đọc từ tệp."
+  },
+  {
+   "title": "Nguồn tham khảo",
+   "section": "Nguồn tham khảo",
+   "chapter": "Nguồn tham khảo",
+   "sources": [],
+   "layout": "references",
+   "tone": "dark",
+   "bullets": [
+    "S1: README.md",
+    "S2: LICENSE",
+    "S3: SECURITY.md",
+    "S4: CONFIGURATION.md",
+    "S5: hooks.json",
+    "S6: plugin.json",
+    "S7: GitHub API",
+    "S8: SKILL.md"
+   ],
+   "notes": "Mỗi nguồn là liên kết tới đúng tệp ở commit đã ghim; bấm để mở và tự đối chiếu với điều bài nói. Số sao và fork lấy từ GitHub ở ngày đọc và thay đổi theo thời gian."
+  }
+ ]
+}

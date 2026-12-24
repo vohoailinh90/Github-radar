@@ -1,0 +1,65 @@
+{
+ "snapshot_date": "2026-12-24",
+ "repo": "https://github.com/mvanhorn/last30days-skill",
+ "commit": "d95277f2d684b4004383158cd71772e82dfd5cdb",
+ "branch": "main",
+ "commit_date": "2026-12-21",
+ "sources": [
+  {
+   "id": "S1",
+   "name": "mvanhorn/last30days-skill — README.md",
+   "url": "https://github.com/mvanhorn/last30days-skill/blob/HEAD/README.md",
+   "pinned_url": "https://github.com/mvanhorn/last30days-skill/blob/d95277f2d684b4004383158cd71772e82dfd5cdb/README.md",
+   "commit": "d95277f2d684b4004383158cd71772e82dfd5cdb"
+  },
+  {
+   "id": "S2",
+   "name": "mvanhorn/last30days-skill — LICENSE",
+   "url": "https://github.com/mvanhorn/last30days-skill/blob/HEAD/LICENSE",
+   "pinned_url": "https://github.com/mvanhorn/last30days-skill/blob/d95277f2d684b4004383158cd71772e82dfd5cdb/LICENSE",
+   "commit": "d95277f2d684b4004383158cd71772e82dfd5cdb"
+  },
+  {
+   "id": "S3",
+   "name": "mvanhorn/last30days-skill — SECURITY.md",
+   "url": "https://github.com/mvanhorn/last30days-skill/blob/HEAD/SECURITY.md",
+   "pinned_url": "https://github.com/mvanhorn/last30days-skill/blob/d95277f2d684b4004383158cd71772e82dfd5cdb/SECURITY.md",
+   "commit": "d95277f2d684b4004383158cd71772e82dfd5cdb"
+  },
+  {
+   "id": "S4",
+   "name": "mvanhorn/last30days-skill — CONFIGURATION.md",
+   "url": "https://github.com/mvanhorn/last30days-skill/blob/HEAD/CONFIGURATION.md",
+   "pinned_url": "https://github.com/mvanhorn/last30days-skill/blob/d95277f2d684b4004383158cd71772e82dfd5cdb/CONFIGURATION.md",
+   "commit": "d95277f2d684b4004383158cd71772e82dfd5cdb"
+  },
+  {
+   "id": "S5",
+   "name": "mvanhorn/last30days-skill — .claude-plugin/hooks.json",
+   "url": "https://github.com/mvanhorn/last30days-skill/blob/HEAD/.claude-plugin/hooks.json",
+   "pinned_url": "https://github.com/mvanhorn/last30days-skill/blob/d95277f2d684b4004383158cd71772e82dfd5cdb/.claude-plugin/hooks.json",
+   "commit": "d95277f2d684b4004383158cd71772e82dfd5cdb"
+  },
+  {
+   "id": "S6",
+   "name": "mvanhorn/last30days-skill — .claude-plugin/plugin.json",
+   "url": "https://github.com/mvanhorn/last30days-skill/blob/HEAD/.claude-plugin/plugin.json",
+   "pinned_url": "https://github.com/mvanhorn/last30days-skill/blob/d95277f2d684b4004383158cd71772e82dfd5cdb/.claude-plugin/plugin.json",
+   "commit": "d95277f2d684b4004383158cd71772e82dfd5cdb"
+  },
+  {
+   "id": "S7",
+   "name": "mvanhorn/last30days-skill — GitHub API (87.253 sao, 7.759 fork ngày 24/12/2026)",
+   "url": "https://github.com/mvanhorn/last30days-skill",
+   "pinned_url": "https://github.com/mvanhorn/last30days-skill",
+   "commit": "d95277f2d684b4004383158cd71772e82dfd5cdb"
+  },
+  {
+   "id": "S8",
+   "name": "mvanhorn/last30days-skill — skills/last30days/SKILL.md",
+   "url": "https://github.com/mvanhorn/last30days-skill/blob/HEAD/skills/last30days/SKILL.md",
+   "pinned_url": "https://github.com/mvanhorn/last30days-skill/blob/d95277f2d684b4004383158cd71772e82dfd5cdb/skills/last30days/SKILL.md",
+   "commit": "d95277f2d684b4004383158cd71772e82dfd5cdb"
+  }
+ ]
+}
