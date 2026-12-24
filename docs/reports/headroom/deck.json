@@ -3,7 +3,7 @@
  "pages": 23,
  "built": "2026-12-24",
  "brand_kit": null,
- "slides_json_sha256": "9131e84d25d68c986adb2d1399dcd6b230b63cc5cb98b568d864320531bfb8c4",
+ "slides_json_sha256": "da196dedae46e5e7a039353e98ba00779f8e4e273d123376fa91e19d8cc93a22",
  "source": {
   "repo": "https://github.com/headroomlabs-ai/headroom",
   "commit": "28b03933cebde35596cd806410e61ea5d577f54a"
@@ -11,7 +11,8 @@
  "design": "Github-radar R19 / 1920x1080 / Arial + Bricolage Grotesque / cream, ink, blue, amber, teal, red (deck-style of Multiple-report)",
  "drawn_text_differences": [
   "Footer reads 'Github-radar · R19 · NN/23' instead of the Multiple-report label.",
-  "Progress dots of the gen.py footer are not drawn."
+  "Progress dots of the gen.py footer are not drawn.",
+  "Footer of the writer-suggestion slides reads 'Gợi ý của người viết · Nguồn: […]'."
  ],
  "export_caveats": [
   "Moda's export stamps a small moda.app badge on every page.",
@@ -24,7 +25,7 @@
   "pptx_pages": 23
  },
  "artifacts": {
-  "headroom.pptx": "3420a8ff91fb1d9347d8284a95d63d35d78d059d7b9056b64ffbedc35fc17b5c"
+  "headroom.pptx": "dfad62aa5b6ec579c0a34f6d022740d6a67b06d67a45d12c4277410bba87642d"
  },
  "status": "done"
 }

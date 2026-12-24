@@ -3,7 +3,7 @@
  "pages": 25,
  "built": "2026-12-24",
  "brand_kit": null,
- "slides_json_sha256": "879a3204bdc567c4a57b6b58a156785424a288f86ff560e91f3608b34eb6e8be",
+ "slides_json_sha256": "5b9f2550e44f13d266319d672801ffd270b50bfddb90f6508fc80b78d0b3ab7c",
  "source": {
   "repo": "https://github.com/bmad-code-org/BMAD-METHOD",
   "commit": "2047f07bc848a1f92fa28790237092cf3d260427"
@@ -11,7 +11,8 @@
  "design": "Github-radar R22 / 1920x1080 / Arial + Bricolage Grotesque / cream, ink, blue, amber, teal, red (deck-style of Multiple-report)",
  "drawn_text_differences": [
   "Footer reads 'Github-radar · R22 · NN/25' instead of the Multiple-report label.",
-  "Progress dots of the gen.py footer are not drawn."
+  "Progress dots of the gen.py footer are not drawn.",
+  "Footer of the writer-suggestion slides reads 'Gợi ý của người viết · Nguồn: […]'."
  ],
  "export_caveats": [
   "Moda's export stamps a small moda.app badge on every page.",
@@ -24,7 +25,7 @@
   "pptx_pages": 25
  },
  "artifacts": {
-  "bmad-method.pptx": "14fc5ecbae42f5b27c421062cfd88b42c77ff10a7b32f74f93391ae93881310c"
+  "bmad-method.pptx": "ce4d17d3ded2ec5d221390237369577a3126f2292e2e9f648d5d6dba5ca10c45"
  },
  "status": "done"
 }

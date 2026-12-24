@@ -29,7 +29,7 @@
    "bullets": [
     "Cài headroom-ai bằng uv hoặc pip",
     "headroom wrap claude, gỡ bằng headroom unwrap",
-    "Tắt đèn hiệu nếu muốn: HEADROOM_BEACON=off",
+    "Không muốn gửi thống kê: HEADROOM_BEACON=off",
     "headroom doctor rồi perf để xem tiết kiệm"
    ],
    "notes": "Nên thử trên dự án phụ trước. Người viết chưa chạy, các bước lấy từ README."
@@ -137,7 +137,7 @@
    "tone": "light",
    "bullets": [
     "Agent gửi nội dung",
-    "CacheAligner soi phần hay đổi",
+    "CacheAligner: chỉ ra phần hay đổi hại bộ đệm",
     "ContentRouter chọn bộ nén",
     "Gửi bản gọn cho mô hình",
     "CCR giữ bản gốc để xin lại"
@@ -145,7 +145,7 @@
    "notes": "Đọc từ trái sang phải. Bản gốc ở lại máy, mô hình gọi headroom_retrieve khi cần đủ. Bản gốc có hạn sống, mặc định một ngày."
   },
   {
-   "title": "Số do dự án đo",
+   "title": "Token đầu vào giảm (dự án tự đo)",
    "section": "Tiết kiệm được bao nhiêu",
    "chapter": "Cách làm",
    "sources": [
@@ -191,7 +191,7 @@
    "tone": "dark",
    "bullets": [
     "Toán: không đổi",
-    "Sự thật: chênh trong khoảng tin cậy",
+    "Câu hỏi sự thật: lệch 0,03, trong khoảng tin cậy",
     "Hỏi đáp, gọi công cụ: 97%"
    ],
    "notes": "Dòng khác biệt giữa hàng nghìn dòng giống nhau chính là thứ nén dễ làm mất. Hãy kiểm đúng trường hợp đó với dữ liệu của bạn.",
@@ -208,10 +208,10 @@
    "layout": "two-column-comparison",
    "tone": "light",
    "bullets": [
-    "TELEMETRY: chỉ thống kê tại máy",
-    "TELEMETRY: tắt sẵn",
-    "BEACON: gửi số liệu ẩn danh đi",
-    "BEACON: bật sẵn, tắt bằng off"
+    "HEADROOM_TELEMETRY: thống kê tại máy",
+    "HEADROOM_TELEMETRY: tắt sẵn",
+    "HEADROOM_BEACON: gửi số liệu ẩn danh đi",
+    "HEADROOM_BEACON: bật sẵn, tắt bằng off"
    ],
    "notes": "Tài liệu ghi giá trị lạ được hiểu là bật, nên dùng đúng chữ off. Đèn hiệu không gửi câu lệnh, mã hay đường dẫn."
   },
@@ -302,7 +302,7 @@
    "notes": "Câu cuối là câu hay bị bỏ. Không ai nhận thì một bản nâng cấp làm sai dữ liệu có thể lọt vào sản xuất."
   },
   {
-   "title": "Ba câu hỏi về một con số",
+   "title": "Đọc một con số tiết kiệm",
    "section": "Đọc số liệu của một công cụ nén",
    "chapter": "Cân nhắc",
    "sources": [

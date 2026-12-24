@@ -3,7 +3,7 @@
  "pages": 22,
  "built": "2026-12-24",
  "brand_kit": null,
- "slides_json_sha256": "687c66e63fc2074062cd8283c3a01053810ae5b097ae30932ab219b7ca9e2190",
+ "slides_json_sha256": "80da2119380c4bea7c50667104f2f173500d1b5860bd6cd096679256e72c4ad0",
  "source": {
   "repo": "https://github.com/cathrynlavery/diagram-design",
   "commit": "aadb0331b392a43329d6bae45f5976e22a519a24"
@@ -11,7 +11,8 @@
  "design": "Github-radar R25 / 1920x1080 / Arial + Bricolage Grotesque / cream, ink, blue, amber, teal, red (deck-style of Multiple-report)",
  "drawn_text_differences": [
   "Footer reads 'Github-radar · R25 · NN/22' instead of the Multiple-report label.",
-  "Progress dots of the gen.py footer are not drawn."
+  "Progress dots of the gen.py footer are not drawn.",
+  "Footer of the writer-suggestion slides reads 'Gợi ý của người viết · Nguồn: […]'."
  ],
  "export_caveats": [
   "Moda's export stamps a small moda.app badge on every page.",
@@ -24,7 +25,7 @@
   "pptx_pages": 22
  },
  "artifacts": {
-  "diagram-design.pptx": "3fd076c72baecaef6429e96f8701e0febefb258ebd51c07d5258b970849e5aa3"
+  "diagram-design.pptx": "c8a650df34aefff5dc1694413ae981709782cb8ceef4fa977efd4f1d194a7188"
  },
  "status": "done"
 }

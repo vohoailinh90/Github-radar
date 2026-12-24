@@ -124,7 +124,7 @@
     "Ý tưởng đặc tả và ngữ cảnh sạch còn đúng",
     "Tài liệu kiến trúc và hướng dẫn chi tiết",
     "Không ai sửa lỗi hay vá bảo mật nữa",
-    "Công cụ đi cùng vẫn thay đổi"
+    "Trợ lý AI đi cùng vẫn đổi, kho thì không"
    ],
    "notes": "Đọc để học cách viết quy trình cho agent. Đừng cài cho việc thật."
   },
@@ -138,6 +138,7 @@
    "layout": "numbered-rows",
    "tone": "light",
    "bullets": [
+    "Đặc tả: điều phải đúng và điều không làm",
     "Câu lệnh ngắn giấu hàng chục quyết định",
     "Viết ra buộc bạn quyết khi sửa còn rẻ",
     "Cho thước đo để kiểm từng dòng",
@@ -158,6 +159,7 @@
     "Lệnh: thứ bạn gõ",
     "Quy trình: đọc trạng thái, gọi agent",
     "Agent: ngữ cảnh mới cho mỗi việc",
+    "Công cụ dòng lệnh: đọc ghi trạng thái",
     "Tệp .planning: trạng thái bằng Markdown và JSON"
    ],
    "notes": "Không cơ sở dữ liệu, không máy chủ. Người đọc được và git theo dõi được."
@@ -198,7 +200,7 @@
    "notes": "Bạn duyệt lộ trình trước khi có dòng mã nào, và kiểm chấp nhận trước khi mở PR."
   },
   {
-   "title": "Phiếu mẫu để tập",
+   "title": "Phiếu tập do người viết dựng",
    "section": "Một phiếu giai đoạn mẫu",
    "chapter": "Ý tưởng",
    "sources": [
@@ -244,7 +246,7 @@
     "Khi ghi: soát tệp ghi vào .planning",
     "Khi ghi: cảnh báo, không chặn",
     "Khi đọc: soát nội dung tệp đọc vào",
-    "Khi đọc: mẫu dò cố định, không bắt hết"
+    "Khi đọc: cũng chỉ cảnh báo, không chặn"
    ],
    "notes": "Nội dung đọc từ ngoài có thể ra lệnh cho trợ lý. Hạn chế quyền quan trọng hơn cảnh báo."
   },
@@ -268,7 +270,7 @@
    "notes": "Người viết chưa kiểm gói npm. Đây là thận trọng, không phải cáo buộc."
   },
   {
-   "title": "Đổi token lấy sự tập trung",
+   "title": "Đổi token lấy tập trung (suy luận)",
    "section": "Token và chi phí",
    "chapter": "An toàn",
    "sources": [
@@ -298,12 +300,12 @@
     "Xem hook của GSD trong settings.json",
     "Sao lưu rồi mới gỡ",
     "Tài liệu có hai tên gói khác nhau",
-    "Không chắc ai phát hành: xoá tay"
+    "Không rõ ai phát hành: xoá tay hook, tệp lệnh"
    ],
    "notes": "Chạy npx là tải mã mới từ npm. Xoá tay ít rủi ro hơn khi không chắc."
   },
   {
-   "title": "Cam kết thuộc thời kho sống",
+   "title": "Cam kết bảo mật lúc kho còn hoạt động",
    "section": "Bảo mật khi còn hoạt động",
    "chapter": "An toàn",
    "sources": [

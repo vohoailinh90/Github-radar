@@ -104,7 +104,7 @@
    "tone": "light",
    "bullets": [
     "Trợ lý đọc, sửa, chạy",
-    "Hook chuyển cho worker",
+    "Móc tự động (hook) chuyển cho worker",
     "Người ghi chú tóm lại",
     "Lưu vào SQLite",
     "Phiên sau đọc mục lục"
@@ -124,7 +124,7 @@
     "search: danh sách gọn, 50–100 token mỗi dòng",
     "timeline: chuyện trước và sau",
     "get_observations: chi tiết, 500–1.000 token mỗi mục",
-    "Lưu ý: không phải số đo tiết kiệm đầu cuối"
+    "Lưu ý: các số này không phải tổng mức tiết kiệm"
    ],
    "notes": "README nói thẳng rằng tỷ lệ này không đo độ nhớ đúng hay tiết kiệm toàn phiên. Ghi nhận sự trung thực đó, và đừng suy ra quá."
   },
@@ -156,7 +156,7 @@
    "tone": "dark",
    "bullets": [
     "Mặc định: Claude mô hình haiku",
-    "Mặc định: theo gói thuê bao",
+    "Mặc định: tốn hạn mức gói bạn đang trả",
     "Đổi được: Codex, Gemini, OpenRouter",
     "Đổi được: máy chủ tương thích OpenAI"
    ],
@@ -190,7 +190,7 @@
    "layout": "one-highlighted-sentence",
    "tone": "dark",
    "bullets": [
-    "Đoạn <private> bị loại khi tự ghi, nhưng lưu tay ở worker máy thì giữ nguyên chữ đã gửi",
+    "Đoạn trong thẻ <private> bị bỏ khi tự ghi; bạn hay trợ lý lưu tay thì vẫn giữ nguyên",
     "Chỉ che phần bạn nhớ đánh dấu",
     "Không tự nhận ra mật khẩu"
    ],
@@ -211,7 +211,7 @@
     "Thống kê: ẩn danh qua PostHog, tắt bằng một lệnh",
     "DO_NOT_TRACK: được tôn trọng",
     "Tự cập nhật: mỗi ngày kiểm một lần",
-    "Tắt: đặt một khoá trong tệp settings.json"
+    "Tắt cập nhật: đặt CLAUDE_MEM_AUTO_UPDATE là false"
    ],
    "notes": "Với công cụ đọc mọi thao tác, tự cập nhật nghĩa là tin cả bản tương lai. Trong công ty nên tắt và ghim phiên bản."
   },
@@ -228,12 +228,12 @@
     "Cài bằng npx claude-mem install hoặc plugin",
     "npm install -g chỉ cài thư viện, không gắn hook",
     "Cần Node.js; Bun được tự cài",
-    "Lệnh tải script rồi chạy thẳng: đọc trước"
+    "OpenClaw: lệnh tải script về chạy ngay, hãy đọc trước"
    ],
    "notes": "Lệnh tải và chạy thẳng dành cho OpenClaw. Với mọi lệnh kiểu đó, tải về đọc rồi mới chạy."
   },
   {
-   "title": "Ghé sổ mỗi tuần",
+   "title": "Xem lại ghi chú mỗi tuần",
    "section": "Đọc lại sổ ghi chú",
    "chapter": "Cân nhắc",
    "sources": [
@@ -318,7 +318,7 @@
    "bullets": [
     "Ghi chú sai quay lại như sự thật",
     "Mã đổi nhưng kết luận cũ còn đó",
-    "Hook, tiến trình nền, tự cập nhật: bề mặt rộng",
+    "Hook, tiến trình nền, tự cập nhật: nhiều chỗ rủi ro",
     "Chữ lạ có thể lọt vào trí nhớ"
    ],
    "notes": "Mấy điểm này áp dụng cho mọi bộ nhớ của agent, không riêng công cụ này. Cách giảm rủi ro là đọc lại và giữ phạm vi nhỏ."

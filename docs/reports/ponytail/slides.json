@@ -70,7 +70,7 @@
    "facts": [
     {
      "label": "Là gì",
-     "text": "Một prompt, 7 lệnh phụ, các hook nạp tự động"
+     "text": "Một prompt, 7 lệnh phụ, hook (đoạn lệnh tự chạy) để nạp"
     },
     {
      "label": "Phiên bản",
@@ -95,7 +95,7 @@
    ]
   },
   {
-   "title": "Năm chặng của cái thang",
+   "title": "Cái thang: dừng ở nấc đầu đủ dùng",
    "section": "Cái thang trước khi viết mã",
    "chapter": "Cái thang",
    "sources": [
@@ -125,7 +125,7 @@
    "bullets": [
     "Có cần: Yêu cầu mơ hồ thì làm bản nhỏ nhất đáp ứng việc chính",
     "Trong mã: Dùng đúng cách mã xung quanh đang dùng",
-    "Nền tảng: Nhưng thành phần riêng của dự án thắng widget gốc",
+    "Nền tảng: dùng đồ trình duyệt có sẵn; dự án có thành phần riêng thì ưu tiên",
     "Thư viện: Không thêm thư viện mới chỉ để thay vài dòng",
     "Một dòng: Dòng khó hiểu không được tính là ngắn"
    ],
@@ -146,7 +146,7 @@
     "Đừng hiểu nhầm: ví dụ đẹp, không phải mức trung bình"
    ],
    "notes": "Đây là ví dụ đẹp nhất mà dự án chọn để quảng bá, nên đừng coi là mức trung bình. Trung bình trên 39 việc, số dòng giảm khoảng một nửa, không phải ba mươi lần. Ý đáng học là thói quen nhìn xem đã có gì trước khi viết mới.",
-   "body": "Trong ví dụ của README, yêu cầu là thêm ô chọn ngày vào giao diện. Không có chỉ dẫn, trợ lý viết **335 dòng**, tự dựng cả lịch [S1]. Với Ponytail 5, trợ lý nhìn trước: dự án đã có thành phần **Input**, trình duyệt nào cũng có **ô chọn ngày**. Ghép hai thứ lại còn 10 dòng [S1]. Đây là ví dụ do dự án chọn, không phải mức trung bình."
+   "body": "Trong ví dụ của README, yêu cầu là thêm ô chọn ngày vào giao diện. Không có chỉ dẫn, trợ lý viết **335 dòng**, tự dựng cả lịch [S1]. Với Ponytail 5, trợ lý nhìn trước: dự án đã có thành phần **Input**, trình duyệt đã có sẵn **ô chọn ngày**. Ghép hai thứ lại còn 10 dòng [S1]. Đây là ví dụ do dự án chọn, không phải mức trung bình."
   },
   {
    "title": "Những thứ không được cắt",
@@ -183,7 +183,7 @@
    "notes": "Ngắn mà không kiểm thì chưa xong. Một bài test nhỏ hoặc câu tự kiểm là đủ cho logic không tầm thường. Khi chấp nhận một giới hạn, ghi ngay tại mã rằng giới hạn là gì và khi nào phải sửa. Lệnh ghi nợ giúp các lời hứa sửa sau không bị quên."
   },
   {
-   "title": "Ba mức độ",
+   "title": "Ba mức độ, và cách tắt",
    "section": "Không bao giờ cắt, và ba mức độ",
    "chapter": "Cái thang",
    "sources": [
@@ -235,7 +235,7 @@
     "Bạn gửi tin: theo dõi việc đổi mức",
     "Gọi subagent: chèn cùng quy tắc",
     "Bản đồ mã: tối đa 3 giây, tắt bằng PONYTAIL_MAP=0",
-    "Lần đầu: có thể nhờ agent đề nghị sửa statusLine"
+    "Lần đầu: agent có thể đề nghị sửa settings.json để hiện huy hiệu"
    ],
    "notes": "Đây là phần khác biệt so với chỉ chép một tệp quy tắc: plugin có mã chạy trên máy. Lúc mở phiên nó còn dựng danh sách tên hàm và lớp của dự án để trợ lý khỏi phải tìm. Cũng có một lời nhắc nhờ trợ lý đề nghị sửa tệp cấu hình; đọc kỹ trước khi đồng ý."
   },
@@ -273,7 +273,7 @@
    "bullets": [
     "Nhắc lại kế hoạch, chờ bạn đồng ý",
     "Làm trong worktree và nhánh riêng",
-    "Mở PR, trợ lý mới xem xét",
+    "Mở PR; một trợ lý khác, không đọc chuyện cũ, xem xét",
     "Sửa và trả lời từng nhận xét, tối đa 10 vòng",
     "Dừng khi sạch; bạn tự gộp"
    ],
@@ -365,7 +365,7 @@
    "bullets": [
     "-45% token: Chỉ là token đầu ra, không phải toàn bộ",
     "Điều kiện đo: Không có shell, một công cụ, tác giả tự đo",
-    "Chất lượng test: Có test thì bắt 69% lỗi cấy, không chỉ dẫn 77%",
+    "Chỗ đã có test: test của Ponytail 5 bắt 69% lỗi cấy, không chỉ dẫn 77%",
     "Chấm mù: 82 đối 106 so với không dùng gì, không đáng kể"
    ],
    "notes": "Bốn điểm này không phủ định kết quả, chỉ cho thấy giới hạn của chúng. Ponytail thắng ở chỗ viết test thường xuyên hơn, không phải từng bài kỹ hơn. Con số review một trăm phần trăm trong README người viết không tìm thấy phép đo trong các tệp kết quả."

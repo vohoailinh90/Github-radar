@@ -105,7 +105,7 @@
    "bullets": [
     "Nền tím: chuyển màu đặt sẵn",
     "Ba thẻ: đều tăm tắp",
-    "Nhãn hoa: chữ đơn cách",
+    "Nhãn in HOA: phông đơn cách",
     "Phát sáng: huy hiệu, hiệu ứng"
    ],
    "notes": "Cách chữa là thêm thông tin, không phải thêm trang trí."
@@ -122,7 +122,8 @@
    "bullets": [
     "Đề bài: giữ ngôn ngữ, bản sắc, tiếp cận",
     "Phê bình: vấn đề lớn nhất trước",
-    "Chỉ dẫn lạ: bỏ qua trong tư liệu",
+    "Câu lệnh lẫn trong tư liệu: bỏ qua",
+    "Tham khảo: xem ba trang cùng loại",
     "Điện thoại: sắp lại, không chỉ thu nhỏ"
    ],
    "notes": "Luật bỏ qua chỉ dẫn lạ là phòng tiêm lệnh."
@@ -155,7 +156,7 @@
    "tone": "dark",
    "bullets": [
     "Thiết kế: không bịa tuyên bố hay tính năng",
-    "Thiết kế: ghi rõ mẫu và đề xuất",
+    "Thiết kế: không bịa lệnh hay điều khoản",
     "Viết chữ: không bịa kết quả hay độ khẩn",
     "Viết chữ: không giả định thành công"
    ],
@@ -172,7 +173,7 @@
    "tone": "light",
    "bullets": [
     "Nút: 2 đến 4 chữ, hành động và đối tượng",
-    "Lỗi: cách sửa nhỏ nhất",
+    "Báo lỗi: đã đổi gì, cách sửa nhỏ nhất",
     "Giá: kèm điều khoản ở chỗ chọn",
     "Số: kiểm ngày, đếm, tổng"
    ],
@@ -197,7 +198,7 @@
    "notes": "Trang đầy đủ cần ít nhất tám phần, trừ khi bạn xin ít hơn."
   },
   {
-   "title": "Soát ở bốn chỗ",
+   "title": "Soát trước khi giao",
    "section": "Kiểm tra trước khi giao",
    "chapter": "Khi chạy",
    "sources": [
@@ -226,7 +227,7 @@
    "layout": "explainer",
    "tone": "dark",
    "bullets": [
-    "Chưa lên nòng: thoát ngay",
+    "Chưa bật kiểm (“lên nòng”): thoát ngay",
     "Đã lên nòng: tối đa 9,5 phút",
     "Bản ZIP gọn: không có hook"
    ],
@@ -332,7 +333,7 @@
    "bullets": [
     "Một đề bài",
     "Làm hai lần: có và không",
-    "Ba người dùng điện thoại",
+    "Nhờ ba người thử bằng điện thoại",
     "Đếm ai xong, bao lâu",
     "Đẹp mà khó dùng: bỏ"
    ],

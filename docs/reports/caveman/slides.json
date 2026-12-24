@@ -129,7 +129,7 @@
    "notes": "Đây là ví dụ được chọn để minh hoạ. Đừng suy ra câu nào cũng ngắn đi ba lần."
   },
   {
-   "title": "Mười câu hỏi, một lần chạy",
+   "title": "Token đầu ra: 10 câu, một lần chạy",
    "section": "Con số, và con số nói thẳng",
    "chapter": "Con số",
    "sources": [
@@ -140,7 +140,7 @@
    "tone": "light",
    "bullets": [
     "Không chỉ dẫn: 6.983 token",
-    "Answer concisely: 4.334 token",
+    "Dặn \"Answer concisely\" (ngắn gọn): 4.334",
     "/caveman: 4.119 token",
     "/ultracave: 2.693 token"
    ],
@@ -157,7 +157,7 @@
    "layout": "explainer",
    "tone": "dark",
    "bullets": [
-    "Thêm ở trung vị: 3%",
+    "/caveman cắt thêm: 3% (trung vị)",
     "Bản cực gọn: 35%",
     "Mẫu: 10 câu"
    ],
@@ -192,7 +192,7 @@
    "layout": "card-grid",
    "tone": "dark",
    "bullets": [
-    "Hỏi đáp cụt sẵn: quy tắc tốn hơn phần bớt",
+    "Hỏi đáp vốn đã ngắn: quy tắc có thể tốn hơn phần bớt",
     "Tính theo lượt: câu ngắn vẫn một lượt",
     "Chèn lại quy tắc: nuốt mất phần lợi",
     "Phiên agent: tiền chủ yếu ở đầu vào"
@@ -230,7 +230,7 @@
    "bullets": [
     "Riêng kỹ năng: tại máy, trừ lệnh nén tệp",
     "CLI: gửi thống kê mặc định, kèm địa chỉ IP",
-    "Auto: gửi câu yêu cầu và phần đính kèm",
+    "Auto (tự chọn mô hình): gửi yêu cầu, phần đính kèm",
     "Mô hình Cloud: cả yêu cầu đi qua dịch vụ"
    ],
    "notes": "Tắt thống kê bằng caveman telemetry off hoặc DO_NOT_TRACK bằng một. Tắt chọn mô hình tự động bằng caveman off routing."
@@ -245,7 +245,7 @@
    "layout": "one-highlighted-sentence",
    "tone": "light",
    "bullets": [
-    "Kho đệm giữ kết quả công cụ nguyên văn, nhạy cảm như chính đầu ra đó",
+    "Lớp trung gian lưu nguyên văn kết quả công cụ, hãy coi là nhạy cảm",
     "Biết nó nằm ở đâu, ai đọc được",
     "Biết cách xoá trước khi cần"
    ],
@@ -281,7 +281,7 @@
    "tone": "light",
    "bullets": [
     "Chọn năm câu có đáp án",
-    "Hỏi ba kiểu chỉ dẫn",
+    "Không dặn, dặn ngắn gọn, bật /caveman",
     "Ghi token vào và ra",
     "Chấm đáp án",
     "Không hơn thì giữ câu dặn"

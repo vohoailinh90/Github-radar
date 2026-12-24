@@ -3,7 +3,7 @@
  "pages": 21,
  "built": "2026-12-24",
  "brand_kit": null,
- "slides_json_sha256": "0c260d5972d18f48bb4061ec69e79d9eec26e429e8c756a90649ef0399e1ca94",
+ "slides_json_sha256": "806d78b32a7f8c5dc76ca4816398f5d0dd5445ee97022ac94551a2f190b179f6",
  "source": {
   "repo": "https://github.com/mvanhorn/last30days-skill",
   "commit": "d95277f2d684b4004383158cd71772e82dfd5cdb"
@@ -11,7 +11,8 @@
  "design": "Github-radar R17 / 1920x1080 / Arial + Bricolage Grotesque / cream, ink, blue, amber, teal, red (deck-style of Multiple-report)",
  "drawn_text_differences": [
   "Footer reads 'Github-radar · R17 · NN/21' instead of the Multiple-report label.",
-  "Progress dots of the gen.py footer are not drawn."
+  "Progress dots of the gen.py footer are not drawn.",
+  "Footer of the writer-suggestion slides reads 'Gợi ý của người viết · Nguồn: […]'."
  ],
  "export_caveats": [
   "Moda's export stamps a small moda.app badge on every page.",
@@ -24,7 +25,7 @@
   "pptx_pages": 21
  },
  "artifacts": {
-  "last30days-skill.pptx": "1c1b937728ab570d1b436f3035553f17922a4a18222a4947f9a60a5ffade650b"
+  "last30days-skill.pptx": "4bea587f729b6dc4634aaec02453d141841b98360cfb68b135f7e925c5abfdcf"
  },
  "status": "done"
 }

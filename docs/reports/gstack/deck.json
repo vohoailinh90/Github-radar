@@ -3,7 +3,7 @@
  "pages": 23,
  "built": "2026-12-24",
  "brand_kit": null,
- "slides_json_sha256": "9e53c943c3cdd103cc604c15263218cf00b6c53229f15a759ac173f2c5cc9974",
+ "slides_json_sha256": "679e6a901a4a9d91d3a1a36c40beb5c6fe68f8b1a00e4b5425d8fcb7f35eccae",
  "source": {
   "repo": "https://github.com/garrytan/gstack",
   "commit": "149f57294bc0e7f7f0efbcbb49c72b40f3a10afe"
@@ -11,7 +11,8 @@
  "design": "Github-radar R21 / 1920x1080 / Arial + Bricolage Grotesque / cream, ink, blue, amber, teal, red (deck-style of Multiple-report)",
  "drawn_text_differences": [
   "Footer reads 'Github-radar · R21 · NN/23' instead of the Multiple-report label.",
-  "Progress dots of the gen.py footer are not drawn."
+  "Progress dots of the gen.py footer are not drawn.",
+  "Footer of the writer-suggestion slides reads 'Gợi ý của người viết · Nguồn: […]'."
  ],
  "export_caveats": [
   "Moda's export stamps a small moda.app badge on every page.",
@@ -24,7 +25,7 @@
   "pptx_pages": 23
  },
  "artifacts": {
-  "gstack.pptx": "580dc7ff63589f9b27f550a3bbb3445c973d47fce8b04067d79c0d7cff1372bb"
+  "gstack.pptx": "df0d725594064d4c5b7ec5cdd3c1e788aa4081b4f05c6a54457461bc6e3baedc"
  },
  "status": "done"
 }

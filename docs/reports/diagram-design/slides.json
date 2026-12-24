@@ -107,7 +107,7 @@
     "Danh sách: dùng bảng hay gạch đầu dòng",
     "Trước và sau: dùng bảng",
     "Một hộp: viết thành câu",
-    "Đổi mỗi đợt: dùng Mermaid"
+    "Sơ đồ trong Git, hay đổi: dùng Mermaid"
    ],
    "notes": "Câu hỏi gác cổng: hình có dạy hơn một đoạn văn tốt không?"
   },
@@ -157,7 +157,7 @@
    "bullets": [
     "Đưa địa chỉ và xác nhận",
     "Rút màu và phông",
-    "Ánh xạ vào vai",
+    "Gán màu vào vai: nền, chữ, nhấn",
     "Kiểm tương phản",
     "Bạn duyệt rồi mới ghi"
    ],
@@ -176,7 +176,7 @@
     "Được: một tệp mở bằng bấm đúp",
     "Được: xuất SVG hoặc PNG",
     "Mất: cùng lời có thể ra bố cục khác",
-    "Mất: không kéo thả hay so khác biệt"
+    "Mất: không sửa kéo thả, khó so bản cũ mới"
    ],
    "notes": "PNG cần cài Playwright và Chromium."
   },
@@ -217,7 +217,7 @@
    "notes": "Người hiểu hệ thống vẫn phải đọc từng mũi tên."
   },
   {
-   "title": "Ba lần có thể ra mạng",
+   "title": "Khi nào gọi mạng",
    "section": "Quyền truy cập và riêng tư",
    "chapter": "Kiểm và an toàn",
    "sources": [
@@ -245,7 +245,7 @@
    "tone": "light",
    "bullets": [
     "Cài kỹ năng không tự bật máy chủ MCP",
-    "Ba việc: kiểm, xem trước, xuất",
+    "Chạy tại máy, ba việc: kiểm, xem, xuất",
     "Không ghi gì khi kiểm còn lỗi"
    ],
    "notes": "Người mới không cần nó."
@@ -261,7 +261,7 @@
    "layout": "lookup-table",
    "tone": "dark",
    "bullets": [
-    "npx skills: nhiều agent",
+    "npx skills: cài cho nhiều loại agent",
     "Plugin: Claude Code và Codex",
     "Tự cập nhật: tiện nhưng mã tự vào",
     "Ổn định: ghim commit đã xem"
@@ -269,7 +269,7 @@
    "notes": "Bản vá bảo mật vào commit mới nhất của main."
   },
   {
-   "title": "Một lần làm việc mẫu",
+   "title": "Kịch bản mẫu do người viết dựng",
    "section": "Một lần làm việc mẫu",
    "chapter": "Cân nhắc",
    "sources": [
@@ -334,7 +334,7 @@
     "Blog, slide: đáng thử",
     "Kho mã đổi hằng tuần: dùng Mermaid",
     "Người học: vẽ rồi tự sửa",
-    "Cần kín: phông hệ thống"
+    "Tệp không gọi mạng: phông hệ thống"
    ],
    "notes": "Đây là suy luận của người viết."
   },

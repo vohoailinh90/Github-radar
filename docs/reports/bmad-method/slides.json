@@ -139,7 +139,7 @@
    "layout": "card-grid",
    "tone": "light",
    "bullets": [
-    "bmad: hỏi nên chạy gì tiếp",
+    "Agent bmad: hỏi nó nên chạy gì tiếp",
     "Mary, John: phân tích và sản phẩm",
     "Sofia, Sally, Winston: phiếu, giao diện, kiến trúc",
     "Amelia: viết và kiểm mã"
@@ -147,7 +147,7 @@
    "notes": "Người mới chỉ cần nhớ cửa bmad. Vai là tệp chỉ dẫn, không phải người thật."
   },
   {
-   "title": "Epic khác story",
+   "title": "Epic (việc lớn) khác story (việc nhỏ)",
    "section": "Các vai và phiếu việc",
    "chapter": "Phương pháp",
    "sources": [
@@ -164,7 +164,7 @@
    "notes": "Phiếu trong ticket tree đóng vai đặc tả chung cho mọi phiên, theo suy luận của người viết."
   },
   {
-   "title": "Một yêu cầu mơ hồ đi qua",
+   "title": "Ví dụ: làm rõ một yêu cầu mơ hồ",
    "section": "Ví dụ: từ một yêu cầu mơ hồ",
    "chapter": "Phương pháp",
    "sources": [
@@ -208,7 +208,7 @@
    "layout": "lookup-table",
    "tone": "light",
    "bullets": [
-    "low: mã và phụ thuộc trực tiếp",
+    "low: kiểm mã và phần nó dùng trực tiếp",
     "medium: người review mới, mặc định",
     "high: bốn lượt, sửa, quét lại",
     "none: bỏ review tích hợp, vẫn chạy kiểm tra"
@@ -226,7 +226,7 @@
    "tone": "dark",
    "bullets": [
     "75 kiểm tra hành vi: đạt hết",
-    "Một mô hình: phạm vi của phép so",
+    "Phép so chỉ chạy trên một mô hình",
     "Chưa xem dữ liệu gốc"
    ],
    "notes": "Số dự án tự công bố chỉ là gợi ý. Đo trên việc của mình.",
@@ -245,7 +245,7 @@
     "Nhánh main: dừng nếu chưa được đồng ý",
     "Commit tại máy, không tự push",
     "Ghi rõ phần chưa kiểm được",
-    "Không tự đánh dấu xong"
+    "Amelia không tự đánh dấu xong, người quyết"
    ],
    "notes": "Đây là chỉ dẫn và kịch bản, không phải cô lập máy. Vẫn nên chạy ở container riêng."
   },
@@ -259,8 +259,8 @@
    "layout": "two-column-comparison",
    "tone": "dark",
    "bullets": [
-    "Nên tự: story sau khi nền tảng đã có",
-    "Nên tự: sửa lỗi phạm vi rõ",
+    "Máy tự làm: story sau khi đã có nền tảng",
+    "Máy tự làm: sau khi Sofia đã soát story của epic",
     "Nên ngồi cùng: story đầu của epic",
     "Nên ngồi cùng: kiến trúc rủi ro, giao diện"
    ],

@@ -93,7 +93,7 @@
    ]
   },
   {
-   "title": "Ba câu hỏi trước khi giao",
+   "title": "Ba câu hỏi và một phép thử",
    "section": "Một bộ slide tốt cần gì, trước cả công cụ",
    "chapter": "Bắt đầu",
    "sources": [
@@ -192,8 +192,8 @@
    "bullets": [
     "git clone: cập nhật được",
     "ZIP: không git pull",
-    "Plugin, npx: chỉ tệp kỹ năng",
-    "Kiểm ghi công: sửa là dừng"
+    "Plugin, npx: vẫn phải tự cài Python",
+    "Sửa tệp ghi công, giấy phép: kỹ năng dừng"
    ],
    "notes": "Cả ba đường vẫn cần cài phụ thuộc Python."
   },
@@ -227,7 +227,7 @@
     "Trên máy: dựng và xuất",
     "Mô hình AI: nhận nội dung tài liệu",
     "Dịch vụ bạn bật: ảnh, giọng đọc",
-    "Trung gian: thêm một bên thấy dữ liệu"
+    "Mua mô hình qua trung gian: thêm bên thấy"
    ],
    "notes": "Với dữ liệu công ty, dùng nhà cung cấp đã được duyệt."
   },
@@ -260,9 +260,9 @@
    "tone": "dark",
    "bullets": [
     "Mã dự án: MIT",
-    "Mã dự án: biểu tượng có giấy phép riêng",
-    "PyMuPDF: AGPL-3.0, cho nguồn PDF",
-    "PyMuPDF: đọc kỹ trước khi phân phối lại"
+    "Mã dự án: biểu tượng kèm theo có phép riêng",
+    "PyMuPDF (đọc PDF): giấy phép AGPL-3.0",
+    "PyMuPDF (đọc PDF): đọc kỹ trước khi phân phối lại"
    ],
    "notes": "Công ty đóng gói thành sản phẩm cần pháp lý xem."
   },
@@ -279,7 +279,7 @@
     "Báo lỗi: riêng qua email",
     "Phản hồi: xác nhận 72 giờ, hướng xử lý 7 ngày",
     "Bản vá: chỉ cho bản mới nhất",
-    "Tài liệu lạ: giữ bước duyệt quyền"
+    "Tài liệu lạ (người viết): giữ duyệt quyền"
    ],
    "notes": "Tài liệu từ ngoài có thể chứa câu ra lệnh cho agent."
   },
@@ -329,7 +329,7 @@
    "bullets": [
     "Tài liệu thành slide thường xuyên: đáng thử",
     "Ba trang một lần: không cần",
-    "Cấm đưa tài liệu ra ngoài: không",
+    "Cấm đưa tài liệu ra ngoài: không dùng",
     "Thử công bằng: so thời gian tới bản gửi được"
    ],
    "notes": "Tính cả thời gian kiểm số."
