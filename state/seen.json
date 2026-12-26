@@ -159,6 +159,11 @@
     "covered": "2026-10-16",
     "stars": 136600
   },
+  "ollama/ollama": {
+    "bucket": "ai",
+    "covered": "2026-12-26",
+    "stars": 191405
+  },
   "onehumanbeing/esp32-iphone-agent": {
     "bucket": "solutions",
     "covered": "2026-11-14",
@@ -193,5 +198,10 @@
     "bucket": "solutions",
     "covered": "2026-10-17",
     "stars": 4982
+  },
+  "walidboulanouar/freefall": {
+    "bucket": "ai",
+    "covered": "2026-12-26",
+    "stars": 43650
   }
 }

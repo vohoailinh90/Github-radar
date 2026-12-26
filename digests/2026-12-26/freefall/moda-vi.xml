@@ -1,0 +1,61 @@
+<!-- radar: Moda canvas 1200x1757; create it that size, then apply this markup -->
+<content font-family="Be Vietnam Pro">
+<background fill="#FFF6E5"/>
+<rectangle x="0" y="0" width="1200" height="343" fill="#0B1B3A"/>
+<rectangle x="0" y="343" width="1200" height="10" fill="#FF6B4A"/>
+<rectangle x="60" y="52" width="75" height="40" fill="#FFC83D" corner-radius="full"/>
+<text x="60" y="58" width="75" height="28" font-size="20" font-weight="700" color="#0B1B3A" text-align="center" line-height="1.4">AI</text>
+<text x="60" y="112" width="1080" height="135" font-size="54" font-weight="800" color="#FFFFFF" text-align="left" line-height="1.25">Điều khiển máy tính bằng giọng nói với Freefall</text>
+<text x="60" y="269" width="1080" height="34" font-size="24" font-weight="400" color="#BFD0F0" text-align="left" line-height="1.4">Trợ lý AI mã nguồn mở tự thao tác chuột và màn hình theo lệnh nói của bạn.</text>
+<text x="60" y="417" width="1080" height="48" font-size="34" font-weight="800" color="#0B1B3A" text-align="left" line-height="1.4">Các mảnh ghép</text>
+<rectangle x="60" y="483" width="480" height="145" fill="#CFF5EE" stroke="#0B1B3A" stroke-width="3" corner-radius="24"/>
+<text x="80" y="505" width="440" height="28" font-size="22" font-weight="800" color="#1F2A44" text-align="left" line-height="1.25">Ứng dụng Desktop</text>
+<text x="80" y="543" width="440" height="42" font-size="15" font-weight="400" color="#1F2A44" text-align="left" line-height="1.4">Giao diện desktop trên macOS, quản lý cấp quyền hệ thống và lắng nghe phím tắt điều khiển.</text>
+<rectangle x="660" y="483" width="480" height="145" fill="#FFD9CF" stroke="#0B1B3A" stroke-width="3" corner-radius="24"/>
+<text x="680" y="505" width="440" height="28" font-size="22" font-weight="800" color="#1F2A44" text-align="left" line-height="1.25">Brain Service</text>
+<text x="680" y="543" width="440" height="63" font-size="15" font-weight="400" color="#1F2A44" text-align="left" line-height="1.4">Dịch vụ nền xử lý logic AI, quản lý kết nối và điều phối giữa mô hình quyết định và mô hình lập kế hoạch.</text>
+<rectangle x="60" y="702" width="480" height="145" fill="#FFF0B8" stroke="#0B1B3A" stroke-width="3" corner-radius="24"/>
+<text x="80" y="724" width="440" height="28" font-size="22" font-weight="800" color="#1F2A44" text-align="left" line-height="1.25">Decision Model</text>
+<text x="80" y="762" width="440" height="42" font-size="15" font-weight="400" color="#1F2A44" text-align="left" line-height="1.4">Mô hình xử lý phán đoán nhanh để đưa ra các phản xạ thao tác tức thì.</text>
+<rectangle x="660" y="702" width="480" height="145" fill="#DDE8FF" stroke="#0B1B3A" stroke-width="3" corner-radius="24"/>
+<text x="680" y="724" width="440" height="28" font-size="22" font-weight="800" color="#1F2A44" text-align="left" line-height="1.25">Planner Model</text>
+<text x="680" y="762" width="440" height="63" font-size="15" font-weight="400" color="#1F2A44" text-align="left" line-height="1.4">Mô hình ngôn ngữ lớn (OpenAI, Claude, Gemini hoặc Ollama) chịu trách nhiệm lập kế hoạch các bước hành động.</text>
+<line x1="540" y1="555.5" x2="660" y2="555.5" stroke="#FF6B4A" stroke-width="5" arrow-end="triangle" pointer-length="14" pointer-width="14"/>
+<line x1="900" y1="628" x2="900" y2="665" stroke="#FF6B4A" stroke-width="5"/>
+<line x1="900" y1="665" x2="300" y2="665" stroke="#FF6B4A" stroke-width="5"/>
+<line x1="300" y1="665" x2="300" y2="702" stroke="#FF6B4A" stroke-width="5" arrow-end="triangle" pointer-length="14" pointer-width="14"/>
+<line x1="900" y1="628" x2="900" y2="702" stroke="#FF6B4A" stroke-width="5" arrow-end="triangle" pointer-length="14" pointer-width="14"/>
+<text x="60" y="929" width="1080" height="48" font-size="34" font-weight="800" color="#0B1B3A" text-align="left" line-height="1.4">Nó chạy như thế nào</text>
+<rectangle x="60" y="995" width="520" height="175" fill="#CFF5EE" stroke="#0B1B3A" stroke-width="3" corner-radius="24"/>
+<rectangle x="82" y="1017" width="56" height="56" corner-radius="full" fill="#0B1B3A" text="1" font-size="28" font-weight="800" color="#FFFFFF"/>
+<text x="154" y="1017" width="404" height="55" font-size="22" font-weight="800" color="#1F2A44" text-align="left" line-height="1.25">Truyền trực tiếp hình ảnh và âm thanh</text>
+<text x="154" y="1080" width="404" height="68" font-size="16" font-weight="400" color="#1F2A44" text-align="left" line-height="1.4">Freefall truyền phát luồng màn hình và giọng nói của người dùng theo thời gian thực ngay khi bạn bắt đầu nói.</text>
+<line x1="584" y1="1082.5" x2="616" y2="1082.5" stroke="#FF6B4A" stroke-width="5" arrow-end="triangle" pointer-length="14" pointer-width="14"/>
+<rectangle x="620" y="995" width="520" height="175" fill="#FFD9CF" stroke="#0B1B3A" stroke-width="3" corner-radius="24"/>
+<rectangle x="642" y="1017" width="56" height="56" corner-radius="full" fill="#0B1B3A" text="2" font-size="28" font-weight="800" color="#FFFFFF"/>
+<text x="714" y="1017" width="404" height="28" font-size="22" font-weight="800" color="#1F2A44" text-align="left" line-height="1.25">Tách lớp quyết định nhanh</text>
+<text x="714" y="1053" width="404" height="68" font-size="16" font-weight="400" color="#1F2A44" text-align="left" line-height="1.4">Hệ thống chuyển các phán đoán tức thì cho một mô hình phản xạ nhanh, giúp giảm tải công việc cho mô hình lớn.</text>
+<rectangle x="60" y="1194" width="520" height="148" fill="#FFF0B8" stroke="#0B1B3A" stroke-width="3" corner-radius="24"/>
+<rectangle x="82" y="1216" width="56" height="56" corner-radius="full" fill="#0B1B3A" text="3" font-size="28" font-weight="800" color="#FFFFFF"/>
+<text x="154" y="1216" width="404" height="28" font-size="22" font-weight="800" color="#1F2A44" text-align="left" line-height="1.25">Lập kế hoạch hành động</text>
+<text x="154" y="1252" width="404" height="68" font-size="16" font-weight="400" color="#1F2A44" text-align="left" line-height="1.4">Mô hình ngôn ngữ lớn tiếp nhận dữ liệu ngữ cảnh để phân tích giao diện và lên kế hoạch các thao tác cần thực hiện.</text>
+<line x1="584" y1="1268" x2="616" y2="1268" stroke="#FF6B4A" stroke-width="5" arrow-end="triangle" pointer-length="14" pointer-width="14"/>
+<rectangle x="620" y="1194" width="520" height="148" fill="#DDE8FF" stroke="#0B1B3A" stroke-width="3" corner-radius="24"/>
+<rectangle x="642" y="1216" width="56" height="56" corner-radius="full" fill="#0B1B3A" text="4" font-size="28" font-weight="800" color="#FFFFFF"/>
+<text x="714" y="1216" width="404" height="28" font-size="22" font-weight="800" color="#1F2A44" text-align="left" line-height="1.25">Thực thi và cơ chế an toàn</text>
+<text x="714" y="1252" width="404" height="68" font-size="16" font-weight="400" color="#1F2A44" text-align="left" line-height="1.4">Tự động kích hoạt sự kiện chuột/phím theo kế hoạch; chạm chuột hoặc nhấn phím Esc hai lần sẽ lập tức dừng lại.</text>
+<text x="60" y="1424" width="1080" height="48" font-size="34" font-weight="800" color="#0B1B3A" text-align="left" line-height="1.4">Học được gì từ thiết kế này</text>
+<rectangle x="60" y="1490" width="340" height="152" fill="#0B1B3A" corner-radius="20"/>
+<line x1="90.8" y1="1530.8" x2="97.6" y2="1538" stroke="#FFC83D" stroke-width="5"/>
+<line x1="97.6" y1="1538" x2="110" y2="1522.8" stroke="#FFC83D" stroke-width="5"/>
+<text x="136" y="1510" width="244" height="112" font-size="16" font-weight="400" color="#FFFFFF" text-align="left" line-height="1.4">Mô hình kiến trúc kết hợp: dùng mô hình phản xạ nhanh đi kèm mô hình lớn lập kế hoạch để tối ưu độ trễ.</text>
+<rectangle x="430" y="1490" width="340" height="152" fill="#0B1B3A" corner-radius="20"/>
+<line x1="460.8" y1="1530.8" x2="467.6" y2="1538" stroke="#FFC83D" stroke-width="5"/>
+<line x1="467.6" y1="1538" x2="480" y2="1522.8" stroke="#FFC83D" stroke-width="5"/>
+<text x="506" y="1510" width="244" height="112" font-size="16" font-weight="400" color="#FFFFFF" text-align="left" line-height="1.4">Quy trình chạy thử an toàn (dry run) nhằm hiển thị các bước dự định trước khi cho AI thao tác thật.</text>
+<rectangle x="800" y="1490" width="340" height="152" fill="#0B1B3A" corner-radius="20"/>
+<line x1="830.8" y1="1530.8" x2="837.6" y2="1538" stroke="#FFC83D" stroke-width="5"/>
+<line x1="837.6" y1="1538" x2="850" y2="1522.8" stroke="#FFC83D" stroke-width="5"/>
+<text x="876" y="1510" width="244" height="90" font-size="16" font-weight="400" color="#FFFFFF" text-align="left" line-height="1.4">Cách quản lý và chẩn đoán quyền ứng dụng desktop trên hệ điều hành macOS qua tệp JSON readiness.</text>
+<text x="60" y="1694" width="1080" height="23" font-size="16" font-weight="400" color="#5B6478" text-align="left" line-height="1.4">Nguồn dữ kiện: walidboulanouar/freefall · Giấy phép: MIT · 43.650 sao · Quét ngày 2026-12-26</text>
+</content>

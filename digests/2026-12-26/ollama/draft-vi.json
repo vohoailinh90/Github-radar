@@ -1,0 +1,352 @@
+{
+  "draft": {
+    "analogy": "Giống như việc bạn mua một cỗ máy phát điện mini về nhà để tự chủ nguồn điện thay vì phụ thuộc hoàn toàn vào điện lưới quốc gia.",
+    "caveats": [
+      "Yêu cầu máy tính có cấu hình phần cứng (RAM/GPU) đủ mạnh để chạy các mô hình lớn.",
+      "Cần có kết nối internet để tải xuống các mô hình ngôn ngữ lần đầu tiên."
+    ],
+    "facebook": {
+      "caption": "Chạy AI ngay trên máy tính của bạn với Ollama một cách riêng tư và bảo mật!",
+      "hashtags": [
+        "#ollama",
+        "#ai",
+        "#localai",
+        "#developer"
+      ]
+    },
+    "glossary": [
+      {
+        "meaning": "Mô hình ngôn ngữ lớn được huấn luyện để hiểu và tạo ra văn bản như con người.",
+        "term": "LLM"
+      },
+      {
+        "meaning": "Phương thức giao tiếp giữa các ứng dụng thông qua giao thức HTTP.",
+        "term": "REST API"
+      }
+    ],
+    "guide": {
+      "next": [
+        "Tích hợp Ollama vào Python hoặc JavaScript",
+        "Kết nối với các ứng dụng trợ lý cá nhân như OpenClaw"
+      ],
+      "outcome": "Cài đặt thành công Ollama trên máy tính, chạy thử mô hình Gemma 4 và trò chuyện trực tiếp qua dòng lệnh.",
+      "requirements": [
+        {
+          "detail": "Chọn trình cài đặt phù hợp với hệ điều hành bạn đang sử dụng.",
+          "evidence": "README",
+          "item": "Hệ điều hành macOS, Windows hoặc Linux",
+          "link_ref": null
+        },
+        {
+          "detail": "Có thể sử dụng image chính thức từ Docker Hub.",
+          "evidence": "README",
+          "item": "Docker (Tùy chọn)",
+          "link_ref": 5
+        }
+      ],
+      "steps": [
+        {
+          "commands": [
+            "curl -fsSL https://ollama.com/install.sh | sh"
+          ],
+          "do": [
+            "Mở Terminal trên máy tính của bạn.",
+            "Chạy câu lệnh tải và cài đặt tự động."
+          ],
+          "evidence": "README",
+          "expect": "",
+          "if_fails": "",
+          "link_ref": null,
+          "snippet_ref": null,
+          "title": "Tải và cài đặt Ollama trên macOS",
+          "why": "Cài đặt phần mềm Ollama lên máy tính macOS của bạn."
+        },
+        {
+          "commands": [
+            "irm https://ollama.com/install.ps1 | iex"
+          ],
+          "do": [
+            "Mở PowerShell trên máy tính của bạn.",
+            "Chạy câu lệnh cài đặt tự động."
+          ],
+          "evidence": "README",
+          "expect": "",
+          "if_fails": "",
+          "link_ref": null,
+          "snippet_ref": null,
+          "title": "Tải và cài đặt Ollama trên Windows",
+          "why": "Cài đặt phần mềm Ollama lên máy tính Windows của bạn."
+        },
+        {
+          "commands": [
+            "ollama run gemma4"
+          ],
+          "do": [
+            "Kết nối internet để tải mô hình về máy.",
+            "Mở terminal và nhập lệnh chạy mô hình."
+          ],
+          "evidence": "README",
+          "expect": "",
+          "if_fails": "",
+          "link_ref": null,
+          "snippet_ref": null,
+          "title": "Chạy mô hình Gemma 4",
+          "why": "Khởi động và trò chuyện trực tiếp với mô hình AI Gemma 4."
+        }
+      ],
+      "troubleshooting": [],
+      "verify": "Bạn có thể gửi câu hỏi tới mô hình AI chạy cục bộ và nhận câu trả lời ngay trên terminal của mình."
+    },
+    "hook": "Khám phá cách chạy các AI model mạnh mẽ ngay trên máy tính của bạn một cách riêng tư.",
+    "how_it_works": {
+      "components": [
+        {
+          "evidence": "README",
+          "icon": "terminal",
+          "name": "CLI",
+          "role": "Giao diện dòng lệnh để quản lý và chạy mô hình"
+        },
+        {
+          "evidence": "README",
+          "icon": "server",
+          "name": "REST API",
+          "role": "Giao diện lập trình ứng dụng để kết nối với mã nguồn"
+        },
+        {
+          "evidence": "README",
+          "icon": "cpu",
+          "name": "Backend llama.cpp",
+          "role": "Công cụ cốt lõi chạy suy luận mô hình AI"
+        }
+      ],
+      "flow": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "steps": [
+        {
+          "evidence": "README",
+          "text": "Ollama cho phép tải xuống và lưu trữ các mô hình ngôn ngữ lớn trực tiếp trên thiết bị cục bộ.",
+          "title": "Quản lý mô hình"
+        },
+        {
+          "evidence": "README",
+          "text": "Cung cấp câu lệnh đơn giản để khởi chạy, tương tác và tích hợp mô hình vào các ứng dụng khác.",
+          "title": "Giao diện dòng lệnh"
+        },
+        {
+          "evidence": "README",
+          "text": "Mở REST API tại cổng cục bộ để các ứng dụng bên ngoài có thể gửi yêu cầu trò chuyện dễ dàng.",
+          "title": "Hỗ trợ API"
+        }
+      ]
+    },
+    "learn": [
+      "Cách cài đặt và vận hành một mô hình AI cục bộ trên thiết bị của bạn",
+      "Cách tải xuống các mô hình ngôn ngữ lớn yêu cầu kết nối internet",
+      "Cách gọi API giao tiếp với mô hình AI từ ứng dụng Python hoặc JavaScript",
+      "Cách tích hợp Ollama vào các trợ lý dòng lệnh và ứng dụng"
+    ],
+    "one_liner": "Công cụ giúp bạn cài đặt, chạy và quản lý các mô hình ngôn ngữ lớn như Gemma, Llama ngay trên máy tính cục bộ một cách bảo mật.",
+    "problem": "Nhiều nhân viên văn phòng và lập trình viên muốn sử dụng AI nhưng ngại việc dữ liệu cá nhân bị gửi lên máy chủ bên ngoài. Họ cần một giải pháp chạy mô hình AI ngay trên thiết bị của mình mà không mất chi phí hay lộ thông tin.",
+    "title": "Chạy mô hình ngôn ngữ lớn cục bộ với Ollama",
+    "who_for": [
+      "Nhân viên văn phòng muốn tìm hiểu về AI riêng tư",
+      "Lập trình viên muốn tích hợp LLM cục bộ vào ứng dụng"
+    ]
+  },
+  "facts": {
+    "blocks": [
+      [
+        "",
+        "curl http://localhost:11434/api/chat -d '{\n  \"model\": \"gemma4\",\n  \"messages\": [{\n    \"role\": \"user\",\n    \"content\": \"Why is the sky blue?\"\n  }],\n  \"stream\": false\n}'"
+      ],
+      [
+        "python",
+        "from ollama import chat\n\nresponse = chat(model='gemma4', messages=[\n  {\n    'role': 'user',\n    'content': 'Why is the sky blue?',\n  },\n])\nprint(response.message.content)"
+      ],
+      [
+        "javascript",
+        "import ollama from \"ollama\";\n\nconst response = await ollama.chat({\n  model: \"gemma4\",\n  messages: [{ role: \"user\", content: \"Why is the sky blue?\" }],\n});\nconsole.log(response.message.content);"
+      ]
+    ],
+    "bucket": "ai",
+    "forks": 19892,
+    "full_name": "ollama/ollama",
+    "language": "Go",
+    "license": "MIT",
+    "links": [
+      [
+        "ollama.com",
+        "https://ollama.com/install.sh"
+      ],
+      [
+        "download manually",
+        "https://ollama.com/download/Ollama.dmg"
+      ],
+      [
+        "ollama.com",
+        "https://ollama.com/install.ps1"
+      ],
+      [
+        "download manually",
+        "https://ollama.com/download/OllamaSetup.exe"
+      ],
+      [
+        "Manual install instructions",
+        "https://docs.ollama.com/linux#manual-install"
+      ],
+      [
+        "Ollama Docker image",
+        "https://hub.docker.com/r/ollama/ollama"
+      ],
+      [
+        "ollama-python",
+        "https://github.com/ollama/ollama-python"
+      ],
+      [
+        "ollama-js",
+        "https://github.com/ollama/ollama-js"
+      ],
+      [
+        "Claude Code",
+        "https://docs.ollama.com/integrations/claude-code"
+      ],
+      [
+        "Codex",
+        "https://docs.ollama.com/integrations/codex"
+      ],
+      [
+        "Copilot CLI",
+        "https://docs.ollama.com/integrations/copilot-cli"
+      ],
+      [
+        "DeepSeek Harness",
+        "https://docs.ollama.com/integrations/deepseek-harness"
+      ],
+      [
+        "Droid",
+        "https://docs.ollama.com/integrations/droid"
+      ],
+      [
+        "OpenCode",
+        "https://docs.ollama.com/integrations/opencode"
+      ],
+      [
+        "OpenClaw",
+        "https://docs.ollama.com/integrations/openclaw"
+      ],
+      [
+        "Google Cloud",
+        "https://cloud.google.com/run/docs/tutorials/gpu-gemma2-with-ollama"
+      ],
+      [
+        "Fly.io",
+        "https://fly.io/docs/python/do-more/add-ollama/"
+      ],
+      [
+        "Koyeb",
+        "https://www.koyeb.com/deploy/ollama"
+      ],
+      [
+        "Harbor",
+        "https://github.com/av/harbor"
+      ],
+      [
+        "Pacman",
+        "https://archlinux.org/packages/extra/x86_64/ollama/"
+      ],
+      [
+        "Homebrew",
+        "https://formulae.brew.sh/formula/ollama"
+      ],
+      [
+        "Helm Chart",
+        "https://artifacthub.io/packages/helm/ollama-helm/ollama"
+      ],
+      [
+        "Gentoo",
+        "https://github.com/gentoo/gentoo/tree/master/sci-ml/ollama"
+      ],
+      [
+        "Flox",
+        "https://flox.dev/blog/ollama-part-one"
+      ],
+      [
+        "Guix channel",
+        "https://codeberg.org/tusharhero/ollama-guix"
+      ],
+      [
+        "Gemma 4",
+        "https://ollama.com/library/gemma4"
+      ],
+      [
+        "ollama.com/library",
+        "https://ollama.com/library"
+      ],
+      [
+        "quickstart guide",
+        "https://docs.ollama.com/quickstart"
+      ],
+      [
+        "localhost:11434",
+        "http://localhost:11434/api/chat"
+      ],
+      [
+        "API documentation",
+        "https://docs.ollama.com/api"
+      ],
+      [
+        "llama.cpp",
+        "https://github.com/ggml-org/llama.cpp"
+      ],
+      [
+        "aichat",
+        "https://github.com/sigoden/aichat"
+      ],
+      [
+        "oterm",
+        "https://github.com/ggozad/oterm"
+      ],
+      [
+        "gollama",
+        "https://github.com/sammcj/gollama"
+      ],
+      [
+        "tlm",
+        "https://github.com/yusufcanb/tlm"
+      ],
+      [
+        "tenere",
+        "https://github.com/pythops/tenere"
+      ],
+      [
+        "ParLlama",
+        "https://github.com/paulrobello/parllama"
+      ],
+      [
+        "llm-ollama",
+        "https://github.com/taketwo/llm-ollama"
+      ],
+      [
+        "Datasette's LLM CLI",
+        "https://llm.datasette.io/en/stable/"
+      ],
+      [
+        "ShellOracle",
+        "https://github.com/djcopley/ShellOracle"
+      ]
+    ],
+    "scanned": "2026-12-26",
+    "stars": 191405,
+    "url": "https://github.com/ollama/ollama"
+  },
+  "lang": "vi",
+  "position": 2
+}

@@ -1,0 +1,269 @@
+{
+  "draft": {
+    "analogy": "Giống như bạn ngồi cạnh một trợ lý: bạn chỉ cần nói to việc cần làm, trợ lý sẽ nhìn vào màn hình và dùng chuột, bàn phím để thực hiện thay bạn.",
+    "caveats": [
+      "Chỉ hỗ trợ hệ điều hành macOS 14 trở lên trên máy Mac dùng chip Apple silicon; chip Intel không được hỗ trợ.",
+      "Phiên bản dành cho Windows và Linux hiện mới chỉ ở giai đoạn thử nghiệm (preview).",
+      "Bản cài đặt Mac chưa được ký số Apple Developer ID chính thức (ad-hoc signed)."
+    ],
+    "facebook": {
+      "caption": "Điều khiển máy tính bằng giọng nói với trợ lý AI mã nguồn mở Freefall!\nChỉ cần nói, AI sẽ nhìn màn hình và bấm chuột thay bạn.\nTương thích với OpenAI, Claude, Gemini hoặc chạy local qua Ollama.\nCó chế độ dry run an toàn trước khi thao tác thật.\nHỗ trợ macOS Apple silicon từ macOS 14 trở lên.",
+      "hashtags": [
+        "Freefall",
+        "AIAgent",
+        "OpenSource",
+        "ComputerUse",
+        "MacOS"
+      ]
+    },
+    "glossary": [
+      {
+        "meaning": "Chế độ chạy thử mô phỏng các bước thao tác dự kiến trên màn hình mà không thực sự nhấn chuột hay gõ phím.",
+        "term": "Dry run"
+      },
+      {
+        "meaning": "Dòng vi xử lý kiến trúc ARM do Apple tự phát triển cho máy Mac (như M1, M2, M3, M4).",
+        "term": "Apple silicon"
+      }
+    ],
+    "guide": {
+      "next": [
+        "Thử nghiệm chuyển từ chế độ dry run sang thực thi trực tiếp (nhấn Esc hai lần trong 1 giây để dừng khẩn cấp).",
+        "Kết nối mô hình mã nguồn mở chạy offline qua Ollama trên máy."
+      ],
+      "outcome": "Cài đặt thành công ứng dụng trên macOS, kết nối mô hình AI và chạy thử lệnh điều khiển màn hình qua giọng nói hoặc văn bản ở chế độ an toàn.",
+      "requirements": [
+        {
+          "detail": "Yêu cầu máy Mac chạy chip Apple silicon; chip Intel không được hỗ trợ.",
+          "evidence": "README",
+          "item": "Máy Mac chạy macOS 14 trở lên",
+          "link_ref": null
+        },
+        {
+          "detail": "API key của OpenAI, Anthropic, Google Gemini, OpenRouter, hoặc chọn chế độ Demo (không cần key) hay Ollama trên máy.",
+          "evidence": "README",
+          "item": "Khóa API mô hình hoặc tài khoản Ollama",
+          "link_ref": null
+        }
+      ],
+      "steps": [
+        {
+          "commands": [
+            "curl -fsSL https://walidboulanouar.github.io/freefall/install.sh | sh"
+          ],
+          "do": [
+            "Mở ứng dụng Terminal trên macOS.",
+            "Chạy lệnh cài đặt tự động từ nguồn chính thức."
+          ],
+          "evidence": "README",
+          "expect": "Ứng dụng được cài đặt và tự động mở lên.",
+          "if_fails": "",
+          "link_ref": 5,
+          "snippet_ref": null,
+          "title": "Cài đặt ứng dụng bằng một dòng lệnh",
+          "why": "Tải và cài đặt tự động tệp ứng dụng sau khi đối chiếu mã băm SHA-256 an toàn mà không cần quyền sudo."
+        },
+        {
+          "commands": [],
+          "do": [
+            "Trong cửa sổ mở lên, chọn nhà cung cấp mô hình và dán khóa API, hoặc chọn Demo (không cần key) hay Local (Ollama).",
+            "Đọc điều khoản gửi dữ liệu và chấp nhận.",
+            "Vào System Settings > Privacy & Security, bật ứng dụng tại Screen & System Audio Recording, Accessibility, và Microphone. Sau khi bật Screen Recording, chọn Quit & Reopen."
+          ],
+          "evidence": "README",
+          "expect": "",
+          "if_fails": "",
+          "link_ref": null,
+          "snippet_ref": null,
+          "title": "Cấu hình quyền và chọn mô hình AI",
+          "why": "Cấp quyền truy cập màn hình, trợ năng, micro và thiết lập mô hình để ứng dụng có thể xử lý lệnh."
+        },
+        {
+          "commands": [
+            "cat ~/Library/Application\\ Support/Freefall/readiness.json   # an empty problems list when ready"
+          ],
+          "do": [
+            "Mở Terminal và đọc nội dung tệp kiểm tra trạng thái."
+          ],
+          "evidence": "README",
+          "expect": "Danh sách problems rỗng khi hệ thống đã sẵn sàng.",
+          "if_fails": "Nếu yêu cầu không thực hiện được, thẻ thông báo sẽ nêu rõ quyền còn thiếu và trang cài đặt cần mở.",
+          "link_ref": null,
+          "snippet_ref": null,
+          "title": "Kiểm tra trạng thái sẵn sàng của ứng dụng",
+          "why": "Đảm bảo các quyền hệ thống và thiết lập mô hình đã hợp lệ trước khi sử dụng."
+        },
+        {
+          "commands": [],
+          "do": [
+            "Giữ phím tắt nói (mặc định là ⌃Space) và nói yêu cầu, hoặc nhấn biểu tượng trên thanh menu bar để nhập lệnh chữ.",
+            "Quan sát các bước dự kiến thao tác được hiển thị trên màn hình thật ở chế độ dry run."
+          ],
+          "evidence": "README",
+          "expect": "Freefall lập kế hoạch các bước và hiển thị vị trí dự kiến thao tác mà không click chuột thật.",
+          "if_fails": "",
+          "link_ref": null,
+          "snippet_ref": null,
+          "title": "Ra lệnh thao tác ở chế độ chạy thử",
+          "why": "Xác nhận trợ lý hiểu lệnh và hiển thị vị trí định bấm chuột mà không gây xáo trộn màn hình thực tế."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "evidence": "README",
+          "fix": "Mở System Settings > Privacy & Security và bấm Open Anyway (hoặc trên macOS 14 nhấn chuột phải vào ứng dụng rồi chọn Open).",
+          "problem": "Mở tệp DMG bị macOS chặn và thông báo không thể kiểm tra ứng dụng."
+        }
+      ],
+      "verify": "Nhấn giữ ⌃Space nói lệnh hoặc gõ lệnh từ thanh menu bar, Freefall hiển thị các bước dự định hành động trên màn hình mà không báo lỗi thiếu quyền."
+    },
+    "hook": "Trợ lý AI mã nguồn mở tự thao tác chuột và màn hình theo lệnh nói của bạn.",
+    "how_it_works": {
+      "components": [
+        {
+          "evidence": "README",
+          "icon": "monitor",
+          "name": "Ứng dụng Desktop",
+          "role": "Giao diện desktop trên macOS, quản lý cấp quyền hệ thống và lắng nghe phím tắt điều khiển."
+        },
+        {
+          "evidence": "README",
+          "icon": "brain",
+          "name": "Brain Service",
+          "role": "Dịch vụ nền xử lý logic AI, quản lý kết nối và điều phối giữa mô hình quyết định và mô hình lập kế hoạch."
+        },
+        {
+          "evidence": "README",
+          "icon": "zap",
+          "name": "Decision Model",
+          "role": "Mô hình xử lý phán đoán nhanh để đưa ra các phản xạ thao tác tức thì."
+        },
+        {
+          "evidence": "README",
+          "icon": "cpu",
+          "name": "Planner Model",
+          "role": "Mô hình ngôn ngữ lớn (OpenAI, Claude, Gemini hoặc Ollama) chịu trách nhiệm lập kế hoạch các bước hành động."
+        }
+      ],
+      "flow": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "steps": [
+        {
+          "evidence": "README",
+          "text": "Freefall truyền phát luồng màn hình và giọng nói của người dùng theo thời gian thực ngay khi bạn bắt đầu nói.",
+          "title": "Truyền trực tiếp hình ảnh và âm thanh"
+        },
+        {
+          "evidence": "README",
+          "text": "Hệ thống chuyển các phán đoán tức thì cho một mô hình phản xạ nhanh, giúp giảm tải công việc cho mô hình lớn.",
+          "title": "Tách lớp quyết định nhanh"
+        },
+        {
+          "evidence": "README",
+          "text": "Mô hình ngôn ngữ lớn tiếp nhận dữ liệu ngữ cảnh để phân tích giao diện và lên kế hoạch các thao tác cần thực hiện.",
+          "title": "Lập kế hoạch hành động"
+        },
+        {
+          "evidence": "README",
+          "text": "Tự động kích hoạt sự kiện chuột/phím theo kế hoạch; chạm chuột hoặc nhấn phím Esc hai lần sẽ lập tức dừng lại.",
+          "title": "Thực thi và cơ chế an toàn"
+        }
+      ]
+    },
+    "learn": [
+      "Mô hình kiến trúc kết hợp: dùng mô hình phản xạ nhanh đi kèm mô hình lớn lập kế hoạch để tối ưu độ trễ.",
+      "Quy trình chạy thử an toàn (dry run) nhằm hiển thị các bước dự định trước khi cho AI thao tác thật.",
+      "Cách quản lý và chẩn đoán quyền ứng dụng desktop trên hệ điều hành macOS qua tệp JSON readiness."
+    ],
+    "one_liner": "Freefall là agent điều khiển màn hình và nhận lệnh giọng nói trên máy tính, tương thích với OpenAI, Anthropic, Google Gemini, OpenRouter hoặc mô hình chạy cục bộ.",
+    "problem": "Người dùng thường mất nhiều thời gian thực hiện các tác vụ lặp đi lặp lại trên máy tính bằng chuột và phím. Các trợ lý AI thông thường chỉ tạo văn bản trò chuyện chứ không trực tiếp nhìn màn hình và bấm chuột thao tác thay bạn.",
+    "title": "Điều khiển máy tính bằng giọng nói với Freefall",
+    "who_for": [
+      "Người dùng macOS muốn tự động hóa tác vụ trên màn hình bằng giọng nói thay vì bấm chuột thủ công.",
+      "Lập trình viên muốn thử nghiệm công nghệ agent điều khiển máy tính (computer-use) đa mô hình.",
+      "Người làm việc văn phòng cần công cụ hỗ trợ thao tác nhanh mà vẫn kiểm soát được tính minh bạch dữ liệu."
+    ]
+  },
+  "facts": {
+    "bucket": "ai",
+    "forks": 7262,
+    "full_name": "walidboulanouar/freefall",
+    "language": "Python",
+    "license": "MIT",
+    "links": [
+      [
+        "https://walidboulanouar.github.io/freefall",
+        "https://walidboulanouar.github.io/freefall/"
+      ],
+      [
+        "walidboulanouar.github.io",
+        "https://walidboulanouar.github.io/freefall"
+      ],
+      [
+        "an issue",
+        "https://github.com/walidboulanouar/freefall/issues"
+      ],
+      [
+        "github.com",
+        "https://github.com/walidboulanouar/freefall/releases/latest/download/Freefall-macOS.dmg"
+      ],
+      [
+        "Star looot on GitHub",
+        "https://github.com/loootai/looot"
+      ],
+      [
+        "walidboulanouar.github.io",
+        "https://walidboulanouar.github.io/freefall/install.sh"
+      ],
+      [
+        "uv",
+        "https://docs.astral.sh/uv/"
+      ],
+      [
+        "GitHub CLI",
+        "https://cli.github.com/"
+      ],
+      [
+        "github.com",
+        "https://github.com/walidboulanouar/freefall/actions/workflows/ci.yml?query=branch%3Amain+event%3Apush"
+      ],
+      [
+        "github.com",
+        "https://github.com/walidboulanouar/freefall/releases/latest"
+      ],
+      [
+        "github.com",
+        "https://github.com/walidboulanouar/freefall/releases"
+      ],
+      [
+        "freefall.run",
+        "https://freefall.run"
+      ],
+      [
+        "https://github.com/walidboulanouar/freefall",
+        "https://github.com/walidboulanouar/freefall"
+      ]
+    ],
+    "scanned": "2026-12-26",
+    "shells": {
+      "(Get-FileHash Freefall-windows-x64.msi -Algorithm SHA256).Hash": "powershell",
+      "Select-String -Path SHA256SUMS -Pattern Freefall-windows-x64.msi -SimpleMatch": "powershell"
+    },
+    "stars": 43650,
+    "url": "https://github.com/walidboulanouar/freefall"
+  },
+  "lang": "vi",
+  "position": 1
+}

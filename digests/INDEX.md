@@ -1,5 +1,6 @@
 # Digests
 
+- [2026-12-26](2026-12-26/README.md) — freefall, ollama
 - [2026-12-23](2026-12-23/README.md) — jeecgboot
 - [2026-12-19](2026-12-19/README.md) — jeecgboot
 - [2026-12-16](2026-12-16/README.md) — jeecgboot, mdldm-maitian
