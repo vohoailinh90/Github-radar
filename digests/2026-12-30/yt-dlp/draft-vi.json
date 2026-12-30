@@ -1,0 +1,367 @@
+{
+  "draft": {
+    "analogy": "Nó giống như một chiếc xe chuyên dụng liên tục được nâng cấp linh kiện định kỳ để chạy vừa mọi loại địa hình đường sá khác nhau.",
+    "caveats": [
+      "Bản stable có thể bị lỗi khi các trang web nguồn thay đổi cơ chế tải",
+      "Bộ tự cập nhật bị giới hạn rate limit của GitHub REST API nếu dùng chung IP",
+      "Các bản dựng nhị phân đóng gói PyInstaller chịu ràng buộc giấy phép GPLv3+"
+    ],
+    "facebook": {
+      "caption": "yt-dlp: Công cụ dòng lệnh tải audio và video đa năng\n\n- Hỗ trợ hàng ngàn trang web khác nhau\n- Đa dạng kênh phát hành: stable, nightly, master\n- Tự cập nhật linh hoạt qua lệnh CLI\n- Chạy trên Windows, MacOS và Linux",
+      "hashtags": [
+        "ytdlp",
+        "cli",
+        "python",
+        "opensource"
+      ]
+    },
+    "glossary": [
+      {
+        "meaning": "Bản phát hành tạo tự động vào cuối ngày khi có commit mới, được khuyến nghị dùng thường xuyên",
+        "term": "nightly"
+      },
+      {
+        "meaning": "Cơ chế của Python cho phép nạp và thực thi trực tiếp mã nguồn từ một tệp nén zip",
+        "term": "zipimport"
+      },
+      {
+        "meaning": "Kênh cung cấp bản dựng canary cập nhật ngay sau mỗi commit đẩy lên nhánh master",
+        "term": "master channel"
+      }
+    ],
+    "guide": {
+      "next": [
+        "Quay lại bản stable khi cần bằng lệnh yt-dlp --update-to stable",
+        "Chuyển về phiên bản phát hành cụ thể bằng cờ --update-to [CHANNEL@]TAG"
+      ],
+      "outcome": "Cài đặt thành công yt-dlp trên máy, nắm vững cách tự động cập nhật và chuyển đổi giữa các kênh phát hành stable, nightly và master.",
+      "requirements": [
+        {
+          "detail": "Cần thiết nếu dùng bản zipimport hoặc cài đặt thông qua pip",
+          "evidence": "README",
+          "item": "Python",
+          "link_ref": null
+        },
+        {
+          "detail": "Windows (Win10+), MacOS (10.15+), hoặc Linux (glibc 2.17+ / musl 1.2+)",
+          "evidence": "README",
+          "item": "Hệ điều hành tương thích",
+          "link_ref": null
+        }
+      ],
+      "steps": [
+        {
+          "commands": [
+            "python -m pip install -U --pre \"yt-dlp[pin,pin-curl-cffi]\""
+          ],
+          "do": [
+            "Mở terminal trên máy tính.",
+            "Chạy lệnh cài đặt bản nightly phát triển từ PyPI."
+          ],
+          "evidence": "README",
+          "expect": "",
+          "if_fails": "",
+          "link_ref": null,
+          "snippet_ref": null,
+          "title": "Cài đặt gói phát triển yt-dlp",
+          "why": "Cài đặt bản phát triển mới nhất của yt-dlp vào hệ thống qua trình quản lý pip."
+        },
+        {
+          "commands": [
+            "yt-dlp --update-to master"
+          ],
+          "do": [
+            "Chạy lệnh chuyển sang kênh master trực tiếp trong terminal."
+          ],
+          "evidence": "README",
+          "expect": "",
+          "if_fails": "",
+          "link_ref": null,
+          "snippet_ref": null,
+          "title": "Chuyển sang kênh phát hành master",
+          "why": "Chuyển sang kênh master để nhận các bản vá và tính năng mới nhất sau mỗi push."
+        },
+        {
+          "commands": [
+            "yt-dlp -U"
+          ],
+          "do": [
+            "Thực thi cờ cập nhật tổng quát trong terminal đối với bản binary."
+          ],
+          "evidence": "README",
+          "expect": "",
+          "if_fails": "",
+          "link_ref": null,
+          "snippet_ref": null,
+          "title": "Kiểm tra tự cập nhật của tệp thực thi",
+          "why": "Đảm bảo công cụ luôn ở phiên bản mới nhất trên kênh đang sử dụng."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "evidence": "README",
+          "fix": "Địa chỉ IP đã vượt quá giới hạn rate limit của GitHub REST API. Hãy đặt biến môi trường YTDLP_UPDATER_TOKEN hoặc dùng cờ --update-to CHANNEL@TAG để bỏ qua truy vấn API.",
+          "problem": "Gặp lỗi HTTP Error 403 khi yt-dlp kiểm tra cập nhật mới"
+        },
+        {
+          "evidence": "README",
+          "fix": "Thêm cờ --no-update vào câu lệnh hoặc tệp cấu hình để tắt cảnh báo cập nhật.",
+          "problem": "Xuất hiện thông báo cảnh báo phiên bản cũ hơn 90 ngày"
+        },
+        {
+          "evidence": "README",
+          "fix": "Cài đặt hoặc cập nhật lên bản nightly trước khi gửi báo cáo lỗi.",
+          "problem": "Gặp sự cố khi dùng bản stable trước khi báo lỗi"
+        }
+      ],
+      "verify": "Kiểm tra lệnh yt-dlp chạy thành công trong terminal và thực hiện cập nhật phiên bản không báo lỗi cú pháp. README trích đoạn tập trung vào cài đặt và cập nhật kênh phát hành."
+    },
+    "hook": "Tải âm thanh và video từ hàng ngàn trang web chỉ bằng một công cụ dòng lệnh gọn nhẹ.",
+    "how_it_works": {
+      "components": [
+        {
+          "evidence": "README",
+          "icon": "terminal",
+          "name": "CLI Executable",
+          "role": "Tệp thực thi dòng lệnh đóng gói sẵn hoặc script zipimport hỗ trợ đa nền tảng"
+        },
+        {
+          "evidence": "README",
+          "icon": "refresh-cw",
+          "name": "Self-updater Engine",
+          "role": "Cơ chế kiểm tra, tải và ghi đè phiên bản mới dựa trên kênh đã chọn"
+        },
+        {
+          "evidence": "README",
+          "icon": "cloud",
+          "name": "GitHub REST API",
+          "role": "Dịch vụ cung cấp thông tin phiên bản phát hành mới nhất cho trình cập nhật"
+        }
+      ],
+      "flow": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "steps": [
+        {
+          "evidence": "README",
+          "text": "Dự án duy trì ba kênh: stable (hàng tháng), nightly (mỗi đêm trước 0:00 UTC nếu có thay đổi) và master (sau mỗi push vào master).",
+          "title": "Phân chia kênh phát hành"
+        },
+        {
+          "evidence": "README",
+          "text": "Trình tự cập nhật gửi yêu cầu tới GitHub REST API để kiểm tra release tag mới trên kho lưu trữ tương ứng.",
+          "title": "Cơ chế tự kiểm tra cập nhật"
+        },
+        {
+          "evidence": "README",
+          "text": "Người dùng có thể nâng cấp, hạ cấp hoặc chuyển kênh bản dựng bằng cú pháp chỉ định kênh và mã phiên bản.",
+          "title": "Chuyển đổi phiên bản linh hoạt"
+        }
+      ]
+    },
+    "learn": [
+      "Cách quản lý đa kênh phát hành (stable, nightly, canary/master)",
+      "Giải pháp tự cập nhật nhị phân thông qua REST API của GitHub",
+      "Cách xử lý giới hạn tốc độ (rate limit) khi cập nhật công cụ nguồn mở"
+    ],
+    "one_liner": "yt-dlp là công cụ dòng lệnh bằng Python hỗ trợ tải âm thanh và video từ hàng ngàn trang web khác nhau.",
+    "problem": "Người dùng cần lưu trữ video hoặc âm thanh từ các trang web nhưng các trang thường xuyên thay đổi cơ chế tải khiến công cụ cũ bị hỏng. Việc thiếu cập nhật liên tục làm gián đoạn việc tải nội dung.",
+    "title": "Tải và cập nhật yt-dlp qua dòng lệnh",
+    "who_for": [
+      "Lập trình viên muốn tự động hóa việc tải và xử lý video hoặc audio",
+      "Người dùng kỹ thuật cần tải nội dung media từ các trang web qua CLI",
+      "Quản trị viên hệ thống cần công cụ lưu trữ nội dung số định kỳ"
+    ]
+  },
+  "facts": {
+    "blocks": [
+      [
+        "",
+        "curl -L https://github.com/yt-dlp/yt-dlp/raw/master/public.key | gpg --import\ngpg --verify SHA2-256SUMS.sig SHA2-256SUMS\ngpg --verify SHA2-512SUMS.sig SHA2-512SUMS"
+      ],
+      [
+        "",
+        "# To update to nightly from stable executable/binary:\nyt-dlp --update-to nightly\n\n# To install nightly with pip:\npython -m pip install -U --pre \"yt-dlp[pin,pin-curl-cffi]\""
+      ]
+    ],
+    "bucket": "software",
+    "forks": 19474,
+    "full_name": "yt-dlp/yt-dlp",
+    "language": "Python",
+    "license": "Unlicense",
+    "links": [
+      [
+        "github.com",
+        "https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp.exe"
+      ],
+      [
+        "github.com",
+        "https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp"
+      ],
+      [
+        "github.com",
+        "https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_macos"
+      ],
+      [
+        "github.com",
+        "https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp.tar.gz"
+      ],
+      [
+        "github.com",
+        "https://github.com/yt-dlp/yt-dlp/releases"
+      ],
+      [
+        "zipimport",
+        "https://docs.python.org/3/library/zipimport.html"
+      ],
+      [
+        "yt-dlplinux",
+        "https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_linux"
+      ],
+      [
+        "yt-dlplinux.zip",
+        "https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_linux.zip"
+      ],
+      [
+        "yt-dlplinuxaarch64",
+        "https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_linux_aarch64"
+      ],
+      [
+        "yt-dlplinuxaarch64.zip",
+        "https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_linux_aarch64.zip"
+      ],
+      [
+        "yt-dlplinuxarmv7l.zip",
+        "https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_linux_armv7l.zip"
+      ],
+      [
+        "yt-dlpmusllinux",
+        "https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_musllinux"
+      ],
+      [
+        "yt-dlpmusllinux.zip",
+        "https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_musllinux.zip"
+      ],
+      [
+        "yt-dlpmusllinuxaarch64",
+        "https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_musllinux_aarch64"
+      ],
+      [
+        "yt-dlpmusllinuxaarch64.zip",
+        "https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_musllinux_aarch64.zip"
+      ],
+      [
+        "yt-dlpx86.exe",
+        "https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_x86.exe"
+      ],
+      [
+        "yt-dlpwinx86.zip",
+        "https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_win_x86.zip"
+      ],
+      [
+        "yt-dlparm64.exe",
+        "https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_arm64.exe"
+      ],
+      [
+        "yt-dlpwinarm64.zip",
+        "https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_win_arm64.zip"
+      ],
+      [
+        "yt-dlpwin.zip",
+        "https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_win.zip"
+      ],
+      [
+        "yt-dlpmacos.zip",
+        "https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_macos.zip"
+      ],
+      [
+        "SHA2-512SUMS",
+        "https://github.com/yt-dlp/yt-dlp/releases/latest/download/SHA2-512SUMS"
+      ],
+      [
+        "SHA2-512SUMS.sig",
+        "https://github.com/yt-dlp/yt-dlp/releases/latest/download/SHA2-512SUMS.sig"
+      ],
+      [
+        "SHA2-256SUMS",
+        "https://github.com/yt-dlp/yt-dlp/releases/latest/download/SHA2-256SUMS"
+      ],
+      [
+        "SHA2-256SUMS.sig",
+        "https://github.com/yt-dlp/yt-dlp/releases/latest/download/SHA2-256SUMS.sig"
+      ],
+      [
+        "available here",
+        "https://github.com/yt-dlp/yt-dlp/blob/master/public.key"
+      ],
+      [
+        "github.com",
+        "https://github.com/yt-dlp/yt-dlp/raw/master/public.key"
+      ],
+      [
+        "GPLv3+",
+        "https://www.gnu.org/licenses/gpl-3.0.html"
+      ],
+      [
+        "ISC",
+        "https://github.com/meriyah/meriyah/blob/main/LICENSE.md"
+      ],
+      [
+        "meriyah",
+        "https://github.com/meriyah/meriyah"
+      ],
+      [
+        "MIT",
+        "https://github.com/davidbonnet/astring/blob/main/LICENSE"
+      ],
+      [
+        "astring",
+        "https://github.com/davidbonnet/astring"
+      ],
+      [
+        "installed with pip",
+        "https://github.com/yt-dlp/yt-dlp/wiki/Installation#with-pip"
+      ],
+      [
+        "the wiki",
+        "https://github.com/yt-dlp/yt-dlp/wiki/Installation#third-party-package-managers"
+      ],
+      [
+        "yt-dlp/yt-dlp-nightly-builds",
+        "https://github.com/yt-dlp/yt-dlp-nightly-builds/releases"
+      ],
+      [
+        "yt-dlp/yt-dlp-master-builds",
+        "https://github.com/yt-dlp/yt-dlp-master-builds/releases"
+      ],
+      [
+        "GitHub REST API's rate limit for unauthenticated users",
+        "https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api?apiVersion=2026-03-10#primary-rate-limit-for-unauthenticated-users"
+      ],
+      [
+        "github.com",
+        "https://github.com/yt-dlp/yt-dlp/blob/master/pyproject.toml"
+      ],
+      [
+        "pypi.org",
+        "https://pypi.org/project/yt-dlp"
+      ],
+      [
+        "discord.gg",
+        "https://discord.gg/H5MNcFW63r"
+      ]
+    ],
+    "scanned": "2026-12-30",
+    "stars": 219423,
+    "url": "https://github.com/yt-dlp/yt-dlp"
+  },
+  "lang": "vi",
+  "position": 3
+}

@@ -1,0 +1,297 @@
+{
+  "draft": {
+    "analogy": "Giống như thuê một thanh tra an ninh tự động tuần tra toà nhà: thanh tra tự cầm chìa khóa thử các cánh cửa khả nghi trong vùng cho phép, ghi hình lại bằng chứng và chỉ báo cáo khi có vết nứt thực sự.",
+    "caveats": [
+      "Yêu cầu có sẵn API key từ dịch vụ LLM bên ngoài (Anthropic hoặc OpenAI) để vận hành tính năng AI",
+      "Bắt buộc dùng overlay compose riêng trên Docker Desktop để tránh lỗi phân quyền thư mục",
+      "Cần cài đặt PostgreSQL và plugin docker-buildx trước khi triển khai"
+    ],
+    "facebook": {
+      "caption": "Khám phá ARTEX: Nền tảng pentest tự động mã nguồn mở bằng AI.\n\n- Tự host hoàn toàn trên hạ tầng Docker nội bộ\n- Tích hợp sẵn bộ công cụ nmap, nuclei, sqlmap\n- Kiểm soát an toàn qua sandbox và proxy egress\n- Cung cấp bằng chứng thực tế cho từng phát hiện",
+      "hashtags": [
+        "ARTEX",
+        "Pentest",
+        "CyberSecurity",
+        "Docker",
+        "AI"
+      ]
+    },
+    "glossary": [
+      {
+        "meaning": "Máy chủ trung gian kiểm soát và ghi nhận toàn bộ lưu lượng kết nối mạng đi ra ngoài từ sandbox.",
+        "term": "Egress Proxy"
+      },
+      {
+        "meaning": "Tính năng bảo mật của nhân Linux cho phép giới hạn quyền truy cập tài nguyên tệp cục bộ của tiến trình.",
+        "term": "Landlock"
+      },
+      {
+        "meaning": "Dịch vụ Docker chỉ cần biên dịch thành image sẵn sàng, được runner gọi khởi tạo động khi cần chứ không chạy thường trực.",
+        "term": "Build-only Service"
+      }
+    ],
+    "guide": {
+      "next": [
+        "Đặt ARTEX_BIND_ADDR=0.0.0.0 trong file .env nếu cần truy cập giao diện từ máy khác hoặc WSL",
+        "Thử cài đặt tự động bằng tập lệnh ./install.sh nếu muốn trải nghiệm cài nhanh 1 chạm"
+      ],
+      "outcome": "Hệ thống ARTEX hoạt động đầy đủ trên Docker với giao diện web quản lý tại cổng 8787, sẵn sàng nhận nhiệm vụ pentest.",
+      "requirements": [
+        {
+          "detail": "Cơ sở dữ liệu yêu cầu bởi hệ thống để lưu trữ thông tin",
+          "evidence": "README",
+          "item": "PostgreSQL",
+          "link_ref": null
+        },
+        {
+          "detail": "Khóa ANTHROPIC_API_KEY hoặc OPENAI_API_KEY để phục vụ tính năng rà soát",
+          "evidence": "README",
+          "item": "LLM API Key",
+          "link_ref": null
+        },
+        {
+          "detail": "Hỗ trợ BuildKit; cần thiết để build các image môi trường",
+          "evidence": "README",
+          "item": "Docker & Docker Buildx",
+          "link_ref": null
+        }
+      ],
+      "steps": [
+        {
+          "commands": [
+            "git clone https://github.com/BaaRai/ARTEX.git",
+            "cd ARTEX"
+          ],
+          "do": [
+            "Mở terminal trên máy tính và chạy lệnh git clone",
+            "Di chuyển vào thư mục dự án vừa tải"
+          ],
+          "evidence": "README",
+          "expect": "",
+          "if_fails": "",
+          "link_ref": 0,
+          "snippet_ref": null,
+          "title": "Tải mã nguồn từ kho lưu trữ",
+          "why": "Lấy toàn bộ tệp cấu hình và mã nguồn ARTEX về máy"
+        },
+        {
+          "commands": [
+            "cp .env.example .env"
+          ],
+          "do": [
+            "Sao chép tệp cấu hình mẫu sang tệp .env",
+            "Mở .env bằng trình soạn thảo và điền POSTGRES_PASSWORD, ARTEX_RUNNER_TOKEN, LLM key"
+          ],
+          "evidence": "README",
+          "expect": "",
+          "if_fails": "",
+          "link_ref": null,
+          "snippet_ref": null,
+          "title": "Tạo tệp cấu hình môi trường",
+          "why": "Thiết lập mật khẩu PostgreSQL, token runner và khóa API mô hình ngôn ngữ"
+        },
+        {
+          "commands": [
+            "docker compose build artex artex-runner"
+          ],
+          "do": [
+            "Chạy lệnh build Docker Compose trong terminal"
+          ],
+          "evidence": "README",
+          "expect": "",
+          "if_fails": "Cài đặt docker-buildx-plugin nếu gặp lỗi failed to parse platform do thiếu buildx",
+          "link_ref": null,
+          "snippet_ref": null,
+          "title": "Xây dựng các container chính",
+          "why": "Biên dịch container giao diện điều khiển và container runner thực thi"
+        },
+        {
+          "commands": [
+            "docker compose --profile build-only build artex-worker artex-egress-proxy"
+          ],
+          "do": [
+            "Chạy lệnh build với profile build-only"
+          ],
+          "evidence": "README",
+          "expect": "",
+          "if_fails": "",
+          "link_ref": null,
+          "snippet_ref": null,
+          "title": "Xây dựng các container phụ trợ build-only",
+          "why": "Chuẩn bị trước worker và egress-proxy để runner khởi tạo riêng theo từng tác vụ"
+        },
+        {
+          "commands": [
+            "docker compose up -d"
+          ],
+          "do": [
+            "Nếu dùng Linux native, chạy lệnh docker compose thông thường",
+            "Nếu dùng Docker Desktop (Windows/macOS), chạy kèm cờ -f docker-compose.desktop.yml"
+          ],
+          "evidence": "README",
+          "expect": "",
+          "if_fails": "Nếu chạy Docker Desktop bị crash-loop tự kiểm tra cách ly, khởi động lại cùng docker-compose.desktop.yml",
+          "link_ref": null,
+          "snippet_ref": null,
+          "title": "Khởi chạy toàn bộ hệ thống",
+          "why": "Chạy ngầm PostgreSQL, bảng điều khiển ARTEX và runner"
+        },
+        {
+          "commands": [
+            "docker compose logs artex | grep \"Setup token\""
+          ],
+          "do": [
+            "Trích xuất dòng chứa Setup token từ nhật ký hoạt động của container artex"
+          ],
+          "evidence": "README",
+          "expect": "Nhật ký hiển thị dòng chứa chuỗi Setup token",
+          "if_fails": "",
+          "link_ref": null,
+          "snippet_ref": null,
+          "title": "Lấy mã token thiết lập ban đầu",
+          "why": "Tìm mã token dùng một lần để đăng ký tài khoản lần đầu qua giao diện web"
+        }
+      ],
+      "troubleshooting": [
+        {
+          "evidence": "README",
+          "fix": "Chạy lệnh docker compose --profile build-only build artex-worker artex-egress-proxy để dựng trước các image sandbox.",
+          "problem": "Tác vụ pentest đầu tiên báo lỗi: No such image: artex-egress-proxy:local (#900)"
+        },
+        {
+          "evidence": "README",
+          "fix": "Sử dụng thêm file cấu hình docker-compose.desktop.yml: docker compose -f docker-compose.yml -f docker-compose.desktop.yml up -d.",
+          "problem": "Container artex bị crash-loop với lỗi self-test failed ... Bash can create files in /app/data trên Windows/macOS"
+        },
+        {
+          "evidence": "README",
+          "fix": "Cài đặt Docker buildx plugin (docker-buildx-plugin hoặc brew install docker-buildx trên macOS).",
+          "problem": "Lệnh build dừng ở giai đoạn đầu tiên với lỗi failed to parse platform"
+        }
+      ],
+      "verify": "Truy cập đường dẫn localhost:8787 trên trình duyệt web, nhập token tìm được tại trang /setup để hoàn tất cài đặt."
+    },
+    "hook": "Tự động hóa pentest an toàn ngay trên máy nội bộ với mô hình AI tùy chọn và bằng chứng rõ ràng.",
+    "how_it_works": {
+      "components": [
+        {
+          "evidence": "README",
+          "icon": "monitor",
+          "name": "Bảng điều khiển (artex)",
+          "role": "Máy chủ web giao diện quản lý, xử lý xác thực và phân tích bảo mật"
+        },
+        {
+          "evidence": "README",
+          "icon": "database",
+          "name": "Cơ sở dữ liệu (PostgreSQL)",
+          "role": "Lưu trữ dữ liệu quét, cấu hình người dùng và các khóa mật mã"
+        },
+        {
+          "evidence": "README",
+          "icon": "cpu",
+          "name": "Trình điều phối (artex-runner)",
+          "role": "Tiếp nhận lệnh từ panel và gọi Docker socket để dựng worker chạy lệnh"
+        },
+        {
+          "evidence": "README",
+          "icon": "box",
+          "name": "Môi trường thử nghiệm (artex-worker)",
+          "role": "Sandbox chứa bộ công cụ quét thực tế như nmap, nuclei, sqlmap"
+        },
+        {
+          "evidence": "README",
+          "icon": "shield-check",
+          "name": "Kiểm soát kết nối (artex-egress-proxy)",
+          "role": "Lọc và định tuyến lưu lượng kết nối ra ngoài từ các worker sandbox"
+        }
+      ],
+      "flow": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "steps": [
+        {
+          "evidence": "README",
+          "text": "Bảng điều khiển ARTEX tiếp nhận yêu cầu từ người dùng, quản lý cấu hình và phân tích dữ liệu qua cơ sở dữ liệu PostgreSQL.",
+          "title": "Điều phối trung tâm"
+        },
+        {
+          "evidence": "README",
+          "text": "Mô-đun artex-runner nhận lệnh từ bảng điều khiển và trực tiếp sinh ra các worker sandbox thông qua Docker socket cho mỗi nhiệm vụ pentest.",
+          "title": "Thực thi tác vụ cách ly"
+        },
+        {
+          "evidence": "README",
+          "text": "Dịch vụ artex-egress-proxy giám sát và lọc lưu lượng mạng đi ra của các worker nhằm đảm bảo tác vụ không vượt phạm vi an toàn.",
+          "title": "Kiểm soát lưu lượng mạng"
+        },
+        {
+          "evidence": "README",
+          "text": "Các công cụ tích hợp sẵn (nmap, nuclei, ffuf, sqlmap) quét hệ thống mục tiêu và trả về kết quả có bằng chứng thực tế cho người dùng.",
+          "title": "Trích xuất bằng chứng"
+        }
+      ]
+    },
+    "learn": [
+      "Cách quản lý vòng đời container sandbox độc lập theo từng tác vụ qua Docker socket",
+      "Kỹ thuật kiểm soát quyền thực thi ngặt nghèo (privilege drop) để cô lập agent AI an toàn",
+      "Thiết kế kiến trúc proxy egress nhằm hạn chế rò rỉ hoặc quét ngoài phạm vi cho phép"
+    ],
+    "one_liner": "ARTEX là hệ thống pentest tự động mã nguồn mở dùng AI, self-hosted, hỗ trợ nhiều model LLM và cung cấp bằng chứng cho từng lỗ hổng tìm thấy.",
+    "problem": "Các chuyên gia bảo mật và quản trị viên hệ thống thường tốn nhiều giờ rà soát lỗ hổng thủ công lặp đi lặp lại. Việc chạy công cụ pentest tự do tiềm ẩn nguy cơ mất an toàn dữ liệu và thiếu kiểm soát phạm vi tấn công.",
+    "title": "ARTEX: Hệ thống kiểm thử bảo mật tự động bằng AI",
+    "who_for": [
+      "Kỹ sư bảo mật và chuyên gia pentest muốn tự động hóa quy trình rà soát lỗ hổng",
+      "Đội ngũ Red Team cần công cụ rà soát độc lập, bảo mật và lưu trữ bằng chứng rõ ràng",
+      "DevOps và quản trị viên hệ thống muốn tự kiểm tra định kỳ an toàn hệ thống nội bộ"
+    ]
+  },
+  "facts": {
+    "bucket": "ai",
+    "forks": 20906,
+    "full_name": "BaaRai/ARTEX",
+    "language": "Go",
+    "license": "AGPL-3.0",
+    "links": [
+      [
+        "github.com",
+        "https://github.com/BaaRai/ARTEX.git"
+      ],
+      [
+        "localhost:8787",
+        "http://localhost:8787**"
+      ],
+      [
+        "localhost:8787",
+        "http://localhost:8787"
+      ],
+      [
+        "raw.githubusercontent.com",
+        "https://raw.githubusercontent.com/BaaRai/ARTEX/main/docker-compose.ghcr.yml"
+      ],
+      [
+        "raw.githubusercontent.com",
+        "https://raw.githubusercontent.com/BaaRai/ARTEX/main/.env.example"
+      ]
+    ],
+    "scanned": "2026-12-30",
+    "stars": 58264,
+    "url": "https://github.com/BaaRai/ARTEX"
+  },
+  "lang": "vi",
+  "position": 1
+}
