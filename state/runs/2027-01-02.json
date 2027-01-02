@@ -1,0 +1,278 @@
+{
+  "date": "2027-01-02",
+  "dry_run": false,
+  "langs": [
+    "vi"
+  ],
+  "conditions": {
+    "label": null,
+    "resolved": {
+      "picks_per_run": 3,
+      "min_stars": 1500,
+      "max_days_since_push": 120,
+      "langs": [
+        "vi"
+      ],
+      "rising": {
+        "enabled": true,
+        "slots": 1,
+        "created_within_days": 120,
+        "min_stars": 300
+      },
+      "buckets": {
+        "ai": [
+          "llm",
+          "ai-agents",
+          "rag",
+          "machine-learning"
+        ],
+        "software": [
+          "developer-tools",
+          "self-hosted",
+          "cli",
+          "productivity"
+        ],
+        "solutions": [
+          "automation",
+          "workflow",
+          "open-source-alternative",
+          "low-code"
+        ],
+        "startup": [
+          "saas",
+          "startup",
+          "boilerplate",
+          "indie-hacker"
+        ]
+      }
+    }
+  },
+  "candidates": 271,
+  "dropped": {
+    "already covered": 35,
+    "already covered by a report": 18,
+    "licence noassertion is not on the free list": 105,
+    "licence cc-by-4.0 is not on the free list": 2,
+    "licence none is not on the free list": 11,
+    "licence cc-by-sa-4.0 is not on the free list": 2
+  },
+  "picks": [
+    {
+      "repo": "bmz404/ReelCue",
+      "bucket": "startup",
+      "score": 9.6618,
+      "stars": 321,
+      "rising": true,
+      "slot": true,
+      "stars_per_30d": 321,
+      "velocity": "lifetime",
+      "flags": []
+    },
+    {
+      "repo": "BaaRai/ARTEX",
+      "bucket": "ai",
+      "score": 17.2806,
+      "stars": 61879,
+      "rising": true,
+      "slot": false,
+      "stars_per_30d": 36147,
+      "velocity": "measured",
+      "flags": []
+    },
+    {
+      "repo": "yt-dlp/yt-dlp",
+      "bucket": "software",
+      "score": 17.7735,
+      "stars": 220132,
+      "rising": false,
+      "slot": false,
+      "stars_per_30d": 7653,
+      "velocity": "measured",
+      "flags": []
+    }
+  ],
+  "shortlist": [
+    {
+      "repo": "anomalyco/blood",
+      "bucket": "software",
+      "score": 17.2205,
+      "stars": 35813,
+      "rising": true,
+      "flags": [
+        "star-spike"
+      ]
+    },
+    {
+      "repo": "ollama/ollama",
+      "bucket": "ai",
+      "score": 17.2004,
+      "stars": 192156,
+      "rising": false,
+      "flags": []
+    },
+    {
+      "repo": "langgenius/dify",
+      "bucket": "ai",
+      "score": 17.105,
+      "stars": 164093,
+      "rising": false,
+      "flags": []
+    },
+    {
+      "repo": "Shubhamsaboo/awesome-llm-apps",
+      "bucket": "ai",
+      "score": 17.0668,
+      "stars": 150266,
+      "rising": false,
+      "flags": []
+    },
+    {
+      "repo": "immich-app/immich",
+      "bucket": "software",
+      "score": 16.9158,
+      "stars": 125043,
+      "rising": false,
+      "flags": []
+    }
+  ],
+  "history": {
+    "tracked": 562,
+    "measured": 235
+  },
+  "written": [
+    {
+      "repo": "bmz404/ReelCue",
+      "lang": "vi",
+      "writer": "google/gemini-flash-lite-latest",
+      "checker": "groq/openai/gpt-oss-120b",
+      "independent_checker": true,
+      "fixed": true,
+      "coverage": {
+        "readme_commands": 11,
+        "used": 4
+      }
+    }
+  ],
+  "held": [
+    {
+      "repo": "BaaRai/ARTEX",
+      "lang": "vi",
+      "problems": [
+        "[error] guide.verify: contains a link or domain ('http://'); links are added by the renderer"
+      ],
+      "blockers": []
+    },
+    {
+      "repo": "yt-dlp/yt-dlp",
+      "lang": "vi",
+      "problems": [
+        "[error] guide.steps[1].commands: command is not a line or code span of the README: 'gpg --verify SHA2-256SUMS.sig SHA2-256SUMS'",
+        "[error] guide.steps[2].commands: command is not a line or code span of the README: 'gpg --verify SHA2-512SUMS.sig SHA2-512SUMS'",
+        "[error] guide.steps[3].commands: command is not a line or code span of the README: 'yt-dlp --update-to nightly'"
+      ],
+      "blockers": []
+    }
+  ],
+  "export_errors": [],
+  "aborted": null,
+  "ok": true,
+  "models_log": [
+    {
+      "model": "google/gemini-flash-latest",
+      "status": "error",
+      "attempt": 1,
+      "why": "HTTP 599 from https://generativelanguage.googleapis.com/v1beta/openai/chat/completions: The read operation timed out",
+      "seconds": 120.1
+    },
+    {
+      "model": "google/gemini-flash-lite-latest",
+      "status": "ok",
+      "attempt": 1,
+      "seconds": 3.9,
+      "served": "gemini-flash-lite-latest"
+    },
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "status": "ok",
+      "attempt": 1,
+      "seconds": 1.1,
+      "served": "openai/gpt-oss-120b"
+    },
+    {
+      "model": "google/gemini-flash-latest",
+      "status": "skipped",
+      "why": "stopped answering earlier in this run"
+    },
+    {
+      "model": "google/gemini-flash-lite-latest",
+      "status": "ok",
+      "attempt": 1,
+      "seconds": 2.6,
+      "served": "gemini-flash-lite-latest"
+    },
+    {
+      "model": "google/gemini-flash-latest",
+      "status": "skipped",
+      "why": "stopped answering earlier in this run"
+    },
+    {
+      "model": "google/gemini-flash-lite-latest",
+      "status": "ok",
+      "attempt": 1,
+      "seconds": 3.7,
+      "served": "gemini-flash-lite-latest"
+    },
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "status": "ok",
+      "attempt": 1,
+      "seconds": 1.0,
+      "served": "openai/gpt-oss-120b"
+    },
+    {
+      "model": "google/gemini-flash-latest",
+      "status": "skipped",
+      "why": "stopped answering earlier in this run"
+    },
+    {
+      "model": "google/gemini-flash-lite-latest",
+      "status": "ok",
+      "attempt": 1,
+      "seconds": 3.6,
+      "served": "gemini-flash-lite-latest"
+    },
+    {
+      "model": "google/gemini-flash-latest",
+      "status": "skipped",
+      "why": "stopped answering earlier in this run"
+    },
+    {
+      "model": "google/gemini-flash-lite-latest",
+      "status": "ok",
+      "attempt": 1,
+      "seconds": 3.1,
+      "served": "gemini-flash-lite-latest"
+    },
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "status": "ok",
+      "attempt": 1,
+      "seconds": 1.0,
+      "served": "openai/gpt-oss-120b"
+    },
+    {
+      "model": "google/gemini-flash-latest",
+      "status": "skipped",
+      "why": "stopped answering earlier in this run"
+    },
+    {
+      "model": "google/gemini-flash-lite-latest",
+      "status": "ok",
+      "attempt": 1,
+      "seconds": 3.0,
+      "served": "gemini-flash-lite-latest"
+    }
+  ],
+  "warnings": [],
+  "campaign": "radar-2027-01-02"
+}

@@ -1,0 +1,274 @@
+{
+  "draft": {
+    "analogy": "Giống như việc bạn thuê một nhạc sĩ chuyên nghiệp xem từng phân cảnh video của bạn trước, sau đó tự tay phối lại âm thanh sao cho không lấn át tiếng nhân vật nói.",
+    "caveats": [
+      "Yêu cầu biết sử dụng dòng lệnh terminal cơ bản",
+      "Cần cài đặt sẵn FFmpeg trên hệ thống",
+      "Hiệu năng phụ thuộc vào cấu hình máy cục bộ khi chạy tách giọng nói hoặc xử lý video"
+    ],
+    "facebook": {
+      "caption": "Tạo nhạc nền khớp từng khung hình video với ReelCue và AI agent!",
+      "hashtags": [
+        "ReelCue",
+        "AI",
+        "VideoScoring",
+        "Python",
+        "Remotion"
+      ]
+    },
+    "glossary": [
+      {
+        "meaning": "Thư viện tạo video bằng React được ReelCue hỗ trợ xuất file.",
+        "term": "Remotion"
+      },
+      {
+        "meaning": "Phần mềm mã nguồn mở xử lý video, âm thanh và các tệp đa phương tiện khác.",
+        "term": "FFmpeg"
+      }
+    ],
+    "guide": {
+      "next": [
+        "Sử dụng AI agent đọc tệp SKILL.md để bắt đầu tạo nhạc cho video",
+        "Thử nghiệm xuất file sang Remotion"
+      ],
+      "outcome": "Cài đặt thành công ReelCue trên máy tính và sẵn sàng sử dụng AI agent để chấm điểm, lồng nhạc cho video cá nhân.",
+      "requirements": [
+        {
+          "detail": "Cần thiết để chạy mã nguồn cục bộ và các script Python.",
+          "evidence": "README",
+          "item": "Python 3.10+",
+          "link_ref": null
+        },
+        {
+          "detail": "Công cụ xử lý đa phương tiện. Trên Windows chạy lệnh winget install Gyan.FFmpeg",
+          "evidence": "README",
+          "item": "FFmpeg và ffprobe",
+          "link_ref": null
+        }
+      ],
+      "steps": [
+        {
+          "commands": [
+            "git clone https://github.com/bmz404/ReelCue.git reelcue",
+            "cd reelcue"
+          ],
+          "do": [
+            "Mở terminal trên máy tính của bạn",
+            "Chạy lệnh sao chép kho lưu trữ git",
+            "Di chuyển vào thư mục dự án vừa tải về"
+          ],
+          "evidence": "README",
+          "expect": "Thư mục reelcue được tạo và bạn đã ở bên trong nó.",
+          "if_fails": "Kiểm tra lại xem Git đã được cài đặt chưa.",
+          "link_ref": null,
+          "snippet_ref": null,
+          "title": "Cài đặt qua git",
+          "why": "Lấy mã nguồn dự án về máy tính để chuẩn bị chạy công cụ."
+        },
+        {
+          "commands": [
+            "python -m pip install -r requirements.txt"
+          ],
+          "do": [
+            "Chạy lệnh cài đặt các gói từ tệp requirements.txt trong terminal"
+          ],
+          "evidence": "README",
+          "expect": "Quá trình cài đặt hoàn tất không báo lỗi.",
+          "if_fails": "Đảm bảo Python và pip đã được thêm vào biến môi trường hệ thống.",
+          "link_ref": null,
+          "snippet_ref": null,
+          "title": "Cài đặt gói phụ thuộc",
+          "why": "Cài đặt các thư viện Python cần thiết cho ReelCue."
+        },
+        {
+          "commands": [
+            "python scripts/doctor.py"
+          ],
+          "do": [
+            "Chạy script kiểm tra trong terminal"
+          ],
+          "evidence": "README",
+          "expect": "Hệ thống báo các thành phần đã sẵn sàng.",
+          "if_fails": "Cài đặt thiếu FFmpeg hoặc Python phiên bản phù hợp.",
+          "link_ref": null,
+          "snippet_ref": null,
+          "title": "Chạy kiểm tra hệ thống",
+          "why": "Xác minh các công cụ như Python và FFmpeg đã sẵn sàng hoạt động."
+        }
+      ],
+      "troubleshooting": [],
+      "verify": "Chạy thành công script kiểm tra hệ thống mà không gặp lỗi thiếu công cụ."
+    },
+    "hook": "Tạo nhạc nền khớp khung hình video qua AI agent.",
+    "how_it_works": {
+      "components": [
+        {
+          "evidence": "README",
+          "icon": "bot",
+          "name": "ReelCue Skill",
+          "role": "Skill cốt lõi cho AI agent lên kịch bản âm thanh và gọi công cụ xử lý."
+        },
+        {
+          "evidence": "README",
+          "icon": "server",
+          "name": "Local Bridge",
+          "role": "Cầu nối cục bộ cho các công cụ agent và FFmpeg."
+        },
+        {
+          "evidence": "README",
+          "icon": "cpu",
+          "name": "FFmpeg",
+          "role": "Công cụ xử lý tệp đa phương tiện phía sau."
+        }
+      ],
+      "flow": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "steps": [
+        {
+          "evidence": "README",
+          "text": "AI agent quan sát các nhịp cắt, cảnh quay và bảo vệ phần hội thoại gốc trước khi tạo nhạc.",
+          "title": "Phân tích video"
+        },
+        {
+          "evidence": "README",
+          "text": "Đề xuất các hướng âm nhạc phù hợp dựa trên các mẫu có sẵn hoặc tổng hợp mã nguồn.",
+          "title": "So sánh và chọn lựa"
+        },
+        {
+          "evidence": "README",
+          "text": "Đồng bộ hiệu ứng âm thanh chính xác theo khung hình và hỗ trợ xuất file cho Remotion.",
+          "title": "Xuất và đồng bộ"
+        }
+      ]
+    },
+    "learn": [
+      "Cách kết hợp AI agent với công cụ xử lý đa phương tiện cục bộ",
+      "Tầm quan trọng của việc bảo vệ âm thanh hội thoại gốc trong chỉnh sửa video",
+      "Quy trình làm nhạc nền không phụ thuộc vào một lần tạo duy nhất trên mây"
+    ],
+    "one_liner": "Skill chấm điểm video miễn phí cho AI agent giúp lập kế hoạch theo hội thoại, đồng bộ hiệu ứng âm thanh và xuất ra Remotion.",
+    "problem": "Các trình tạo nhạc AI thông thường chỉ xuất ra một đoạn âm thanh stereo duy nhất mà không quan tâm đến nhịp cắt hình hay giọng nói trong video. Người làm video tốn rất nhiều thời gian thử lại hoặc phải làm lại từ đầu khi chỉ muốn chỉnh sửa vài giây. Điều này khiến việc đồng bộ âm thanh với hình ảnh trở nên thủ công và rất mất thời gian.",
+    "title": "ReelCue: Chấm điểm và lồng nhạc cho video bằng AI",
+    "who_for": [
+      "Nhà sáng tạo nội dung video",
+      "Lập trình viên dùng AI agent",
+      "Người dùng muốn tự động hóa âm thanh video"
+    ]
+  },
+  "facts": {
+    "blocks": [
+      [
+        "tsx",
+        "import { AbsoluteFill, staticFile } from \"remotion\";\nimport { Video } from \"@remotion/media\";\nimport { ReelCueAudio } from \"./ReelCueAudio\";\nimport manifest from \"./reelcue-manifest.json\";\n\nexport const MyScoredVideo = () => (\n  <AbsoluteFill>\n    <Video src={staticFile(\"video.mp4\")} muted={manifest.muteOriginalVideoAudio} />\n    <ReelCueAudio />\n  </AbsoluteFill>\n);"
+      ]
+    ],
+    "bucket": "startup",
+    "forks": 48,
+    "full_name": "bmz404/ReelCue",
+    "language": "Python",
+    "license": "MIT",
+    "links": [
+      [
+        "github.com",
+        "https://github.com/bmz404/ReelCue.git"
+      ],
+      [
+        "CodeFilm Studio",
+        "https://github.com/WoYun520/codefilm-studio"
+      ],
+      [
+        "bmz404.github.io",
+        "https://bmz404.github.io/ReelCue/?film=example-1"
+      ],
+      [
+        "bmz404.github.io",
+        "https://bmz404.github.io/ReelCue/?film=example-2"
+      ],
+      [
+        "bmz404.github.io",
+        "https://bmz404.github.io/ReelCue/?film=example-3"
+      ],
+      [
+        "bmz404.github.io",
+        "https://bmz404.github.io/ReelCue/?film=example-4"
+      ],
+      [
+        "examples/NOTICE.md",
+        "https://github.com/bmz404/ReelCue/blob/main/examples/NOTICE.md"
+      ],
+      [
+        "@remotion/media",
+        "https://reelcue.cashcash.dev/remotion-video-scoring"
+      ],
+      [
+        "$5 Early Bird Studio",
+        "https://reelcue.cashcash.dev/#pricing"
+      ],
+      [
+        "Codex & OpenAI Sound Workflow",
+        "https://reelcue.cashcash.dev/codex-openai-sound-video-scoring"
+      ],
+      [
+        "ReelCue vs ElevenLabs Soundtracks",
+        "https://reelcue.cashcash.dev/vs-elevenlabs-soundtracks"
+      ],
+      [
+        "ReelCue vs Suno & Udio",
+        "https://reelcue.cashcash.dev/vs-suno"
+      ],
+      [
+        "English Site",
+        "https://reelcue.cashcash.dev/"
+      ],
+      [
+        "中文官网",
+        "https://reelcue.cashcash.dev/zh"
+      ],
+      [
+        "github.com",
+        "https://github.com/bmz404/ReelCue/releases/latest/download/ReelCue.zip"
+      ],
+      [
+        "reelcue.cashcash.dev",
+        "https://reelcue.cashcash.dev/library"
+      ],
+      [
+        "bmz404.github.io",
+        "https://bmz404.github.io/ReelCue/?film=before-after"
+      ],
+      [
+        "huggingface.co",
+        "https://huggingface.co/spaces/cashinmyhouse/ReelCue-Studio"
+      ],
+      [
+        "reelcue.cashcash.dev",
+        "https://reelcue.cashcash.dev/studio"
+      ],
+      [
+        "Latest ZIP",
+        "https://reelcue.cashcash.dev/ReelCue.zip"
+      ],
+      [
+        "Release notes",
+        "https://github.com/bmz404/ReelCue/releases/latest"
+      ],
+      [
+        "127.0.0.1:PORT",
+        "http://127.0.0.1:PORT/mcp"
+      ]
+    ],
+    "scanned": "2027-01-02",
+    "stars": 321,
+    "url": "https://github.com/bmz404/ReelCue"
+  },
+  "lang": "vi",
+  "position": 1
+}
