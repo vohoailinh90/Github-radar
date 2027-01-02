@@ -1,5 +1,6 @@
 # Digests
 
+- [2027-01-02](2027-01-02/README.md) — reelcue
 - [2026-12-23](2026-12-23/README.md) — jeecgboot
 - [2026-12-19](2026-12-19/README.md) — jeecgboot
 - [2026-12-16](2026-12-16/README.md) — jeecgboot, mdldm-maitian
